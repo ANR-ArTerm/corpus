@@ -5315,7 +5315,9 @@
             portiques de la place. </p>
           <pb n="182"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f194/full/full/0/native.jpg"/>
-          <figure type="coupe"/><figure type="plan"/><figure type="plan"/>
+          <figure type="coupe"/>
+          <figure type="plan"/>
+          <figure type="plan"/>
           <pb n="183"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f195/full/full/0/native.jpg"/>
           <figure type="élévation"/>
@@ -5323,53 +5325,60 @@
         <div2 xml:id="L3C20" type="chapitre" n="20">
           <pb n="184"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f196/full/full/0/native.jpg"/>
-          <head> Des Basiliques antiques. CHAPITRE XIX. </head>
-          <p xml:id="PAL_ATF_L3_L3C20_P1"> N nommoit anciennement Basiliques les lieux où les Juges
-            tenoient leur seance pour Orendre la justice à couvert, et où l'on traittoit encore
-            quelquefois des grandes et importantes affaires : Et nous avons des autheurs qui disent
-            que les Tribuns du peuple firent oster de la Basilique Portia (qui estoit proche le
-            temple de <persName ref="#Romulus">Romulus</persName> et <persName ref="#Remus"
-              >Remus</persName>, maintenant j'Eglise de Sainct Cosme et Sainct Damian) où ils
-            rendoient la justice, une colonne qui embarassoit le licu de leurs sieges. De toutes les
-            Basiliques anciennes, celle de Paulus Emilius. située entre les temples de <persName
-              ref="#Saturne">Saturne</persName> et de Faustine, fut tres-celebre, et mise au rang
-            des plus superbes fabriques de <placeName ref="#Rome">Rome</placeName> : aussi avoit-il
-            employé à la bastir quinze cens talens que <persName ref="#JulesCesar">Cesar</persName>
-            luy avoit donnez, lesquels font, suivant nostre supputation, prés de neuf cens mille
-            escus. Elles doivent estre ioignant la place publique, ainsi que nous avons observê aux
-            deux precedentes, qui estoient dans le Forum Romanum, et estre tournées à la plus chaude
-            region du ciel, afin que les gens d'affaires, et les plaideurs s'y puissent transporter
-            en hyver, et y demeurer commodément, sans ressentir beaucoup j'incommodité de la saison.
-            Leur diametre sera tout au moins d'une troisième partie de leur longveur, mais jamais
-            plus de la moitié, si ce n'est que j'assiette du lieu soit tellement irreguliere et
-            incommode, qu'elle ne puisse recevoir ce compartiment. On ne trouve plus aucun vestige
-            de cette espece de bastiment qui soit antique, tellement qu'il m'a fallu dresser les
-            desseins suivans au mieux que j'ay pû, sur ce que <persName ref="#Vitruve"
-              >Vitruve</persName> en a écrit au lieu cy-devant allegué : dans lesquels desseins,
-            j'espace qui est au milieu de la Basilique en dedans des colonnes, a deux quarrez de
-            longveur : les portiques aux deux aisses et à j'entrée ont de largeur un tiers de
-            j'espace du milieu, et la hauteur des colonnes est égale à cette largeur, elles pourront
-            estre de quel ordre on voudra choisir. Je n'ay point fait de portique à j'autre costé
-            qui regarde vers j'entree, parce qu'il m'a semblé mieux d'y mettre une grande niche
-            d'une portion de cercle moindre que la demie circonference, dans laquelle soit le siege
-            du Preteur, ou ceux des Juges, s'il y en doit avoir plufieurs, et que l'on y monte par
-            des degrez, pour une plus grande majesté. Je ne desapprouverois pas aussi qu'on y fist
-            encore des portiques tout à j'entour, comme dans les Basiliques que j'ay desseignées sur
-            le plan des places publiques. Par les portiques on entre dans les escaliers qui sont aux
-            deux costez de la niche, lesquels se vont rendre aux portiques de dessus, où les
-            colonnes sont moindres d'une quatrième partie que celles des portiques d'embas.
-            L'accoudoir ou piédestail d'entre les deux ordres de colonnes doit avoir de hauteur un
-            quart des colonnes du second estage, afin que ceux qui se promenent dans les hauts
-            portiques ne soient point veus par ceux qui travaillent dans la Basilique. <persName
-              ref="#Vitruve">Vitruve</persName> fit à Fano un autre compartiment de Basilique, dont
-            la distribution est entierement differente, laquelle à voir les mesures qu'il en donne
-            au lieu susmentionné, devoit estre d'une beauté et d'une apparence admirable. j'en
-            aurois dressé les desseins comme des autres, si le reuerendissime <persName
+          <head><hi rend="it">Des Basiliques antiques.</hi>
+            <hi rend="capitals">CHAPITRE XIX.</hi>
+          </head>
+          <p xml:id="PAL_ATF_L3_L3C20_P1"><hi rend="capitals">On</hi> nommoit anciennement
+            basiliques les lieux où les juges tenoient leur seance pour rendre la justice à couvert,
+            et où l'on traittoit encore quelquefois des grandes et importantes affaires. Et nous
+            avons des autheurs qui disent que les tribuns du peuple firent oster de la <objectName
+              ref="#BasiliquePorciaRome">Basilique <hi rend="it">Portia</hi></objectName> (qui
+            estoit proche le temple de <persName ref="#Romulus">Romulus</persName> et <persName
+              ref="#Remus">Remus</persName>, maintenant l'<objectName
+              ref="#LuigiArrigucciOrazioTorrianiBasiliqueSantiCosmaDamianoRome">Eglise de Sainct
+              Cosme et Sainct Damian</objectName>) où ils rendoient la justice, une colonne qui
+            embarassoit le lieu de leurs sieges. De toutes les basiliques anciennes, celle de
+              <objectName ref="#BasiliqueAemiliaRome">Paulus Emilius</objectName> située entre les
+              <objectName ref="#TempleDeSaturneRome">temples de Saturne</objectName> et de
+              <objectName ref="#TempleAntoninFaustineRome">Faustine</objectName>, fut tres-celebre,
+            et mise au rang des plus superbes fabriques de <placeName ref="#Rome">Rome</placeName>:
+            aussi avoit-il employé à la bastir quinze cens talens que <persName ref="#JulesCesar"
+              >Cesar</persName> luy avoit donnez, lesquels font, suivant nostre supputation, prés de
+            neuf cens mille escus. Elles doivent estre joignant la place publique, ainsi que nous
+            avons observê aux deux precedentes, qui estoient dans le <hi rend="it">Forum
+              Romanum</hi>, et estre tournées à la plus chaude region du ciel, afin que les gens
+            d'affaires et les plaideurs s'y puissent transporter en hyver et y demeurer commodément,
+            sans ressentir beaucoup l'incommodité de la saison. Leur diametre sera tout au moins
+            d'une troisiéme partie de leur longueur, mais jamais plus de la moitié, si ce n'est que
+            l'assiette du lieu soit tellement irreguliere et incommode, qu'elle ne puisse recevoir
+            ce compartiment. On ne trouve plus aucun vestige de cette espece de bastiment qui soit
+            antique, tellement qu'il m'a fallu dresser les desseins suivans au mieux que j'ay pû,
+            sur ce que <persName ref="#Vitruve">Vitruve</persName> en a écrit au lieu cy-devant
+            allegué: dans lesquels desseins, l'espace qui est au milieu de la basilique en dedans
+            des colonnes, a deux quarrez de longueur, les portiques aux deux aisses et à l'entrée
+            ont de largeur un tiers de l'espace du milieu et la hauteur des colonnes est égale à
+            cette largeur, elles pourront estre de quel ordre on voudra choisir. Je n'ay point fait
+            de portique à l'autre costé qui regarde vers l'entrée, parce qu'il m'a semblé mieux d'y
+            mettre une grande niche d'une portion de cercle moindre que la demie circonference, dans
+            laquelle soit le siege du preteur, ou ceux des juges, s'il y en doit avoir plufieurs, et
+            que l'on y monte par des degrez, pour une plus grande majesté. Je ne desapprouverois pas
+            aussi qu'on y fist encore des portiques tout à l'entour, comme dans les basiliques que
+            j'ay desseignées sur le plan des places publiques. Par les portiques on entre dans les
+            escaliers qui sont aux deux costez de la niche, lesquels se vont rendre aux portiques de
+            dessus, où les colonnes sont moindres d'une quatriéme partie que celles des portiques
+            d'embas. L'accoudoir ou piédestail d'entre les deux ordres de colonnes doit avoir de
+            hauteur un quart des colonnes du second estage, afin que ceux qui se promenent dans les
+            hauts portiques ne soient point veus par ceux qui travaillent dans la basilique.
+              <persName ref="#Vitruve">Vitruve</persName> fit à <placeName ref="#Fano"
+              >Fano</placeName> un autre compartiment de <objectName>basilique</objectName>, dont la
+            distribution est entierement differente, laquelle à voir les mesures qu'il en donne au
+            lieu susmentionné, devoit estre d'une beauté et d'une apparence admirable. J'en aurois
+            dressé les desseins comme des autres, si le reverendissime <persName
               ref="#DanieleBarbaro">Daniel Barbaro</persName> ne les eust desja donnez dans son
             commentaire sur <persName ref="#Vitruve">Vitruve</persName>, où il les a faits avec une
             diligence tres-exacte. </p>
-          <p xml:id="PAL_ATF_L3_L3C20_P2"> Des desseins suivans, le premier est pour le plan ; et le
-            second pour j'élevation de son profil. Parties du plan. — A. L'entrée de la Basilique.
+          <p xml:id="PAL_ATF_L3_L3C20_P2"> Des desseins suivans, le premier est pour le plan et le
+            second pour l'élevation de son profil.</p><p> Parties du plan. — A. L'entrée de la Basilique.
             B. Le tribunal, ou le lieu du siege des Juges, au droit de j'entrée. Les portiques
             d'alentour. C. Les escaliers par ioù l'on monte au dessus. Les descharges, ou lieux
             communs. E. Parties de j'élevation. Le profil du lieu à mettre le tribunal, au droit de
