@@ -1,40 +1,40 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI>
-  <settingDesc xmlns="http://www.tei-c.org/ns/1.0">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <settingDesc>
     <listPlace>
-      <place xml:id="Transylvanie" source="https://www.wikidata.org/wiki/Q39473"/>
-      <place xml:id="Trastevere" source="https://www.wikidata.org/wiki/Q914255"/>
-      <place xml:id="PontDeLArche" source="https://www.wikidata.org/wiki/Q202561"/>
-      <place xml:id="FribourgEnBrisgau" source="https://www.wikidata.org/wiki/Q2833"/>
-      <place xml:id="FleuveThermodon" source="https://www.wikidata.org/wiki/Q684421"/>
-      <place xml:id="Barcelone" source="https://www.wikidata.org/wiki/Q1492"/>
-      <place xml:id="Saragosse" source="https://www.wikidata.org/wiki/Q10305"/>
-      <place xml:id="Antella" source="https://www.wikidata.org/wiki/Q18486358"/>
-      <place xml:id="Galluzzo" source="https://www.wikidata.org/wiki/Q1062876"/>
-      <place xml:id="Pratolino" source="https://www.wikidata.org/wiki/Q18487285"/>
-      <place xml:id="Prato" source="https://www.wikidata.org/wiki/Q13377"/>
-      <place xml:id="Grassina" source="https://www.wikidata.org/wiki/Q18486956"/>
-      <place xml:id="Ema" source="https://www.wikidata.org/wiki/Q3051943"/>
-      <place xml:id="Forli" source="https://www.wikidata.org/wiki/Q13367"/>
-      <place xml:id="Canope" source="https://www.wikidata.org/wiki/Q1145180"/>
-      <place xml:id="Lavinium" source="https://www.wikidata.org/wiki/Q1352586"/>
-      <place xml:id="Phocis" source="https://www.wikidata.org/wiki/Q2637650"/>
-      <place xml:id="Scythie" source="https://www.wikidata.org/wiki/Q845909"/>
-      <place xml:id="ValleeDeJosaphat" source="https://www.wikidata.org/wiki/Q531729"/>
-      <place xml:id="Dardanelles" source="https://www.wikidata.org/wiki/Q6514"/>
-      <place xml:id="Gadara" source="https://www.wikidata.org/wiki/Q56322109"/>
-      <place xml:id="Majorque" source="https://www.wikidata.org/wiki/Q8828"/>
-      <place xml:id="Minorque" source="https://www.wikidata.org/wiki/Q52636"/>
-      <place xml:id="Bithynie" source="https://www.wikidata.org/wiki/Q373189"/>
-      <place xml:id="Cyzique" source="https://www.wikidata.org/wiki/Q615449"/>
-      <place xml:id="Phoenice" source="https://www.wikidata.org/wiki/Q781463"/>
-      <place xml:id="Lycie" source="https://www.wikidata.org/wiki/Q18927"/>
-      <place xml:id="Potidee" source="https://www.wikidata.org/wiki/Q999468"/>
-      <place xml:id="Epernay" source="https://www.wikidata.org/wiki/Q205537"/>
-      <place xml:id="Guyenne" source="https://www.wikidata.org/wiki/Q849324"/>
-      <place xml:id="PlaceSanGiovanniFlorence" source="https://www.wikidata.org/wiki/Q3902306"/>
-      <place xml:id="Sauveterre" source="https://www.wikidata.org/wiki/Q379982"/>
-      <place xml:id="SaintBertrandDeComminges" source="https://www.wikidata.org/wiki/Q632081"/>
+      <place xml:id="Transylvanie" source="https://www.wikidata.org/wiki/Q39473" />
+      <place xml:id="Trastevere" source="https://www.wikidata.org/wiki/Q914255" />
+      <place xml:id="PontDeLArche" source="https://www.wikidata.org/wiki/Q202561" />
+      <place xml:id="FribourgEnBrisgau" source="https://www.wikidata.org/wiki/Q2833" />
+      <place xml:id="FleuveThermodon" source="https://www.wikidata.org/wiki/Q684421" />
+      <place xml:id="Barcelone" source="https://www.wikidata.org/wiki/Q1492" />
+      <place xml:id="Saragosse" source="https://www.wikidata.org/wiki/Q10305" />
+      <place xml:id="Antella" source="https://www.wikidata.org/wiki/Q18486358" />
+      <place xml:id="Galluzzo" source="https://www.wikidata.org/wiki/Q1062876" />
+      <place xml:id="Pratolino" source="https://www.wikidata.org/wiki/Q18487285" />
+      <place xml:id="Prato" source="https://www.wikidata.org/wiki/Q13377" />
+      <place xml:id="Grassina" source="https://www.wikidata.org/wiki/Q18486956" />
+      <place xml:id="Ema" source="https://www.wikidata.org/wiki/Q3051943" />
+      <place xml:id="Forli" source="https://www.wikidata.org/wiki/Q13367" />
+      <place xml:id="Canope" source="https://www.wikidata.org/wiki/Q1145180" />
+      <place xml:id="Lavinium" source="https://www.wikidata.org/wiki/Q1352586" />
+      <place xml:id="Phocis" source="https://www.wikidata.org/wiki/Q2637650" />
+      <place xml:id="Scythie" source="https://www.wikidata.org/wiki/Q845909" />
+      <place xml:id="ValleeDeJosaphat" source="https://www.wikidata.org/wiki/Q531729" />
+      <place xml:id="Dardanelles" source="https://www.wikidata.org/wiki/Q6514" />
+      <place xml:id="Gadara" source="https://www.wikidata.org/wiki/Q56322109" />
+      <place xml:id="Majorque" source="https://www.wikidata.org/wiki/Q8828" />
+      <place xml:id="Minorque" source="https://www.wikidata.org/wiki/Q52636" />
+      <place xml:id="Bithynie" source="https://www.wikidata.org/wiki/Q373189" />
+      <place xml:id="Cyzique" source="https://www.wikidata.org/wiki/Q615449" />
+      <place xml:id="Phoenice" source="https://www.wikidata.org/wiki/Q781463" />
+      <place xml:id="Lycie" source="https://www.wikidata.org/wiki/Q18927" />
+      <place xml:id="Potidee" source="https://www.wikidata.org/wiki/Q999468" />
+      <place xml:id="Epernay" source="https://www.wikidata.org/wiki/Q205537" />
+      <place xml:id="Guyenne" source="https://www.wikidata.org/wiki/Q849324" />
+      <place xml:id="PlaceSanGiovanniFlorence" source="https://www.wikidata.org/wiki/Q3902306" />
+      <place xml:id="Sauveterre" source="https://www.wikidata.org/wiki/Q379982" />
+      <place xml:id="SaintBertrandDeComminges" source="https://www.wikidata.org/wiki/Q632081" />
       <place xml:id="VilaVicosa" source="https://www.wikidata.org/wiki/Q1013623">
         <location>
           <geo>38.75 -7.4333333333333</geo>
@@ -48,7 +48,7 @@
         <idno type="wikidata">Q217373</idno>
       </place>
       <place xml:id="DucatoDiSora" source="https://www.wikidata.org/wiki/Q2738954">
-        <location/>
+        <location />
         <idno type="wikidata">Q2738954</idno>
       </place>
       <place xml:id="Arce" source="https://www.wikidata.org/wiki/Q116423">
@@ -82,7 +82,7 @@
         <idno type="wikidata">Q6149</idno>
       </place>
       <place xml:id="Panchaea" source="https://www.wikidata.org/wiki/Q1120415">
-        <location/>
+        <location />
         <idno type="wikidata">Q1120415</idno>
       </place>
       <place xml:id="Carmania" source="https://www.wikidata.org/wiki/Q1734044">
@@ -176,7 +176,7 @@
         <idno type="wikidata">Q854843</idno>
       </place>
       <place xml:id="CaputCilla" source="https://www.wikidata.org/wiki/Q1035211">
-        <location/>
+        <location />
         <idno type="wikidata">Q1035211</idno>
       </place>
       <place xml:id="Kayseri" source="https://www.wikidata.org/wiki/Q48338">
@@ -270,7 +270,7 @@
         <idno type="wikidata">Q565751</idno>
       </place>
       <place xml:id="Atlantide" source="https://www.wikidata.org/wiki/Q25373">
-        <location/>
+        <location />
         <idno type="wikidata">Q25373</idno>
       </place>
       <place xml:id="PlaceMaubert" source="https://www.wikidata.org/wiki/Q3030249">
@@ -280,7 +280,7 @@
         <idno type="wikidata">Q3030249</idno>
       </place>
       <place xml:id="CollegeDeLaon" source="https://www.wikidata.org/wiki/Q2983763">
-        <location/>
+        <location />
         <idno type="wikidata">Q2983763</idno>
       </place>
       <place xml:id="IleNotreDame" source="https://www.wikidata.org/wiki/Q1845956">
@@ -710,11 +710,11 @@
         <idno type="wikidata">Q192860</idno>
       </place>
       <place xml:id="Tazata" source="https://www.wikidata.org/wiki/Q19819711">
-        <location/>
+        <location />
         <idno type="wikidata">Q19819711</idno>
       </place>
       <place xml:id="Hyperboreens" source="https://www.wikidata.org/wiki/Q243333">
-        <location/>
+        <location />
         <idno type="wikidata">Q243333</idno>
       </place>
       <place xml:id="MontsTaurus" source="https://www.wikidata.org/wiki/Q172556">
@@ -748,11 +748,11 @@
         <idno type="wikidata">Q1724661</idno>
       </place>
       <place xml:id="FaubourgSaintJacques" source="https://www.wikidata.org/wiki/Q3067309">
-        <location/>
+        <location />
         <idno type="wikidata">Q3067309</idno>
       </place>
       <place xml:id="AgerGallicus" source="https://www.wikidata.org/wiki/Q644966">
-        <location/>
+        <location />
         <idno type="wikidata">Q644966</idno>
       </place>
       <place xml:id="Gaule" source="https://www.wikidata.org/wiki/Q38060">
@@ -858,7 +858,7 @@
         <idno type="wikidata">Q981293</idno>
       </place>
       <place xml:id="MarcheAncone" source="https://www.wikidata.org/wiki/Q1054409">
-        <location/>
+        <location />
         <idno type="wikidata">Q1054409</idno>
       </place>
       <place xml:id="AlbanoLaziale" source="https://www.wikidata.org/wiki/Q191115">
@@ -946,7 +946,7 @@
         <idno type="wikidata">Q7506929</idno>
       </place>
       <place xml:id="PeraGenes" source="https://www.wikidata.org/wiki/Q25432366">
-        <location/>
+        <location />
         <idno type="wikidata">Q25432366</idno>
       </place>
       <place xml:id="Procida" source="https://www.wikidata.org/wiki/Q72432">
@@ -1471,9 +1471,9 @@
         </location>
         <idno type="wikidata">Q647</idno>
       </place>
-      <place xml:id="Calidonia"/>
-      <place xml:id="Adee"/>
-      <place xml:id="Cotton"/>
+      <place xml:id="Calidonia" />
+      <place xml:id="Adee" />
+      <place xml:id="Cotton" />
       <place xml:id="Afrique" source="https://www.wikidata.org/wiki/Q15">
         <placeName xml:lang="fra">Afrique</placeName>
         <placeName xml:lang="ita">Africa</placeName>
@@ -1500,13 +1500,13 @@
       </place>
       <place xml:id="Catalogne" source="https://www.wikidata.org/wiki/Q113834065">
         <placeName xml:lang="fra">Catalogne (région culturelle)</placeName>
-        <location/>
+        <location />
         <idno type="wikidata">Q113834065</idno>
       </place>
       <place xml:id="Barbarie" source="https://www.wikidata.org/wiki/Q501768">
         <placeName xml:lang="fra">Côte des Barbaresques</placeName>
         <placeName xml:lang="ita">Stati barbareschi</placeName>
-        <location/>
+        <location />
         <idno type="wikidata">Q501768</idno>
       </place>
       <place xml:id="Europe" source="https://www.wikidata.org/wiki/Q46">
@@ -1520,7 +1520,7 @@
       <place xml:id="Ogygie" source="https://www.wikidata.org/wiki/Q1232442">
         <placeName xml:lang="fra">Ogygie</placeName>
         <placeName xml:lang="ita">Ogigia</placeName>
-        <location/>
+        <location />
         <idno type="wikidata">Q1232442</idno>
       </place>
       <place xml:id="AixLaChapelle" source="https://www.wikidata.org/wiki/Q1017">
@@ -5373,45 +5373,56 @@
         </location>
         <idno type="wikidata">Q45670</idno>
       </place>
-      <place xml:id="Bristol"/>
-      <place xml:id="Bâle"/>
-      <place xml:id="Bålsta"/>
-      <place xml:id="Careggi"/>
-      <place xml:id="Castello"/>
-      <place xml:id="Celana"/>
-      <place xml:id="Chantilly"/>
-      <place xml:id="Cremona"/>
-      <place xml:id="Dijon"/>
-      <place xml:id="Dresde"/>
-      <place xml:id="Escorial"/>
-      <place xml:id="FauxbourgSaintJacques"/>
-      <place xml:id="Gizeh"/>
-      <place xml:id="Grasse"/>
-      <place xml:id="Grenoble"/>
-      <place xml:id="Iran"/>
-      <place xml:id="IsolaBella"/>
-      <place xml:id="London"/>
-      <place xml:id="Maincy"/>
-      <place xml:id="Napoli"/>
-      <place xml:id="NewYork"/>
-      <place xml:id="Nottingham"/>
-      <place xml:id="Olympie"/>
-      <place xml:id="Ottawa"/>
-      <place xml:id="PalaisDuVatican"/>
-      <place xml:id="PoggioACaiano"/>
-      <place xml:id="Postdam"/>
-      <place xml:id="Reims"/>
-      <place xml:id="Rotterdam"/>
-      <place xml:id="Saint-Germain-en-Laye"/>
-      <place xml:id="Saint-Pétersbourg"/>
-      <place xml:id="Salzbourg"/>
-      <place xml:id="Stockholm"/>
-      <place xml:id="Suisse"/>
-      <place xml:id="Varsovie"/>
-      <place xml:id="Venic"/>
-      <place xml:id="Washington"/>
-      <place xml:id="Zaventem"/>
-      <place xml:id="Édimbourg"/>
+      <place xml:id="Bristol" />
+      <place xml:id="Bâle" />
+      <place xml:id="Bålsta" />
+      <place xml:id="Careggi" />
+      <place xml:id="Castello" />
+      <place xml:id="Celana" />
+      <place xml:id="Chantilly" />
+      <place xml:id="Cremona" />
+      <place xml:id="Dijon" />
+      <place xml:id="Dresde" />
+      <place xml:id="Escorial" />
+      <place xml:id="FauxbourgSaintJacques" />
+      <place xml:id="Gizeh" />
+      <place xml:id="Grasse" />
+      <place xml:id="Grenoble" />
+      <place xml:id="Iran" />
+      <place xml:id="IsolaBella" />
+      <place xml:id="London" />
+      <place xml:id="Maincy" />
+      <place xml:id="Napoli" />
+      <place xml:id="NewYork" />
+      <place xml:id="Nottingham" />
+      <place xml:id="Olympie" />
+      <place xml:id="Ottawa" />
+      <place xml:id="PalaisDuVatican" />
+      <place xml:id="PoggioACaiano" />
+      <place xml:id="Postdam" />
+      <place xml:id="Reims" />
+      <place xml:id="Rotterdam" />
+      <place xml:id="Saint-Germain-en-Laye" />
+      <place xml:id="Saint-Pétersbourg" />
+      <place xml:id="Salzbourg" />
+      <place xml:id="Stockholm" />
+      <place xml:id="Suisse" />
+      <place xml:id="Varsovie" />
+      <place xml:id="Venic" />
+      <place xml:id="Washington" />
+      <place xml:id="Zaventem" />
+      <place xml:id="Édimbourg" />
+      <place xml:id=" Pont-Saint-Esprit" />
+      <place xml:id="Agen" source="https://www.wikidata.org/wiki/Q6625" />
+      <place xml:id="Albano Laziale" />
+      <place xml:id="Bourges" />
+      <place xml:id="Isola Bella" />
+      <place xml:id="Memphis" />
+      <place xml:id="Menfi" />
+      <place xml:id="Nantes" />
+      <place xml:id="New York" />
+      <place xml:id="Peloponnese " />
+      <place xml:id="Vienne " />
     </listPlace>
   </settingDesc>
 </TEI>
