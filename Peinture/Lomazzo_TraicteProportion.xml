@@ -30,9 +30,8 @@
       <sourceDesc>
         <bibl source="https://gallica.bnf.fr/ark:/12148/btv1b86266498">Gallica, Bibliothèque
           nationale de France<author
-            ref="https://data.bnf.fr/fr/ark:/12148/cb12358011k; https://data.bnf.fr/fr/ark:/12148/cb12629498q"
-            >Hilaire Lomazzo/Pader<idno type="ISNI">https://isni.org/isni/0000000121427781;
-              https://isni.oclc.org/cbs/DB=1.2/CMD?ACT=SRCH&amp;IKT=8006&amp;TRM=ISN%3A0000000122591313&amp;TERMS_OF_USE_AGREED=Y&amp;terms_of_use_agree=send</idno>
+            ref="https://data.bnf.fr/fr/ark:/12148/cb12629498q"
+            >Hilaire Lomazzo/Pader<idno type="ISNI">https://isni.org/isni/0000000122591313</idno>
           </author>
           <title xml:lang="fra">Traicté de la proportion naturelle et artificielle des choses par
             Jean Pol Lomazzo [...] traduit d'italien en français par Hilaire Pader</title>
@@ -4923,7 +4922,7 @@
             de quatre fois la proportion sesquialtera, laquelle est encore la sexte. </p>
           <p xml:id="LOM_TP_L1_C30_P2"> De la proportion du pied fut semblablement tirée la forme
             des edifices rares, comme entre les ouvrages antiques on peut connoistre du port
-            d'Ostie. Semblablement encore du plan de la teste de l'homme, et du contour de la main,
+            d'<placeName ref="#OstieAntique">Ostie</placeName>. Semblablement encore du plan de la teste de l'homme, et du contour de la main,
             qui forment deux manieres de figures ovales, et encore de la ligne qui va des sourcelles
             au petignon, et du diametre du corps au milieu de celle qui forme une autre ovale, les
             Anciens tirerent le modelle de leurs Theatres, ou Amphitheatres, comme on peut
