@@ -2756,9 +2756,9 @@
           </div3>
           <div3 n="9" type="sous-chapitre" xml:id="SC9" xml:lang="fra">
             <head>
-              <hi rend="capitals"> PROTOGENE. </hi>
+              <hi rend="capitals"> <persName ref="#Protogene">PROTOGENE</persName>. </hi>
             </head>
-            <p xml:id="PIL_AVP_L2_C30_SC9_P1"><hi rend="capitals">PROTOGENE</hi> de étoit de
+            <p xml:id="PIL_AVP_L2_C30_SC9_P1"><hi rend="capitals"><persName ref="#Protogene">PROTOGENE</persName></hi> de étoit de
                 <placeName ref="#Caunos">Caune</placeName>, ville <placeName>Carie</placeName>,
               sujete aux rhodiens. On ne sait qui étoient, ni son maître, ni ses parens. Il est
               assez vrai-semblable qu'il n'a point eu d'autre maître que les ouvrages publies, et
@@ -4792,14 +4792,14 @@
             il luy reprit envie de retourner à <placeName ref="#Rome">Rome</placeName> par un motif
             de dévotion, et quoy qu'il se fût mis en habit de pélerin, et que déguisé de cette sorte
             il se mêlât parmi le bas peuple, <persName ref="#GiorgioVasari">Vasari</persName>
-            l'ayant rencontré par hazard à la <placeName ref="#PortaSanPaolo">Porte
-              Pauline</placeName>, il le reconnut, et le fit résoudre de travailler pour le pape
+            l'ayant rencontré par hazard à la <objectName ref="#PortaSanPaoloRome">Porte
+              Pauline</objectName>, il le reconnut, et le fit résoudre de travailler pour le pape
               <persName ref="#PieIV">Pie IV</persName>. pour lequel <persName ref="#GiovanniDaUdine"
               >Jean d'Udiné</persName> fit ensuite plusieurs ouvrages d'ornemens. Il étoit si fort
             attaché au plaisir de la chasse, qu'on le croit inventeur de la vache artificielle dont
             on se sert pour approcher des oyseaux sauvages. Il mourut en <date when="1564"
-              >1564</date>. âgé de soixante-dix ans, et fut enterré dans l'<placeName
-              ref="#PantheonRome">Eglise de la Rotonde</placeName>, auprés de <persName
+              >1564</date>. âgé de soixante-dix ans, et fut enterré dans l'<objectName
+              ref="#PantheonRome">Eglise de la Rotonde</objectName>, auprés de <persName
               ref="#Raphael">Raphaël</persName> son maître comme il l'avoit désiré. <figure
               type="ornement"
               source="https://prod-arkindex-iiif.europe.iiif.teklia.com/iiif/2/d55f0df7-c6a4-444c-afd8-a7b6f626c51d/1422,6508,732,346/max/0/default.jpg"
@@ -11093,8 +11093,8 @@
             l'obliger de venir en <placeName ref="#France">France</placeName> : il s'y résolut avec
             beaucoup de peine. On luy assigna <pb n="475"
               facs="https://bibliotheque-numerique.inha.fr/i/?IIIF=/28/29/16/be/282916be-b5f7-48c3-8171-6ce324e71bac/iiif/0630_doucet_12res382_000500.tif/full/full/0/default.jpg"
-            />une pension, et on luy donna aux <placeName ref="#PalaisTuileriesParis"
-              >Thuilleries</placeName> un logement tout meublé. Le <persName ref="#NicolasPoussin"
+            />une pension, et on luy donna aux <objectName ref="#PalaisTuileriesParis"
+              >Thuilleries</objectName> un logement tout meublé. Le <persName ref="#NicolasPoussin"
               >Poussin</persName> fit pour la <objectName>Chapelle</objectName> du <objectName
               ref="#PierreChambigesChateauSaintGermainEnLaye"> Chateau de Saint Germain</objectName>
             le <objectName ref="#NicolasPoussinInstitutionEucharistieLouvre">Tableau de la
@@ -12038,8 +12038,8 @@
             générale des manufactures des gobelins et il l'éxerça avec tant d'application, qu'aucun
             ouvrage ne s'y faisoit qui ne fût de son dessein. Il mourut en <date when="1690"
               >1690</date>. dans son logement des gobelins. Sa sépulture est dans une chapelle qu'il
-            avoit aquise à <placeName ref="#EgliseSaintNicolasDuChardonnet">Saint Nicolas du
-              Chardonnet</placeName>, où <persName ref="#SuzanneButay">sa Veuve</persName> luy a
+            avoit aquise à <objectName ref="#EgliseSaintNicolasDuChardonnet">Saint Nicolas du
+              Chardonnet</objectName>, où <persName ref="#SuzanneButay">sa Veuve</persName> luy a
             fait ériger un magnifique <objectName
               ref="#AntoineCoysevoxSepultureCharlesLeBrunSaintNicolasDuChardonnet"
               >Mausolée</objectName>. <figure type="ornement"
