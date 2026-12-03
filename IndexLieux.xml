@@ -2,6 +2,8 @@
 <TEI>
   <settingDesc xmlns="http://www.tei-c.org/ns/1.0">
     <listPlace>
+      <place xml:id="Cana"/>
+      <place xml:id="Arabie" source="https://www.wikidata.org/wiki/Q31945"/>
       <place xml:id="Transylvanie" source="https://www.wikidata.org/wiki/Q39473">
         <placeName xml:lang="fra">Transylvanie</placeName>
         <placeName xml:lang="ita">Transilvania</placeName>
@@ -4936,7 +4938,7 @@
         </location>
         <idno type="wikidata">Q2288441</idno>
       </place>
-      <place xml:id="MemphisEgypthe" source="https://www.wikidata.org/wiki/Q5715">
+      <place xml:id="MemphisEgypte" source="https://www.wikidata.org/wiki/Q5715">
         <placeName xml:lang="fra">Memphis</placeName>
         <placeName xml:lang="ita">Menfi</placeName>
         <location>
