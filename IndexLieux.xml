@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <TEI>
-  <particDesc xmlns="http://www.tei-c.org/ns/1.0">
+  <settingDesc xmlns="http://www.tei-c.org/ns/1.0">
     <listPlace>   
       <place xml:id="Canaan" source="https://www.wikidata.org/wiki/Q163329"/>
       <place xml:id="Nicomedie" source="https://www.wikidata.org/wiki/Q209349"/>
@@ -6145,5 +6145,5 @@
         <idno type="wikidata">Q23436</idno>
       </place>
     </listPlace>
-  </particDesc>
+  </settingDesc>
 </TEI>
