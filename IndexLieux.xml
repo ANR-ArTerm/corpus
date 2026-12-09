@@ -1,31 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
-  <settingDesc>
+<TEI>
+  <settingDesc xmlns="http://www.tei-c.org/ns/1.0">
     <listPlace>
       
       <place xml:id="Cana"/>
-      <place xml:id="Eden" source=" https://www.wikidata.org/wiki/Q19014"/>
-      
-      
-      
-      
+      <place xml:id="Eden" source=" https://www.wikidata.org/wiki/Q19014"/>      
       <place xml:id="BadenBaden" source=" https://www.wikidata.org/wiki/Q4100"><placeName xml:lang="fra">Baden-Baden</placeName><placeName xml:lang="ita">Baden-Baden</placeName><location><country>Allemagne</country><geo>48.761944444444 8.2408333333333</geo></location><idno type="wikidata">Q4100</idno></place>
       <place xml:id="Ratisbonne" source=" https://www.wikidata.org/wiki/Q2978"><placeName xml:lang="fra">Ratisbonne</placeName><placeName xml:lang="ita">Ratisbona</placeName><location><country>Allemagne</country><geo>49.016666666666666 12.083333333333334</geo></location><idno type="wikidata">Q2978</idno></place>
       <place xml:id="Arabie" source="https://www.wikidata.org/wiki/Q31945"><placeName xml:lang="fra">Arabie</placeName><placeName xml:lang="ita">penisola araba</placeName><location><country>Arabie saoudite</country><geo>23 46</geo></location><idno type="wikidata">Q31945</idno></place>
       <place xml:id="Alopece" source=" https://www.wikidata.org/wiki/Q2839314"><placeName xml:lang="fra">Alopèce</placeName><placeName xml:lang="ita">Alopece</placeName><location><country>Athènes</country><geo>37.95 23.75</geo></location><idno type="wikidata">Q2839314</idno></place>
-      <place xml:id="Wiener Neustadt" source=" https://www.wikidata.org/wiki/Q131612"><placeName xml:lang="fra">Wiener Neustadt</placeName><placeName xml:lang="ita">Wiener Neustadt</placeName><location><country>Autriche</country><geo>47.816666666667 16.25</geo></location><idno type="wikidata">Q131612</idno></place>
+      <place xml:id="WienerNeustadt" source=" https://www.wikidata.org/wiki/Q131612"><placeName xml:lang="fra">Wiener Neustadt</placeName><placeName xml:lang="ita">Wiener Neustadt</placeName><location><country>Autriche</country><geo>47.816666666667 16.25</geo></location><idno type="wikidata">Q131612</idno></place>
       <place xml:id="Nicomedie" source="https://www.wikidata.org/wiki/Q209349"><placeName xml:lang="fra">Nicomédie</placeName><placeName xml:lang="ita">Nicomedia</placeName><location><country>Bithynie</country><geo>40.7625 29.9175</geo></location><idno type="wikidata">Q209349</idno></place>
       <place xml:id="AixEnProvence" source=" https://www.wikidata.org/wiki/Q47465"><placeName xml:lang="fra">Aix-en-Provence</placeName><placeName xml:lang="ita">Aix-en-Provence</placeName><location><country>France</country><geo>43.527777777778 5.4455555555556</geo></location><idno type="wikidata">Q47465</idno></place>
       <place xml:id="Bourges" source=" https://www.wikidata.org/wiki/Q132404"><placeName xml:lang="fra">Bourges</placeName><placeName xml:lang="ita">Bourges</placeName><location><country>France</country><geo>47.07944444444445 2.3958333333333335</geo></location><idno type="wikidata">Q132404</idno></place>
       <place xml:id="Carcassonne" source=" https://www.wikidata.org/wiki/Q6582"><placeName xml:lang="fra">Carcassonne</placeName><placeName xml:lang="ita">Carcassonne</placeName><location><country>France</country><geo>43.215833333333 2.3513888888889</geo></location><idno type="wikidata">Q6582</idno></place>
       <place xml:id="Carpentras" source="https://www.wikidata.org/wiki/Q202560"><placeName xml:lang="fra">Carpentras</placeName><placeName xml:lang="ita">Carpentras</placeName><location><country>France</country><geo>44.055 5.0480555555556</geo></location><idno type="wikidata">Q202560</idno></place>
       <place xml:id="CondeSurLEscaut" source=" https://www.wikidata.org/wiki/Q494533"><placeName xml:lang="fra">Condé-sur-l'Escaut</placeName><placeName xml:lang="ita">Condé-sur-l'Escaut</placeName><location><country>France</country><geo>50.449166666667 3.5905555555556</geo></location><idno type="wikidata">Q494533</idno></place>
-      
       <place xml:id="Douai" source=" https://www.wikidata.org/wiki/Q193826"><placeName xml:lang="fra">Douai</placeName><placeName xml:lang="ita">Douai</placeName><location><country>France</country><geo>50.370833333333 3.0791666666667</geo></location><idno type="wikidata">Q193826</idno></place>
       <place xml:id="SaillyAuBois" source="https://www.wikidata.org/wiki/Q1023399"><placeName xml:lang="fra">Sailly-au-Bois</placeName><placeName xml:lang="ita">Sailly-au-Bois</placeName><location><country>France</country><geo>50.120555555556 2.5952777777778</geo></location><idno type="wikidata">Q1023399</idno></place>
       <place xml:id="SaintMaximin" source="https://www.wikidata.org/wiki/Q676780"><placeName xml:lang="fra">Saint-Maximin</placeName><placeName xml:lang="ita">Saint-Maximin</placeName><location><country>France</country><geo>49.221111111111 2.4466666666667</geo></location><idno type="wikidata">Q676780</idno></place>
-
-
       <place xml:id="Canaan" source="https://www.wikidata.org/wiki/Q163329"/>
       <place xml:id="Nicomedie" source="https://www.wikidata.org/wiki/Q209349"/>
       <place xml:id="Halicarnasse" source="https://www.wikidata.org/wiki/Q5843680"/>
