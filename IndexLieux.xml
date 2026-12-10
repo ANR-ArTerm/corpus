@@ -2,42 +2,1455 @@
 <TEI>
   <settingDesc xmlns="http://www.tei-c.org/ns/1.0">
     <listPlace>
-      <place xml:id="FleuveThermodon" source="https://www.wikidata.org/wiki/Q684421"></place>
-      <place xml:id="Barcelone" source="https://www.wikidata.org/wiki/Q1492"/>
-      <place xml:id="Saragosse" source="https://www.wikidata.org/wiki/Q10305"/>
-      <place xml:id="Antella" source="https://www.wikidata.org/wiki/Q18486358"/>
-      <place xml:id="Galluzzo" source="https://www.wikidata.org/wiki/Q1062876"/>
-      <place xml:id="Pratolino" source="https://www.wikidata.org/wiki/Q18487285"/>
-      <place xml:id="Prato" source="https://www.wikidata.org/wiki/Q13377"/>
-      <place xml:id="Grassina" source="https://www.wikidata.org/wiki/Q18486956"/>
-      <place xml:id="Ema" source="https://www.wikidata.org/wiki/Q3051943"/>
-      <place xml:id="Forli" source="https://www.wikidata.org/wiki/Q13367"/>
-      <place xml:id="Canope" source="https://www.wikidata.org/wiki/Q1145180"/>
-      <place xml:id="Lavinium" source="https://www.wikidata.org/wiki/Q1352586"/>
-      <place xml:id="Phocis" source="https://www.wikidata.org/wiki/Q2637650"/>
-      <place xml:id="Scythie" source="https://www.wikidata.org/wiki/Q845909"/>
-      <place xml:id="ValleeDeJosaphat" source="https://www.wikidata.org/wiki/Q531729"/>
-      <place xml:id="Dardanelles" source="https://www.wikidata.org/wiki/Q6514"/>
-      <place xml:id="Gadara" source="https://www.wikidata.org/wiki/Q56322109"/>
-      <place xml:id="Majorque" source="https://www.wikidata.org/wiki/Q8828"/>
-      <place xml:id="Minorque" source="https://www.wikidata.org/wiki/Q52636"/>
-      <place xml:id="Bithynie" source="https://www.wikidata.org/wiki/Q373189"/>
-      <place xml:id="Cyzique" source="https://www.wikidata.org/wiki/Q615449"/>
-      <place xml:id="Phoenice" source="https://www.wikidata.org/wiki/Q781463"/>
-      <place xml:id="Lycie" source="https://www.wikidata.org/wiki/Q18927"/>
-      <place xml:id="Potidee" source="https://www.wikidata.org/wiki/Q999468"/>
-      <place xml:id="Epernay" source="https://www.wikidata.org/wiki/Q205537"/>
-      <place xml:id="Guyenne" source="https://www.wikidata.org/wiki/Q849324"/>
-      <place xml:id="PlaceSanGiovanniFlorence" source="https://www.wikidata.org/wiki/Q3902306"/>
-      <place xml:id="Sauveterre" source="https://www.wikidata.org/wiki/Q379982"/>
-      <place xml:id="SaintBertrandDeComminges" source="https://www.wikidata.org/wiki/Q632081"/>
-      <place xml:id="VilaVicosa" source="https://www.wikidata.org/wiki/Q1013623">
+      <place xml:id="Dresde" source="https://www.wikidata.org/wiki/Q1731">
+        <placeName xml:lang="fra">Dresde</placeName>
+        <placeName xml:lang="ita">Dresda</placeName>
         <location>
+          <country>Allemagne</country>
+          <geo>51.0493286 13.7381437</geo>
+        </location>
+        <idno type="wikidata">Q1731</idno>
+      </place>
+      <place xml:id="Postdam" source="https://www.wikidata.org/wiki/Q1711">
+        <placeName xml:lang="fra">Potsdam</placeName>
+        <placeName xml:lang="ita">Potsdam</placeName>
+        <location>
+          <country>Allemagne</country>
+          <geo>52.4009309 13.0591397</geo>
+        </location>
+        <idno type="wikidata">Q1711</idno>
+      </place>
+      <place xml:id="Salzbourg" source="https://www.wikidata.org/wiki/Q34713">
+        <placeName xml:lang="fra">Salzbourg</placeName>
+        <placeName xml:lang="ita">Salisburgo</placeName>
+        <location>
+          <country>Autriche</country>
+          <geo>47.8 13.045</geo>
+        </location>
+        <idno type="wikidata">Q34713</idno>
+      </place>
+      <place xml:id="Zaventem" source="https://www.wikidata.org/wiki/Q28898">
+        <placeName xml:lang="fra">Zaventem</placeName>
+        <placeName xml:lang="ita">Zaventem</placeName>
+        <location>
+          <country>Belgique</country>
+          <geo>50.883333333333 4.4666666666667</geo>
+        </location>
+        <idno type="wikidata">Q28898</idno>
+      </place>
+      <place xml:id="London" source="https://www.wikidata.org/wiki/Q84">
+        <placeName xml:lang="fra">Londres</placeName>
+        <placeName xml:lang="ita">Londra</placeName>
+        <location>
+          <country>Empire romain</country>
+          <geo>51.507222222222 -0.1275</geo>
+        </location>
+        <idno type="wikidata">Q84</idno>
+      </place>
+      <place xml:id="Chantilly" source="https://www.wikidata.org/wiki/Q126675">
+        <placeName xml:lang="fra">Chantilly</placeName>
+        <placeName xml:lang="ita">Chantilly</placeName>
+        <location>
+          <country>France</country>
+          <geo>49.186944444444 2.4608333333333</geo>
+        </location>
+        <idno type="wikidata">Q126675</idno>
+      </place>
+      <place xml:id="Dijon" source="https://www.wikidata.org/wiki/Q7003">
+        <placeName xml:lang="fra">Dijon</placeName>
+        <placeName xml:lang="ita">Digione</placeName>
+        <location>
+          <country>France</country>
+          <geo>47.323055555556 5.0419444444444</geo>
+        </location>
+        <idno type="wikidata">Q7003</idno>
+      </place>
+      <place xml:id="Grasse" source="https://www.wikidata.org/wiki/Q173705">
+        <placeName xml:lang="fra">Grasse</placeName>
+        <placeName xml:lang="ita">Grasse</placeName>
+        <location>
+          <country>France</country>
+          <geo>43.658055555556 6.9252777777778</geo>
+        </location>
+        <idno type="wikidata">Q173705</idno>
+      </place>
+      <place xml:id="Grenoble" source="https://www.wikidata.org/wiki/Q1289">
+        <placeName xml:lang="fra">Grenoble</placeName>
+        <placeName xml:lang="ita">Grenoble</placeName>
+        <location>
+          <country>France</country>
+          <geo>45.186944444444 5.7263888888889</geo>
+        </location>
+        <idno type="wikidata">Q1289</idno>
+      </place>
+      <place xml:id="Maincy" source="https://www.wikidata.org/wiki/Q845829">
+        <placeName xml:lang="fra">Maincy</placeName>
+        <placeName xml:lang="ita">Maincy</placeName>
+        <location>
+          <country>France</country>
+          <geo>48.549722222222 2.7019444444444</geo>
+        </location>
+        <idno type="wikidata">Q845829</idno>
+      </place>
+      <place xml:id="Reims" source="https://www.wikidata.org/wiki/Q41876">
+        <placeName xml:lang="fra">Reims</placeName>
+        <placeName xml:lang="ita">Reims</placeName>
+        <location>
+          <country>France</country>
+          <geo>49.265277777778 4.0286111111111</geo>
+        </location>
+        <idno type="wikidata">Q41876</idno>
+      </place>
+      <place xml:id="Olympie" source="https://www.wikidata.org/wiki/Q38888">
+        <placeName xml:lang="fra">Olympie</placeName>
+        <placeName xml:lang="ita">Olimpia</placeName>
+        <location>
+          <country>Grèce</country>
+          <geo>37.638333333333335 21.63</geo>
+        </location>
+        <idno type="wikidata">Q38888</idno>
+      </place>
+      <place xml:id="Careggi" source="http://wikidata.org/wiki/Q913109">
+        <placeName xml:lang="fra">Careggi</placeName>
+        <placeName xml:lang="ita">Careggi</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>43.8062 11.2466</geo>
+        </location>
+        <idno type="wikidata">Q913109</idno>
+      </place>
+      <place xml:id="Celana" source="https://www.wikidata.org/wiki/Q134523296">
+        <placeName xml:lang="fra">Celata</placeName>
+        <placeName xml:lang="ita">Celana</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>45.7507787 9.4816095</geo>
+        </location>
+        <idno type="wikidata">Q134523296</idno>
+      </place>
+      <place xml:id="Cremona" source="https://www.wikidata.org/wiki/Q6231">
+        <placeName xml:lang="fra">Crémone</placeName>
+        <placeName xml:lang="ita">Cremona</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>45.13333333333333 10.024722222222222</geo>
+        </location>
+        <idno type="wikidata">Q6231</idno>
+      </place>
+      <place xml:id="Rotterdam" source="https://www.wikidata.org/wiki/Q34370">
+        <placeName xml:lang="fra">Rotterdam</placeName>
+        <placeName xml:lang="ita">Rotterdam</placeName>
+        <location>
+          <country>Pays-Bas</country>
+          <geo>51.92 4.48</geo>
+        </location>
+        <idno type="wikidata">Q34370</idno>
+      </place>
+      <place xml:id="Bristol" source="https://www.wikidata.org/wiki/Q23154">
+        <placeName xml:lang="fra">Bristol</placeName>
+        <placeName xml:lang="ita">Bristol</placeName>
+        <location>
+          <country>Royaume-Uni</country>
+          <geo>51.45361111111111 -2.5975</geo>
+        </location>
+        <idno type="wikidata">Q23154</idno>
+      </place>
+      <place xml:id="Nottingham" source="https://www.wikidata.org/wiki/Q41262">
+        <placeName xml:lang="fra">Nottingham</placeName>
+        <placeName xml:lang="ita">Nottingham</placeName>
+        <location>
+          <country>Royaume-Uni</country>
+          <geo>52.95333333333333 -1.15</geo>
+        </location>
+        <idno type="wikidata">Q41262</idno>
+      </place>
+      <place xml:id="Balsta" source="https://www.wikidata.org/wiki/Q661608">
+        <placeName xml:lang="fra">Bålsta</placeName>
+        <placeName xml:lang="ita">Bålsta</placeName>
+        <location>
+          <country>Suède</country>
+          <geo>59.551211514204 17.504091543838</geo>
+        </location>
+        <idno type="wikidata">Q661608</idno>
+      </place>
+      <place xml:id="Gizeh" source="https://www.wikidata.org/wiki/Q81788">
+        <placeName xml:lang="fra">Gizeh</placeName>
+        <placeName xml:lang="ita">Giza</placeName>
+        <location>
+          <country>Égypte</country>
+          <geo>29.987 31.2118</geo>
+        </location>
+        <idno type="wikidata">Q81788</idno>
+      </place>
+      <place xml:id="Ottawa" source="https://www.wikidata.org/wiki/Q1930">
+        <placeName xml:lang="fra">Ottawa</placeName>
+        <placeName xml:lang="ita">Ottawa</placeName>
+        <location>
+          <region type="continent">Amérique du Nord</region>
+          <country>Canada</country>
+          <geo>45.424722222222 -75.695</geo>
+        </location>
+        <idno type="wikidata">Q1930</idno>
+      </place>
+      <place xml:id="NewYork" source="https://www.wikidata.org/wiki/Q60">
+        <placeName xml:lang="fra">New York</placeName>
+        <placeName xml:lang="ita">New York</placeName>
+        <location>
+          <region type="continent">Amérique du Nord</region>
+          <country>États-Unis</country>
+          <geo>40.71277777777778 -74.00611111111111</geo>
+        </location>
+        <idno type="wikidata">Q60</idno>
+      </place>
+      <place xml:id="Washington" source="https://www.wikidata.org/wiki/Q1223">
+        <placeName xml:lang="fra">Washington</placeName>
+        <placeName xml:lang="ita">Washington</placeName>
+        <location>
+          <region type="continent">Amérique du Nord</region>
+          <country>États-Unis</country>
+          <geo>47.5 -120.5</geo>
+        </location>
+        <idno type="wikidata">Q1223</idno>
+      </place>
+      <place xml:id="Iran" source="https://www.wikidata.org/wiki/Q794">
+        <placeName xml:lang="fra">Iran</placeName>
+        <placeName xml:lang="ita">Iran</placeName>
+        <location>
+          <region type="continent">Asie</region>
+          <country>Iran</country>
+          <geo>32 53</geo>
+        </location>
+        <idno type="wikidata">Q794</idno>
+      </place>
+      <place xml:id="Suisse" source="https://www.wikidata.org/wiki/Q39">
+        <placeName xml:lang="fra">Suisse</placeName>
+        <placeName xml:lang="ita">Svizzera</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <geo>46.798562 8.231973</geo>
+        </location>
+        <idno type="wikidata">Q39</idno>
+      </place>
+      <place xml:id="Escorial" source="https://www.wikidata.org/wiki/Q371748">
+        <placeName xml:lang="fra">San Lorenzo de El Escorial</placeName>
+        <placeName xml:lang="ita">San Lorenzo de El Escorial</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Espagne</country>
+          <geo>40.59361111111111 -4.142777777777778</geo>
+        </location>
+        <idno type="wikidata">Q371748</idno>
+      </place>
+      <place xml:id="Varsovie" source="https://www.wikidata.org/wiki/Q270">
+        <placeName xml:lang="fra">Varsovie</placeName>
+        <placeName xml:lang="ita">Varsavia</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Pologne</country>
+          <geo>52.23 21.011111111111113</geo>
+        </location>
+        <idno type="wikidata">Q270</idno>
+      </place>
+      <place xml:id="Edimbourg" source="https://www.wikidata.org/wiki/Q23436">
+        <placeName xml:lang="fra">Édimbourg</placeName>
+        <placeName xml:lang="ita">Edimburgo</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Royaume-Uni</country>
+          <geo>55.95333333333333 -3.1891666666666665</geo>
+        </location>
+        <idno type="wikidata">Q23436</idno>
+      </place>
+      <place xml:id="SaintPetersbourg" source="https://www.wikidata.org/wiki/Q656">
+        <placeName xml:lang="fra">Saint-Pétersbourg</placeName>
+        <placeName xml:lang="ita">San Pietroburgo</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Russie</country>
+          <geo>59.95 30.316666666667</geo>
+        </location>
+        <idno type="wikidata">Q656</idno>
+      </place>
+      <place xml:id="Stockholm" source="https://www.wikidata.org/wiki/Q1754">
+        <placeName xml:lang="fra">Stockholm</placeName>
+        <placeName xml:lang="ita">Stoccolma</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Suède</country>
+          <geo>59.329444444444 18.068611111111</geo>
+        </location>
+        <idno type="wikidata">Q1754</idno>
+      </place>
+
+      <place xml:id="Cana"/>
+      <place xml:id="Eden" source=" https://www.wikidata.org/wiki/Q19014"/>
+      <place xml:id="BadenBaden" source=" https://www.wikidata.org/wiki/Q4100">
+        <placeName xml:lang="fra">Baden-Baden</placeName>
+        <placeName xml:lang="ita">Baden-Baden</placeName>
+        <location>
+          <country>Allemagne</country>
+          <geo>48.761944444444 8.2408333333333</geo>
+        </location>
+        <idno type="wikidata">Q4100</idno>
+      </place>
+      <place xml:id="Ratisbonne" source=" https://www.wikidata.org/wiki/Q2978">
+        <placeName xml:lang="fra">Ratisbonne</placeName>
+        <placeName xml:lang="ita">Ratisbona</placeName>
+        <location>
+          <country>Allemagne</country>
+          <geo>49.016666666666666 12.083333333333334</geo>
+        </location>
+        <idno type="wikidata">Q2978</idno>
+      </place>
+      <place xml:id="Arabie" source="https://www.wikidata.org/wiki/Q31945">
+        <placeName xml:lang="fra">Arabie</placeName>
+        <placeName xml:lang="ita">penisola araba</placeName>
+        <location>
+          <country>Arabie saoudite</country>
+          <geo>23 46</geo>
+        </location>
+        <idno type="wikidata">Q31945</idno>
+      </place>
+      <place xml:id="Alopece" source=" https://www.wikidata.org/wiki/Q2839314">
+        <placeName xml:lang="fra">Alopèce</placeName>
+        <placeName xml:lang="ita">Alopece</placeName>
+        <location>
+          <country>Athènes</country>
+          <geo>37.95 23.75</geo>
+        </location>
+        <idno type="wikidata">Q2839314</idno>
+      </place>
+      <place xml:id="WienerNeustadt" source=" https://www.wikidata.org/wiki/Q131612">
+        <placeName xml:lang="fra">Wiener Neustadt</placeName>
+        <placeName xml:lang="ita">Wiener Neustadt</placeName>
+        <location>
+          <country>Autriche</country>
+          <geo>47.816666666667 16.25</geo>
+        </location>
+        <idno type="wikidata">Q131612</idno>
+      </place>
+      <place xml:id="Nicomedie" source="https://www.wikidata.org/wiki/Q209349">
+        <placeName xml:lang="fra">Nicomédie</placeName>
+        <placeName xml:lang="ita">Nicomedia</placeName>
+        <location>
+          <country>Bithynie</country>
+          <geo>40.7625 29.9175</geo>
+        </location>
+        <idno type="wikidata">Q209349</idno>
+      </place>
+      <place xml:id="AixEnProvence" source=" https://www.wikidata.org/wiki/Q47465">
+        <placeName xml:lang="fra">Aix-en-Provence</placeName>
+        <placeName xml:lang="ita">Aix-en-Provence</placeName>
+        <location>
+          <country>France</country>
+          <geo>43.527777777778 5.4455555555556</geo>
+        </location>
+        <idno type="wikidata">Q47465</idno>
+      </place>
+      <place xml:id="Bourges" source=" https://www.wikidata.org/wiki/Q132404">
+        <placeName xml:lang="fra">Bourges</placeName>
+        <placeName xml:lang="ita">Bourges</placeName>
+        <location>
+          <country>France</country>
+          <geo>47.07944444444445 2.3958333333333335</geo>
+        </location>
+        <idno type="wikidata">Q132404</idno>
+      </place>
+      <place xml:id="Carcassonne" source=" https://www.wikidata.org/wiki/Q6582">
+        <placeName xml:lang="fra">Carcassonne</placeName>
+        <placeName xml:lang="ita">Carcassonne</placeName>
+        <location>
+          <country>France</country>
+          <geo>43.215833333333 2.3513888888889</geo>
+        </location>
+        <idno type="wikidata">Q6582</idno>
+      </place>
+      <place xml:id="Carpentras" source="https://www.wikidata.org/wiki/Q202560">
+        <placeName xml:lang="fra">Carpentras</placeName>
+        <placeName xml:lang="ita">Carpentras</placeName>
+        <location>
+          <country>France</country>
+          <geo>44.055 5.0480555555556</geo>
+        </location>
+        <idno type="wikidata">Q202560</idno>
+      </place>
+      <place xml:id="CondeSurLEscaut" source=" https://www.wikidata.org/wiki/Q494533">
+        <placeName xml:lang="fra">Condé-sur-l'Escaut</placeName>
+        <placeName xml:lang="ita">Condé-sur-l'Escaut</placeName>
+        <location>
+          <country>France</country>
+          <geo>50.449166666667 3.5905555555556</geo>
+        </location>
+        <idno type="wikidata">Q494533</idno>
+      </place>
+      <place xml:id="Douai" source=" https://www.wikidata.org/wiki/Q193826">
+        <placeName xml:lang="fra">Douai</placeName>
+        <placeName xml:lang="ita">Douai</placeName>
+        <location>
+          <country>France</country>
+          <geo>50.370833333333 3.0791666666667</geo>
+        </location>
+        <idno type="wikidata">Q193826</idno>
+      </place>
+      <place xml:id="SaillyAuBois" source="https://www.wikidata.org/wiki/Q1023399">
+        <placeName xml:lang="fra">Sailly-au-Bois</placeName>
+        <placeName xml:lang="ita">Sailly-au-Bois</placeName>
+        <location>
+          <country>France</country>
+          <geo>50.120555555556 2.5952777777778</geo>
+        </location>
+        <idno type="wikidata">Q1023399</idno>
+      </place>
+      <place xml:id="SaintMaximin" source="https://www.wikidata.org/wiki/Q676780">
+        <placeName xml:lang="fra">Saint-Maximin</placeName>
+        <placeName xml:lang="ita">Saint-Maximin</placeName>
+        <location>
+          <country>France</country>
+          <geo>49.221111111111 2.4466666666667</geo>
+        </location>
+        <idno type="wikidata">Q676780</idno>
+      </place>
+
+
+      <place xml:id="PaddanAram" source=" https://www.wikidata.org/wiki/Q1257454">
+        <placeName xml:lang="fra">Paddan-Aram</placeName>
+        <location/>
+        <idno type="wikidata">Q1257454</idno>
+      </place>
+      <place xml:id="Siegen" source=" https://www.wikidata.org/wiki/Q3167">
+        <placeName xml:lang="fra">Siegen</placeName>
+        <placeName xml:lang="ita">Siegen</placeName>
+        <location>
+          <country>Allemagne</country>
+          <geo>50.875555555556 8.0166666666667</geo>
+        </location>
+        <idno type="wikidata">Q3167</idno>
+      </place>
+      <place xml:id="Pliska" source=" https://www.wikidata.org/wiki/Q318889">
+        <placeName xml:lang="fra">Pliska</placeName>
+        <placeName xml:lang="ita">Pliska</placeName>
+        <location>
+          <country>Bulgarie</country>
+          <geo>43.362015 27.125411</geo>
+        </location>
+        <idno type="wikidata">Q318889</idno>
+      </place>
+      <place xml:id="Tenochtitlan" source=" https://www.wikidata.org/wiki/Q13695">
+        <placeName xml:lang="fra">Mexico-Tenochtitlan</placeName>
+        <placeName xml:lang="ita">Tenochtitlán</placeName>
+        <location>
+          <country>Empire aztèque</country>
+          <geo>19.435 -99.13138889</geo>
+        </location>
+        <idno type="wikidata">Q13695</idno>
+      </place>
+      <place xml:id="Pannonie" source=" https://www.wikidata.org/wiki/Q170062">
+        <placeName xml:lang="fra">Pannonie</placeName>
+        <placeName xml:lang="ita">Pannonia</placeName>
+        <location>
+          <country>Empire romain</country>
+          <geo>44.9 19.02</geo>
+        </location>
+        <idno type="wikidata">Q170062</idno>
+      </place>
+      <place xml:id="Odos" source=" https://www.wikidata.org/wiki/Q191085">
+        <placeName xml:lang="fra">Gascogne</placeName>
+        <placeName xml:lang="ita">Guascogna</placeName>
+        <location>
+          <country>France</country>
+          <geo>44 -0.5</geo>
+        </location>
+        <idno type="wikidata">Q191085</idno>
+      </place>
+      <place xml:id="LePuyEnVelay" source=" https://www.wikidata.org/wiki/Q184359">
+        <placeName xml:lang="fra">Le Puy-en-Velay</placeName>
+        <placeName xml:lang="ita">Le Puy-en-Velay</placeName>
+        <location>
+          <country>France</country>
+          <geo>45.043333333333 3.885</geo>
+        </location>
+        <idno type="wikidata">Q184359</idno>
+      </place>
+      <place xml:id="Noyon" source=" https://www.wikidata.org/wiki/Q49831">
+        <placeName xml:lang="fra">Noyon</placeName>
+        <placeName xml:lang="ita">Noyon</placeName>
+        <location>
+          <country>France</country>
+          <geo>49.581111111111 2.9988888888889</geo>
+        </location>
+        <idno type="wikidata">Q49831</idno>
+      </place>
+      <place xml:id="Pontoise" source=" https://www.wikidata.org/wiki/Q201352">
+        <placeName xml:lang="fra">Pontoise</placeName>
+        <placeName xml:lang="ita">Pontoise</placeName>
+        <location>
+          <country>France</country>
+          <geo>49.050833333333 2.1008333333333</geo>
+        </location>
+        <idno type="wikidata">Q201352</idno>
+      </place>
+      <place xml:id="Rethel" source=" https://www.wikidata.org/wiki/Q209790">
+        <placeName xml:lang="fra">Rethel</placeName>
+        <placeName xml:lang="ita">Rethel</placeName>
+        <location>
+          <country>France</country>
+          <geo>49.509722222222 4.3675</geo>
+        </location>
+        <idno type="wikidata">Q209790</idno>
+      </place>
+      <place xml:id="SaintMalo" source=" https://www.wikidata.org/wiki/Q163108">
+        <placeName xml:lang="fra">Saint-Malo</placeName>
+        <placeName xml:lang="ita">Saint-Malo</placeName>
+        <location>
+          <country>France</country>
+          <geo>48.64944444444444 -2.026111111111111</geo>
+        </location>
+        <idno type="wikidata">Q163108</idno>
+      </place>
+      <place xml:id="Valenciennes" source=" https://www.wikidata.org/wiki/Q163795">
+        <placeName xml:lang="fra">Valenciennes</placeName>
+        <placeName xml:lang="ita">Valenciennes</placeName>
+        <location>
+          <country>France</country>
+          <geo>50.35805555555555 3.5233333333333334</geo>
+        </location>
+        <idno type="wikidata">Q163795</idno>
+      </place>
+      <place xml:id="Vincennes" source=" https://www.wikidata.org/wiki/Q193819">
+        <placeName xml:lang="fra">Vincennes</placeName>
+        <placeName xml:lang="ita">Vincennes</placeName>
+        <location>
+          <country>France</country>
+          <geo>48.847777777778 2.4391666666667</geo>
+        </location>
+        <idno type="wikidata">Q193819</idno>
+      </place>
+      <place xml:id="ChateauDeBlois" source=" https://www.wikidata.org/wiki/Q4055">
+        <placeName xml:lang="fra">château de Blois</placeName>
+        <placeName xml:lang="ita">Castello di Blois</placeName>
+        <location>
+          <country>France</country>
+          <geo>47.585501 1.33095</geo>
+        </location>
+        <idno type="wikidata">Q4055</idno>
+      </place>
+      <place xml:id="PalaisDuLouvre" source=" https://www.wikidata.org/wiki/Q1075988">
+        <placeName xml:lang="fra">palais du Louvre</placeName>
+        <placeName xml:lang="ita">palazzo del Louvre</placeName>
+        <location>
+          <country>France</country>
+          <geo>48.861028 2.335886</geo>
+        </location>
+        <idno type="wikidata">Q1075988</idno>
+      </place>
+      <place xml:id="Lugdunum" source=" https://www.wikidata.org/wiki/Q665">
+        <placeName xml:lang="fra">Lugdunum</placeName>
+        <placeName xml:lang="ita">Lugdunum</placeName>
+        <location>
+          <country>Gaule</country>
+          <geo>45.759722222222 4.8194444444444</geo>
+        </location>
+        <idno type="wikidata">Q665</idno>
+      </place>
+      <place xml:id="Abdere" source=" https://www.wikidata.org/wiki/Q132527193">
+        <placeName xml:lang="fra">Abdère</placeName>
+        <placeName xml:lang="ita">Abdera (Tracia)</placeName>
+        <location>
+          <country>Grèce</country>
+          <geo>40.933714 24.973299</geo>
+        </location>
+        <idno type="wikidata">Q132527193</idno>
+      </place>
+      <place xml:id="Amphipolis" source=" https://www.wikidata.org/wiki/Q217414">
+        <placeName xml:lang="fra">Amphipolis</placeName>
+        <placeName xml:lang="ita">Anfipoli</placeName>
+        <location>
+          <country>Grèce</country>
+          <geo>40.823773 23.847767</geo>
+        </location>
+        <idno type="wikidata">Q217414</idno>
+      </place>
+      <place xml:id="Attique" source=" https://www.wikidata.org/wiki/Q122443">
+        <placeName xml:lang="fra">Attique</placeName>
+        <placeName xml:lang="ita">Attica</placeName>
+        <location>
+          <country>Grèce</country>
+          <geo>38 23.8</geo>
+        </location>
+        <idno type="wikidata">Q122443</idno>
+      </place>
+      <place xml:id="Elis" source=" https://www.wikidata.org/wiki/Q217667">
+        <placeName xml:lang="fra">Élis</placeName>
+        <placeName xml:lang="ita">Elide</placeName>
+        <location>
+          <country>Grèce</country>
+          <geo>37.89222222222222 21.374444444444446</geo>
+        </location>
+        <idno type="wikidata">Q217667</idno>
+      </place>
+      <place xml:id="Epidaure" source=" https://www.wikidata.org/wiki/Q233576">
+        <placeName xml:lang="fra">Épidaure</placeName>
+        <placeName xml:lang="ita">Epidauro</placeName>
+        <location>
+          <country>Grèce</country>
+          <geo>37.59777777777778 23.074444444444445</geo>
+        </location>
+        <idno type="wikidata">Q233576</idno>
+      </place>
+
+      <place xml:id="Tous" source=" https://www.wikidata.org/wiki/Q681427">
+        <placeName xml:lang="fra">Tous</placeName>
+        <placeName xml:lang="ita">Tus</placeName>
+        <location>
+          <country>Iran</country>
+          <geo>36.48613888888889 59.51755555555555</geo>
+        </location>
+        <idno type="wikidata">Q681427</idno>
+      </place>
+      <place xml:id="Bethsaide" source="https://www.wikidata.org/wiki/Q501773">
+        <placeName xml:lang="fra">Bethsaïde</placeName>
+        <placeName xml:lang="ita">Betsaida</placeName>
+        <location>
+          <country>Israël</country>
+          <geo>32.90995 35.63053611</geo>
+        </location>
+        <idno type="wikidata">Q501773</idno>
+      </place>
+      <place xml:id="Nazareth" source=" https://www.wikidata.org/wiki/Q430776">
+        <placeName xml:lang="fra">Nazareth</placeName>
+        <placeName xml:lang="ita">Nazareth</placeName>
+        <location>
+          <country>Israël</country>
+          <geo>32.702102777778 35.29785</geo>
+        </location>
+        <idno type="wikidata">Q430776</idno>
+      </place>
+      <place xml:id="Antium" source=" https://www.wikidata.org/wiki/Q16010710">
+        <placeName xml:lang="fra">Antium</placeName>
+        <placeName xml:lang="ita">Anzio</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>41.44830555555556 12.62861111111111</geo>
+        </location>
+        <idno type="wikidata">Q16010710</idno>
+      </place>
+      <place xml:id="Bagnacavallo" source=" https://www.wikidata.org/wiki/Q52957">
+        <placeName xml:lang="fra">Bagnacavallo</placeName>
+        <placeName xml:lang="ita">Bagnacavallo</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>44.4168618 11.9760633</geo>
+        </location>
+        <idno type="wikidata">Q52957</idno>
+      </place>
+      <place xml:id="Conegliano" source=" https://www.wikidata.org/wiki/Q47224">
+        <placeName xml:lang="fra">Conegliano</placeName>
+        <placeName xml:lang="ita">Conegliano</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>45.887222222222 12.296944444444</geo>
+        </location>
+        <idno type="wikidata">Q47224</idno>
+      </place>
+      <place xml:id="Lecce" source=" https://www.wikidata.org/wiki/Q13386">
+        <placeName xml:lang="fra">Lecce</placeName>
+        <placeName xml:lang="ita">Lecce</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>40.352011111111 18.169138888889</geo>
+        </location>
+        <idno type="wikidata">Q13386</idno>
+      </place>
+      <place xml:id="Mirandola" source=" https://www.wikidata.org/wiki/Q100065">
+        <placeName xml:lang="fra">Mirandola</placeName>
+        <placeName xml:lang="ita">Mirandola</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>44.88727 11.06603</geo>
+        </location>
+        <idno type="wikidata">Q100065</idno>
+      </place>
+      <place xml:id="MonteSanSavino" source=" https://www.wikidata.org/wiki/Q52086">
+        <placeName xml:lang="fra">Monte San Savino</placeName>
+        <placeName xml:lang="ita">Monte San Savino</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>43.330277777778 11.730833333333</geo>
+        </location>
+        <idno type="wikidata">Q52086</idno>
+      </place>
+      <place xml:id="Montevarchi" source=" https://www.wikidata.org/wiki/Q52089">
+        <placeName xml:lang="fra">Montevarchi</placeName>
+        <placeName xml:lang="ita">Montevarchi</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>43.523397222222 11.567866666667</geo>
+        </location>
+        <idno type="wikidata">Q52089</idno>
+      </place>
+      <place xml:id="Nola" source=" https://www.wikidata.org/wiki/Q72288">
+        <placeName xml:lang="fra">Nola</placeName>
+        <placeName xml:lang="ita">Nola</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>40.933333333333 14.533333333333</geo>
+        </location>
+        <idno type="wikidata">Q72288</idno>
+      </place>
+      <place xml:id="PoggioACaiano" source=" https://www.wikidata.org/wiki/Q20387">
+        <placeName xml:lang="fra">Poggio a Caiano</placeName>
+        <placeName xml:lang="ita">Poggio a Caiano</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>43.8155263 11.04400235</geo>
+        </location>
+        <idno type="wikidata">Q20387</idno>
+      </place>
+      <place xml:id="Porlezza" source=" https://www.wikidata.org/wiki/Q47510">
+        <placeName xml:lang="fra">Porlezza</placeName>
+        <placeName xml:lang="ita">Porlezza</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>46.033333333333 9.1333333333333</geo>
+        </location>
+        <idno type="wikidata">Q47510</idno>
+      </place>
+      <place xml:id="Pratovecchio" source=" https://www.wikidata.org/wiki/Q52096">
+        <placeName xml:lang="fra">Pratovecchio</placeName>
+        <placeName xml:lang="ita">Pratovecchio</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>43.787777777778 11.724444444444</geo>
+        </location>
+        <idno type="wikidata">Q52096</idno>
+      </place>
+      <place xml:id="ReggioNellEmilia" source=" https://www.wikidata.org/wiki/Q13360">
+        <placeName xml:lang="fra">Reggio d'Émilie</placeName>
+        <placeName xml:lang="ita">Reggio Emilia</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>44.7 10.633333333333</geo>
+        </location>
+        <idno type="wikidata">Q13360</idno>
+      </place>
+      <place xml:id="SanGimignano" source=" https://www.wikidata.org/wiki/Q91413">
+        <placeName xml:lang="fra">San Gimignano</placeName>
+        <placeName xml:lang="ita">San Gimignano</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>43.467719 11.043221</geo>
+        </location>
+        <idno type="wikidata">Q91413</idno>
+      </place>
+      <place xml:id="Savone" source=" https://www.wikidata.org/wiki/Q13320">
+        <placeName xml:lang="fra">Savone</placeName>
+        <placeName xml:lang="ita">Savona</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>44.308055555555555 8.481111111111112</geo>
+        </location>
+        <idno type="wikidata">Q13320</idno>
+      </place>
+      <place xml:id="Scolacium" source=" https://www.wikidata.org/wiki/Q1084264">
+        <placeName xml:lang="fra">Scolacium</placeName>
+        <placeName xml:lang="ita">Scolacium</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>38.80703408471585 16.59333979667778</geo>
+        </location>
+        <idno type="wikidata">Q1084264</idno>
+      </place>
+      <place xml:id="Seregno" source=" https://www.wikidata.org/wiki/Q40813">
+        <placeName xml:lang="fra">Seregno</placeName>
+        <placeName xml:lang="ita">Seregno</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>45.65 9.2</geo>
+        </location>
+        <idno type="wikidata">Q40813</idno>
+      </place>
+      <place xml:id="Sora" source=" https://www.wikidata.org/wiki/Q117382">
+        <placeName xml:lang="fra">Sora</placeName>
+        <placeName xml:lang="ita">Sora</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>41.716666666667 13.616666666667</geo>
+        </location>
+        <idno type="wikidata">Q117382</idno>
+      </place>
+      <place xml:id="Tarquinia" source=" https://www.wikidata.org/wiki/Q21580466">
+        <placeName xml:lang="fra">Tarquinia</placeName>
+        <placeName xml:lang="ita">Tarquinia</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>42.259257 11.801076</geo>
+        </location>
+        <idno type="wikidata">Q21580466</idno>
+      </place>
+      <place xml:id="Trente" source="https://www.wikidata.org/wiki/Q3376">
+        <placeName xml:lang="fra">Trente</placeName>
+        <placeName xml:lang="ita">Trento</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>46.06666667 11.11666667</geo>
+        </location>
+        <idno type="wikidata">Q3376</idno>
+      </place>
+      <place xml:id="Treviglio" source=" https://www.wikidata.org/wiki/Q101685">
+        <placeName xml:lang="fra">Treviglio</placeName>
+        <placeName xml:lang="ita">Treviglio</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>45.521388888889 9.5927777777778</geo>
+        </location>
+        <idno type="wikidata">Q101685</idno>
+      </place>
+      <place xml:id="Vicchio" source=" https://www.wikidata.org/wiki/Q82880">
+        <placeName xml:lang="fra">Vicchio</placeName>
+        <placeName xml:lang="ita">Vicchio</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>43.933333333333 11.466666666667</geo>
+        </location>
+        <idno type="wikidata">Q82880</idno>
+      </place>
+      <place xml:id="Vigevano" source=" https://www.wikidata.org/wiki/Q40832">
+        <placeName xml:lang="fra">Vigevano</placeName>
+        <placeName xml:lang="ita">Vigevano</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>45.316666666667 8.8666666666667</geo>
+        </location>
+        <idno type="wikidata">Q40832</idno>
+      </place>
+      <place xml:id="Samarie" source=" https://www.wikidata.org/wiki/Q1294629">
+        <placeName xml:lang="fra">Samarie</placeName>
+        <placeName xml:lang="ita">Samaria</placeName>
+        <location>
+          <country>Jordanie</country>
+          <geo>32.275 35.19</geo>
+        </location>
+        <idno type="wikidata">Q1294629</idno>
+      </place>
+      <place xml:id="Leeuwarden" source=" https://www.wikidata.org/wiki/Q25390">
+        <placeName xml:lang="fra">Leuvarde</placeName>
+        <placeName xml:lang="ita">Leeuwarden</placeName>
+        <location>
+          <country>Pays-Bas</country>
+          <geo>53.2 5.7833333333333</geo>
+        </location>
+        <idno type="wikidata">Q25390</idno>
+      </place>
+      <place xml:id="VilaVicosa" source=" https://www.wikidata.org/wiki/Q1013623">
+        <placeName xml:lang="fra">Vila Viçosa</placeName>
+        <placeName xml:lang="ita">Vila Viçosa</placeName>
+        <location>
+          <country>Portugal</country>
           <geo>38.75 -7.4333333333333</geo>
         </location>
         <idno type="wikidata">Q1013623</idno>
       </place>
+      <place xml:id="Treves" source=" https://www.wikidata.org/wiki/Q666165">
+        <placeName xml:lang="fra">Augusta Treverorum</placeName>
+        <placeName xml:lang="ita">Augusta Treverorum</placeName>
+        <location>
+          <country>Rome antique</country>
+          <geo>49.7597 6.64402</geo>
+        </location>
+        <idno type="wikidata">Q666165</idno>
+      </place>
+      <place xml:id="ProvinceDAfrique" source=" https://www.wikidata.org/wiki/Q181238">
+        <placeName xml:lang="fra">province d'Afrique</placeName>
+        <placeName xml:lang="ita">Africa</placeName>
+        <location>
+          <country>Rome antique</country>
+          <geo>31.8 12.74</geo>
+        </location>
+        <idno type="wikidata">Q181238</idno>
+      </place>
+      <place xml:id="Amase" source=" https://www.wikidata.org/wiki/Q27088966">
+        <placeName xml:lang="fra">Amasée</placeName>
+        <placeName xml:lang="ita">Amasea</placeName>
+        <location>
+          <country>Royaume du Pont</country>
+        </location>
+        <idno type="wikidata">Q27088966</idno>
+      </place>
+      <place xml:id="PalaisDePlacentia" source=" https://www.wikidata.org/wiki/Q1424839">
+        <placeName xml:lang="fra">palais de Placentia</placeName>
+        <placeName xml:lang="ita">Palace of Placentia</placeName>
+        <location>
+          <country>Royaume-Uni</country>
+          <geo>51.482222222222 -0.0066666666666667</geo>
+        </location>
+        <idno type="wikidata">Q1424839</idno>
+      </place>
+      <place xml:id="Terni" source=" https://www.wikidata.org/wiki/Q8621">
+        <placeName xml:lang="fra">Terni</placeName>
+        <placeName xml:lang="ita">Terni</placeName>
+        <location>
+          <country>République romaine</country>
+          <geo>42.56077083 12.6467816</geo>
+        </location>
+        <idno type="wikidata">Q8621</idno>
+      </place>
+      <place xml:id="Sirmium" source=" https://www.wikidata.org/wiki/Q833060">
+        <placeName xml:lang="fra">Sirmium</placeName>
+        <placeName xml:lang="ita">Sirmio</placeName>
+        <location>
+          <country>Serbie</country>
+          <geo>44.96611111111111 19.610555555555557</geo>
+        </location>
+        <idno type="wikidata">Q833060</idno>
+      </place>
+      <place xml:id="Melide" source=" https://www.wikidata.org/wiki/Q69981">
+        <placeName xml:lang="fra">Melide</placeName>
+        <placeName xml:lang="ita">Melide</placeName>
+        <location>
+          <country>Suisse</country>
+          <geo>45.95 8.95</geo>
+        </location>
+        <idno type="wikidata">Q69981</idno>
+      </place>
+      <place xml:id="AntiocheDePisidie" source=" https://www.wikidata.org/wiki/Q579468">
+        <placeName xml:lang="fra">Antioche de Pisidie</placeName>
+        <placeName xml:lang="ita">Antiochia di Pisidia</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>38.306111111111 31.189166666667</geo>
+        </location>
+        <idno type="wikidata">Q579468</idno>
+      </place>
+      <place xml:id="Halicarnasse" source="https://www.wikidata.org/wiki/Q5843680">
+        <placeName xml:lang="fra">Halicarnasse</placeName>
+        <placeName xml:lang="ita">Alicarnasso</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>37.037778 27.424167</geo>
+        </location>
+        <idno type="wikidata">Q5843680</idno>
+      </place>
+      <place xml:id="Lampsaque" source=" https://www.wikidata.org/wiki/Q1229422">
+        <placeName xml:lang="fra">Lampsaque</placeName>
+        <placeName xml:lang="ita">Lampsaco</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>40.343889 26.683611</geo>
+        </location>
+        <idno type="wikidata">Q1229422</idno>
+      </place>
+      <place xml:id="Nicee" source=" https://www.wikidata.org/wiki/Q739037">
+        <placeName xml:lang="fra">Nicée</placeName>
+        <placeName xml:lang="ita">Nicea</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>40.429 29.7195</geo>
+        </location>
+        <idno type="wikidata">Q739037</idno>
+      </place>
+      <place xml:id="Priene" source=" https://www.wikidata.org/wiki/Q142819">
+        <placeName xml:lang="fra">Priène</placeName>
+        <placeName xml:lang="ita">Priene</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>37.659722 27.297778</geo>
+        </location>
+        <idno type="wikidata">Q142819</idno>
+      </place>
+      <place xml:id="Teos" source=" https://www.wikidata.org/wiki/Q17586">
+        <placeName xml:lang="fra">Téos</placeName>
+        <placeName xml:lang="ita">Teo</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>38.177222222222 26.785</geo>
+        </location>
+        <idno type="wikidata">Q17586</idno>
+      </place>
+      <place xml:id="PaysDeGessen" source=" https://www.wikidata.org/wiki/Q771345">
+        <placeName xml:lang="fra">Helwan</placeName>
+        <placeName xml:lang="ita">Helwan</placeName>
+        <location>
+          <country>Égypte</country>
+          <geo>29.8493 31.3327</geo>
+        </location>
+        <idno type="wikidata">Q771345</idno>
+      </place>
+      <place xml:id="Bethleem" source="https://www.wikidata.org/wiki/Q5776">
+        <placeName xml:lang="fra">Bethléem</placeName>
+        <placeName xml:lang="ita">Betlemme</placeName>
+        <location>
+          <country>État de Palestine</country>
+          <geo>31.704444444444 35.206111111111</geo>
+        </location>
+        <idno type="wikidata">Q5776</idno>
+      </place>
+      <place xml:id="Jericho" source=" https://www.wikidata.org/wiki/Q5687">
+        <placeName xml:lang="fra">Jéricho</placeName>
+        <placeName xml:lang="ita">Gerico</placeName>
+        <location>
+          <country>État de Palestine</country>
+          <geo>31.856111111111 35.463055555556</geo>
+        </location>
+        <idno type="wikidata">Q5687</idno>
+      </place>
+      <place xml:id="Canaan" source="https://www.wikidata.org/wiki/Q163329">
+        <placeName xml:lang="fra">Canaan</placeName>
+        <placeName xml:lang="ita">Cananea</placeName>
+        <location>
+          <region type="continent">Asie</region>
+          <geo>32.766667 35.333333</geo>
+        </location>
+        <idno type="wikidata">Q163329</idno>
+      </place>
+      <place xml:id="Bactriane" source=" https://www.wikidata.org/wiki/Q132646">
+        <placeName xml:lang="fra">Bactriane</placeName>
+        <placeName xml:lang="ita">Battria</placeName>
+        <location>
+          <region type="continent">Asie</region>
+          <country>Afghanistan</country>
+          <geo>36.758056 66.898889</geo>
+        </location>
+        <idno type="wikidata">Q132646</idno>
+      </place>
+      <place xml:id="Palestine" source=" https://www.wikidata.org/wiki/Q23792">
+        <placeName xml:lang="fra">Palestine</placeName>
+        <placeName xml:lang="ita">Palestina</placeName>
+        <location>
+          <region type="continent">Asie</region>
+          <country>Israël</country>
+          <geo>31.625321 35.145264</geo>
+        </location>
+        <idno type="wikidata">Q23792</idno>
+      </place>
+      <place xml:id="Valladolid" source=" https://www.wikidata.org/wiki/Q8356">
+        <placeName xml:lang="fra">Valladolid</placeName>
+        <placeName xml:lang="ita">Valladolid</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Espagne</country>
+          <geo>41.651980555556 -4.7285611111111</geo>
+        </location>
+        <idno type="wikidata">Q8356</idno>
+      </place>
+      <place xml:id="Jativa" source=" https://www.wikidata.org/wiki/Q738013">
+        <placeName xml:lang="fra">Xàtiva</placeName>
+        <placeName xml:lang="ita">Xàtiva</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Espagne</country>
+          <geo>38.9887291 -0.5191539</geo>
+        </location>
+        <idno type="wikidata">Q738013</idno>
+      </place>
+      <place xml:id="AlbeLaLongue" source=" https://www.wikidata.org/wiki/Q335070">
+        <placeName xml:lang="fra">Albe la Longue</placeName>
+        <placeName xml:lang="ita">Alba Longa</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Rome antique</country>
+          <geo>41.74691 12.65026</geo>
+        </location>
+        <idno type="wikidata">Q335070</idno>
+      </place>
+      <place xml:id="Zurich" source=" https://www.wikidata.org/wiki/Q72">
+        <placeName xml:lang="fra">Zurich</placeName>
+        <placeName xml:lang="ita">Zurigo</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Suisse</country>
+          <geo>47.37444444444444 8.54111111111111</geo>
+        </location>
+        <idno type="wikidata">Q72</idno>
+      </place>
+
+      <place xml:id="Kos" source="https://www.wikidata.org/wiki/Q187027">
+        <placeName xml:lang="fra">Kos</placeName>
+        <placeName xml:lang="ita">Coo</placeName>
+        <location>
+          <country>Grèce</country>
+          <geo>36.815277777778 27.110277777778</geo>
+        </location>
+        <idno type="wikidata">Q187027</idno>
+      </place>
+      <place xml:id="EleusisGrece" source="https://www.wikidata.org/wiki/Q204905">
+        <placeName xml:lang="fra">Éleusis</placeName>
+        <placeName xml:lang="ita">Eleusi</placeName>
+        <location>
+          <country>Grèce</country>
+          <geo>38.04138889 23.54527778</geo>
+        </location>
+        <idno type="wikidata">Q204905</idno>
+      </place>
+      <place xml:id="Camaldoli" source="https://www.wikidata.org/wiki/Q2019442">
+        <placeName xml:lang="fra">Camaldoli</placeName>
+        <placeName xml:lang="ita">Camaldoli</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>43.783333333333 11.816666666667</geo>
+        </location>
+        <idno type="wikidata">Q2019442</idno>
+      </place>
+      <place xml:id="CastelnuovoScrivia" source=" https://www.wikidata.org/wiki/Q17338">
+        <placeName xml:lang="fra">Castelnuovo Scrivia</placeName>
+        <placeName xml:lang="ita">Castelnuovo Scrivia</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>44.981388888889 8.8822222222222</geo>
+        </location>
+        <idno type="wikidata">Q17338</idno>
+      </place>
+      <place xml:id="CittaDellaPieve" source=" https://www.wikidata.org/wiki/Q20409">
+        <placeName xml:lang="fra">Città della Pieve</placeName>
+        <placeName xml:lang="ita">Città della Pieve</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>42.95214982 12.00253241</geo>
+        </location>
+        <idno type="wikidata">Q20409</idno>
+      </place>
+      <place xml:id="Forli" source="https://www.wikidata.org/wiki/Q13367">
+        <placeName xml:lang="fra">Forlì</placeName>
+        <placeName xml:lang="ita">Forlì</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>44.22277777777778 12.04138888888889</geo>
+        </location>
+        <idno type="wikidata">Q13367</idno>
+      </place>
+      <place xml:id="Pompei" source="https://www.wikidata.org/wiki/Q43332">
+        <placeName xml:lang="fra">Pompéi</placeName>
+        <placeName xml:lang="ita">Pompei</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>40.75055555555556 14.489722222222222</geo>
+        </location>
+        <idno type="wikidata">Q43332</idno>
+      </place>
+      <place xml:id="Elbe" source="https://www.wikidata.org/wiki/Q45328">
+        <placeName xml:lang="fra">île d'Elbe</placeName>
+        <placeName xml:lang="ita">isola d'Elba</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>42.78 10.275</geo>
+        </location>
+        <idno type="wikidata">Q45328</idno>
+      </place>
+      <place xml:id="Garama" source="https://www.wikidata.org/wiki/Q80783442">
+        <location>
+          <country>Libye</country>
+        </location>
+        <idno type="wikidata">Q80783442</idno>
+      </place>
+      <place xml:id="Assos" source="https://www.wikidata.org/wiki/Q744631">
+        <placeName xml:lang="fra">Assos</placeName>
+        <placeName xml:lang="ita">Asso</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>39.490556 26.336667</geo>
+        </location>
+        <idno type="wikidata">Q744631</idno>
+      </place>
+      <place xml:id="Colophon" source=" https://www.wikidata.org/wiki/Q1142488">
+        <placeName xml:lang="fra">Colophon</placeName>
+        <placeName xml:lang="ita">Colofone</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>38.11555556 27.14222222</geo>
+        </location>
+        <idno type="wikidata">Q1142488</idno>
+      </place>
+      <place xml:id="Caunos" source="https://www.wikidata.org/wiki/Q608095">
+        <placeName xml:lang="fra">Kaunos</placeName>
+        <placeName xml:lang="ita">Cauno</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>36.828275 28.625838</geo>
+        </location>
+        <idno type="wikidata">Q608095</idno>
+      </place>
+      <place xml:id="Irlande" source="https://www.wikidata.org/wiki/Q22890">
+        <placeName xml:lang="fra">Irlande</placeName>
+        <placeName xml:lang="ita">Irlanda</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Irlande</country>
+          <geo>53.351 -7.921</geo>
+        </location>
+        <idno type="wikidata">Q22890</idno>
+      </place>
+
+
+      <place xml:id="Hippone" source="https://www.wikidata.org/wiki/Q858024">
+        <placeName xml:lang="fra">Hippone</placeName>
+        <placeName xml:lang="ita">Ippona</placeName>
+        <location>
+          <country>Algérie</country>
+          <geo>36.8825 7.75</geo>
+        </location>
+        <idno type="wikidata">Q858024</idno>
+      </place>
+      <place xml:id="Gath" source="https://www.wikidata.org/wiki/Q1444404">
+        <placeName xml:lang="fra">Desamparados (canton)</placeName>
+        <placeName xml:lang="ita">cantone di Desamparados</placeName>
+        <location>
+          <country>Costa Rica</country>
+          <geo>9.81333333 -84.04888889</geo>
+        </location>
+        <idno type="wikidata">Q1444404</idno>
+      </place>
+      <place xml:id="Italica" source="https://www.wikidata.org/wiki/Q658893">
+        <placeName xml:lang="fra">Italica</placeName>
+        <placeName xml:lang="ita">Italica</placeName>
+        <location>
+          <country>Espagne</country>
+          <geo>37.44119 -6.0445003</geo>
+        </location>
+        <idno type="wikidata">Q658893</idno>
+      </place>
+      <place xml:id="Formia" source="https://www.wikidata.org/wiki/Q128086">
+        <placeName xml:lang="fra">Formia</placeName>
+        <placeName xml:lang="ita">Formia</placeName>
+        <location>
+          <country>Italie</country>
+          <geo>41.256388888889 13.606944444444</geo>
+        </location>
+        <idno type="wikidata">Q128086</idno>
+      </place>
+      <place xml:id="EauxCutiliennes" source="https://www.wikidata.org/wiki/Q383071">
+        <placeName xml:lang="fra">Eaux Cutiliennes</placeName>
+        <placeName xml:lang="ita">Aquae Cutiliae</placeName>
+        <location>
+          <country>Rome antique</country>
+          <geo>42.380104 13.008757</geo>
+        </location>
+        <idno type="wikidata">Q383071</idno>
+      </place>
+      <place xml:id="Hispanie" source="https://www.wikidata.org/wiki/Q186513">
+        <placeName xml:lang="fra">Hispanie</placeName>
+        <placeName xml:lang="ita">Spagna romana</placeName>
+        <location>
+          <country>Rome antique</country>
+          <geo>40.21 -4.35</geo>
+        </location>
+        <idno type="wikidata">Q186513</idno>
+      </place>
+      <place xml:id="HamptonCourt" source="https://www.wikidata.org/wiki/Q205666">
+        <placeName xml:lang="fra">château de Hampton Court</placeName>
+        <placeName xml:lang="ita">Hampton Court</placeName>
+        <location>
+          <country>Royaume-Uni</country>
+          <geo>51.4034 -0.337499</geo>
+        </location>
+        <idno type="wikidata">Q205666</idno>
+      </place>
+      <place xml:id="Gebze" source="https://www.wikidata.org/wiki/Q206116">
+        <placeName xml:lang="fra">Gebze</placeName>
+        <placeName xml:lang="ita">Gebze</placeName>
+        <location>
+          <country>Turquie</country>
+          <geo>40.802777777778 29.430555555556</geo>
+        </location>
+        <idno type="wikidata">Q206116</idno>
+      </place>
+      <place xml:id="Gomara" source="https://www.wikidata.org/wiki/Q837777">
+        <placeName xml:lang="fra">Gómara</placeName>
+        <placeName xml:lang="ita">Gómara</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Espagne</country>
+          <geo>41.623055555556 -2.2255555555556</geo>
+        </location>
+        <idno type="wikidata">Q837777</idno>
+      </place>
+      <place xml:id="CuresSabini" source="https://www.wikidata.org/wiki/Q2246183">
+        <placeName xml:lang="fra">Cures Sabini</placeName>
+        <placeName xml:lang="ita">Cures Sabini</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Italie</country>
+          <geo>42.182513 12.686649</geo>
+        </location>
+        <idno type="wikidata">Q2246183</idno>
+      </place>
+      <place xml:id="Geneve" source="https://www.wikidata.org/wiki/Q71">
+        <placeName xml:lang="fra">Genève</placeName>
+        <placeName xml:lang="ita">Ginevra</placeName>
+        <location>
+          <region type="continent">Europe</region>
+          <country>Suisse</country>
+          <geo>46.2 6.15</geo>
+        </location>
+        <idno type="wikidata">Q71</idno>
+      </place>
+
+
+
+
+
+
+      <place xml:id="Transylvanie" source="https://www.wikidata.org/wiki/Q39473">
+        <placeName xml:lang="fra">Transylvanie</placeName>
+        <placeName xml:lang="ita">Transilvania</placeName>
+        <idno type="wikidata">Q39473</idno>
+      </place>
+      <place xml:id="Trastevere" source="https://www.wikidata.org/wiki/Q914255">
+        <placeName xml:lang="fra">Trastevere</placeName>
+        <placeName xml:lang="ita">Trastevere</placeName>
+        <idno type="wikidata">Q914255</idno>
+      </place>
+      <place xml:id="PontDeLArche" source="https://www.wikidata.org/wiki/Q202561">
+        <placeName xml:lang="fra">Pont-de-l'Arche</placeName>
+        <placeName xml:lang="ita">Pont-de-l'Arche</placeName>
+        <idno type="wikidata">Q202561</idno>
+      </place>
+      <place xml:id="FribourgEnBrisgau" source="https://www.wikidata.org/wiki/Q2833">
+        <placeName xml:lang="fra">Fribourg-en-Brisgau</placeName>
+        <placeName xml:lang="ita">Friburgo in Brisgovia</placeName>
+        <idno type="wikidata">Q2833</idno>
+      </place>
+      <place xml:id="FleuveThermodon" source="https://www.wikidata.org/wiki/Q684421">
+        <placeName xml:lang="fra">Thermodon</placeName>
+        <placeName xml:lang="ita">Termodonte</placeName>
+        <idno type="wikidata">Q684421</idno>
+      </place>
+      <place xml:id="Barcelone" source="https://www.wikidata.org/wiki/Q1492">
+        <placeName xml:lang="fra">Barcelone</placeName>
+        <placeName xml:lang="ita">Barcellona</placeName>
+        <idno type="wikidata">Q1492</idno>
+      </place>
+      <place xml:id="Saragosse" source="https://www.wikidata.org/wiki/Q10305">
+        <placeName xml:lang="fra">Saragosse</placeName>
+        <placeName xml:lang="ita">Saragozza</placeName>
+        <idno type="wikidata">Q10305</idno>
+      </place>
+      <place xml:id="Antella" source="https://www.wikidata.org/wiki/Q18486358">
+        <placeName xml:lang="fra">Antella</placeName>
+        <placeName xml:lang="ita">Antella</placeName>
+        <idno type="wikidata">Q18486358</idno>
+      </place>
+      <place xml:id="Galluzzo" source="https://www.wikidata.org/wiki/Q1062876">
+        <placeName xml:lang="fra">Galluzzo</placeName>
+        <placeName xml:lang="ita">Galluzzo</placeName>
+        <idno type="wikidata">Q1062876</idno>
+      </place>
+      <place xml:id="Pratolino" source="https://www.wikidata.org/wiki/Q18487285">
+        <placeName xml:lang="fra">Pratolino</placeName>
+        <placeName xml:lang="ita">Pratolino</placeName>
+        <idno type="wikidata">Q18487285</idno>
+      </place>
+      <place xml:id="Prato" source="https://www.wikidata.org/wiki/Q13377">
+        <placeName xml:lang="fra">Prato</placeName>
+        <placeName xml:lang="ita">Prato</placeName>
+        <idno type="wikidata">Q13377</idno>
+      </place>
+      <place xml:id="Grassina" source="https://www.wikidata.org/wiki/Q18486956">
+        <placeName xml:lang="fra">Grassina</placeName>
+        <placeName xml:lang="ita">Grassina</placeName>
+        <idno type="wikidata">Q18486956</idno>
+      </place>
+      <place xml:id="Ema" source="https://www.wikidata.org/wiki/Q3051943">
+        <placeName xml:lang="fra">Ema</placeName>
+        <placeName xml:lang="ita">Ema</placeName>
+        <idno type="wikidata">Q3051943</idno>
+      </place>
+      <place xml:id="Canope" source="https://www.wikidata.org/wiki/Q1145180">
+        <placeName xml:lang="fra">Canope</placeName>
+        <placeName xml:lang="ita">Canopo</placeName>
+        <idno type="wikidata">Q1145180</idno>
+      </place>
+      <place xml:id="Lavinium" source="https://www.wikidata.org/wiki/Q1352586">
+        <placeName xml:lang="fra">Lavinium</placeName>
+        <placeName xml:lang="ita">Lavinio</placeName>
+        <idno type="wikidata">Q1352586</idno>
+      </place>
+      <place xml:id="Phocis" source="https://www.wikidata.org/wiki/Q2637650">
+        <placeName xml:lang="fra">Phocide</placeName>
+        <placeName xml:lang="ita">Focide</placeName>
+        <idno type="wikidata">Q2637650</idno>
+      </place>
+      <place xml:id="Scythie" source="https://www.wikidata.org/wiki/Q845909">
+        <placeName xml:lang="fra">Scythie</placeName>
+        <placeName xml:lang="ita">Scizia</placeName>
+        <idno type="wikidata">Q845909</idno>
+      </place>
+      <place xml:id="ValleeDeJosaphat" source="https://www.wikidata.org/wiki/Q531729">
+        <placeName xml:lang="fra">vallée de Josaphat</placeName>
+        <placeName xml:lang="ita">valle di Giosafat</placeName>
+        <idno type="wikidata">Q531729</idno>
+      </place>
+      <place xml:id="Dardanelles" source="https://www.wikidata.org/wiki/Q6514">
+        <placeName xml:lang="fra">Dardanelles</placeName>
+        <placeName xml:lang="ita">Dardanelli</placeName>
+        <idno type="wikidata">Q6514</idno>
+      </place>
+      <place xml:id="Gadara" source="https://www.wikidata.org/wiki/Q56322109">
+        <placeName xml:lang="fra">Gadara</placeName>
+        <placeName xml:lang="ita">Gadara</placeName>
+        <idno type="wikidata">Q56322109</idno>
+      </place>
+      <place xml:id="Majorque" source="https://www.wikidata.org/wiki/Q8828">
+        <placeName xml:lang="fra">Majorque</placeName>
+        <placeName xml:lang="ita">Maiorca</placeName>
+        <idno type="wikidata">Q8828</idno>
+      </place>
+      <place xml:id="Minorque" source="https://www.wikidata.org/wiki/Q52636">
+        <placeName xml:lang="fra">Minorque</placeName>
+        <placeName xml:lang="ita">Minorca</placeName>
+        <idno type="wikidata">Q52636</idno>
+      </place>
+      <place xml:id="Bithynie" source="https://www.wikidata.org/wiki/Q373189">
+        <placeName xml:lang="fra">Bithynie</placeName>
+        <placeName xml:lang="ita">Bitinia</placeName>
+        <idno type="wikidata">Q373189</idno>
+      </place>
+      <place xml:id="Cyzique" source="https://www.wikidata.org/wiki/Q615449">
+        <placeName xml:lang="fra">Cyzique</placeName>
+        <placeName xml:lang="ita">Cizico</placeName>
+        <idno type="wikidata">Q615449</idno>
+      </place>
+      <place xml:id="Phoenice" source="https://www.wikidata.org/wiki/Q781463">
+        <placeName xml:lang="fra">Phoenice</placeName>
+        <placeName xml:lang="ita">Fenice</placeName>
+        <idno type="wikidata">Q781463</idno>
+      </place>
+      <place xml:id="Lycie" source="https://www.wikidata.org/wiki/Q18927">
+        <placeName xml:lang="fra">Lycie</placeName>
+        <placeName xml:lang="ita">Licia</placeName>
+        <idno type="wikidata">Q18927</idno>
+      </place>
+      <place xml:id="Potidee" source="https://www.wikidata.org/wiki/Q999468">
+        <placeName xml:lang="fra">Potidée</placeName>
+        <placeName xml:lang="ita">Potidea</placeName>
+        <idno type="wikidata">Q999468</idno>
+      </place>
+      <place xml:id="Epernay" source="https://www.wikidata.org/wiki/Q205537">
+        <placeName xml:lang="fra">Épernay</placeName>
+        <placeName xml:lang="ita">Épernay</placeName>
+        <idno type="wikidata">Q205537</idno>
+      </place>
+      <place xml:id="Guyenne" source="https://www.wikidata.org/wiki/Q849324">
+        <placeName xml:lang="fra">Guyenne</placeName>
+        <placeName xml:lang="ita">Guienna</placeName>
+        <idno type="wikidata">Q849324</idno>
+      </place>
+      <place xml:id="PlaceSanGiovanniFlorence" source="https://www.wikidata.org/wiki/Q3902306">
+        <placeName xml:lang="fra">place San Giovanni</placeName>
+        <placeName xml:lang="ita">piazza San Giovanni</placeName>
+        <idno type="wikidata">Q3902306</idno>
+      </place>
+      <place xml:id="Sauveterre" source="https://www.wikidata.org/wiki/Q379982">
+        <placeName xml:lang="fra">Sauveterre</placeName>
+        <placeName xml:lang="ita">Sauveterre</placeName>
+        <idno type="wikidata">Q379982</idno>
+      </place>
+      <place xml:id="SaintBertrandDeComminges" source="https://www.wikidata.org/wiki/Q632081">
+        <placeName xml:lang="fra">Saint-Bertrand-de-Comminges</placeName>
+        <placeName xml:lang="ita">Saint-Bertrand-de-Comminges</placeName>
+        <idno type="wikidata">Q632081</idno>
+      </place>
       <place xml:id="Lenoncourt" source="https://www.wikidata.org/wiki/Q217373">
+        <placeName xml:lang="fra">Lenoncourt</placeName>
+        <placeName xml:lang="ita">Lenoncourt</placeName>
         <location>
           <geo>48.666111111111 6.3036111111111</geo>
         </location>
@@ -48,30 +1461,40 @@
         <idno type="wikidata">Q2738954</idno>
       </place>
       <place xml:id="Arce" source="https://www.wikidata.org/wiki/Q116423">
+        <placeName xml:lang="fra">Arce</placeName>
+        <placeName xml:lang="ita">Arce</placeName>
         <location>
           <geo>41.583333333333 13.583333333333</geo>
         </location>
         <idno type="wikidata">Q116423</idno>
       </place>
       <place xml:id="Vignola" source="https://www.wikidata.org/wiki/Q100111">
+        <placeName xml:lang="fra">Vignola</placeName>
+        <placeName xml:lang="ita">Vignola</placeName>
         <location>
           <geo>44.480833333333 11.002222222222</geo>
         </location>
         <idno type="wikidata">Q100111</idno>
       </place>
       <place xml:id="Abruzzes" source="https://www.wikidata.org/wiki/Q1284">
+        <placeName xml:lang="fra">Abruzzes</placeName>
+        <placeName xml:lang="ita">Abruzzo</placeName>
         <location>
           <geo>42.216666666667 13.833333333333</geo>
         </location>
         <idno type="wikidata">Q1284</idno>
       </place>
       <place xml:id="Basilicate" source="https://www.wikidata.org/wiki/Q1452">
+        <placeName xml:lang="fra">Basilicate</placeName>
+        <placeName xml:lang="ita">Basilicata</placeName>
         <location>
           <geo>40.5 16.5</geo>
         </location>
         <idno type="wikidata">Q1452</idno>
       </place>
       <place xml:id="Soest" source="https://www.wikidata.org/wiki/Q6149">
+        <placeName xml:lang="fra">Soest</placeName>
+        <placeName xml:lang="ita">Soest</placeName>
         <location>
           <geo>51.571111111111 8.1091666666667</geo>
         </location>
@@ -82,90 +1505,112 @@
         <idno type="wikidata">Q1120415</idno>
       </place>
       <place xml:id="Carmania" source="https://www.wikidata.org/wiki/Q1734044">
+        <placeName xml:lang="fra">Carmanie</placeName>
+        <placeName xml:lang="ita">Carmania</placeName>
         <location>
           <geo>30.2907 57.0679</geo>
         </location>
         <idno type="wikidata">Q1734044</idno>
       </place>
       <place xml:id="Thermopyles" source="https://www.wikidata.org/wiki/Q194450">
+        <placeName xml:lang="fra">Thermopyles</placeName>
+        <placeName xml:lang="ita">Termopili</placeName>
         <location>
           <geo>38.79555555555555 22.536666666666665</geo>
         </location>
         <idno type="wikidata">Q194450</idno>
       </place>
-      <place xml:id="EleusiGrece" source="https://www.wikidata.org/wiki/Q204905">
-        <location>
-          <geo>38.04138889 23.54527778</geo>
-        </location>
-        <idno type="wikidata">Q204905</idno>
-      </place>
       <place xml:id="Pella" source="https://www.wikidata.org/wiki/Q213679">
+        <placeName xml:lang="fra">Pella</placeName>
+        <placeName xml:lang="ita">Pella</placeName>
         <location>
           <geo>40.76 22.519167</geo>
         </location>
         <idno type="wikidata">Q213679</idno>
       </place>
       <place xml:id="Cyrene" source="https://www.wikidata.org/wiki/Q44112">
+        <placeName xml:lang="fra">Cyrène</placeName>
+        <placeName xml:lang="ita">Cirene</placeName>
         <location>
           <geo>32.816666666667 21.85</geo>
         </location>
         <idno type="wikidata">Q44112</idno>
       </place>
       <place xml:id="Smyrne" source="https://www.wikidata.org/wiki/Q1379299">
+        <placeName xml:lang="fra">Smyrne</placeName>
+        <placeName xml:lang="ita">Smirne</placeName>
         <location>
           <geo>38.41861111111111 27.142836111111112</geo>
         </location>
         <idno type="wikidata">Q1379299</idno>
       </place>
       <place xml:id="IlesBaleares" source="https://www.wikidata.org/wiki/Q5765">
+        <placeName xml:lang="fra">îles Baléares</placeName>
+        <placeName xml:lang="ita">isole Baleari</placeName>
         <location>
           <geo>39.5 3</geo>
         </location>
         <idno type="wikidata">Q5765</idno>
       </place>
       <place xml:id="Chiaravalle" source="https://www.wikidata.org/wiki/Q123941">
+        <placeName xml:lang="fra">Chiaravalle</placeName>
+        <placeName xml:lang="ita">Chiaravalle</placeName>
         <location>
           <geo>43.599669444444 13.325680555556</geo>
         </location>
         <idno type="wikidata">Q123941</idno>
       </place>
       <place xml:id="Larissa" source="https://www.wikidata.org/wiki/Q178405">
+        <placeName xml:lang="fra">Larissa</placeName>
+        <placeName xml:lang="ita">Larissa</placeName>
         <location>
           <geo>39.638493 22.413061</geo>
         </location>
         <idno type="wikidata">Q178405</idno>
       </place>
       <place xml:id="Philippes" source="https://www.wikidata.org/wiki/Q379652">
+        <placeName xml:lang="fra">Philippes</placeName>
+        <placeName xml:lang="ita">Filippi</placeName>
         <location>
           <geo>41.012072 24.284576</geo>
         </location>
         <idno type="wikidata">Q379652</idno>
       </place>
       <place xml:id="Murano" source="https://www.wikidata.org/wiki/Q52437">
+        <placeName xml:lang="fra">Murano</placeName>
+        <placeName xml:lang="ita">Murano</placeName>
         <location>
           <geo>45.4575 12.35361111111111</geo>
         </location>
         <idno type="wikidata">Q52437</idno>
       </place>
       <place xml:id="Mesopotamie" source="https://www.wikidata.org/wiki/Q11767">
+        <placeName xml:lang="fra">Mésopotamie</placeName>
+        <placeName xml:lang="ita">Mesopotamia</placeName>
         <location>
           <geo>33.7 43.5</geo>
         </location>
         <idno type="wikidata">Q11767</idno>
       </place>
       <place xml:id="Sardes" source="https://www.wikidata.org/wiki/Q232615">
+        <placeName xml:lang="fra">Sardes</placeName>
+        <placeName xml:lang="ita">Sardi</placeName>
         <location>
           <geo>38.488333 28.040278</geo>
         </location>
         <idno type="wikidata">Q232615</idno>
       </place>
       <place xml:id="Lleida" source="https://www.wikidata.org/wiki/Q15090">
+        <placeName xml:lang="fra">Lleida</placeName>
+        <placeName xml:lang="ita">Lleida</placeName>
         <location>
           <geo>41.616666666667 0.63333333333333</geo>
         </location>
         <idno type="wikidata">Q15090</idno>
       </place>
       <place xml:id="Camarina" source="https://www.wikidata.org/wiki/Q854843">
+        <placeName xml:lang="fra">Camarina</placeName>
+        <placeName xml:lang="ita">Camarina</placeName>
         <location>
           <geo>36.872063 14.447679</geo>
         </location>
@@ -176,90 +1621,120 @@
         <idno type="wikidata">Q1035211</idno>
       </place>
       <place xml:id="Kayseri" source="https://www.wikidata.org/wiki/Q48338">
+        <placeName xml:lang="fra">Kayseri</placeName>
+        <placeName xml:lang="ita">Kayseri</placeName>
         <location>
           <geo>38.7225 35.4875</geo>
         </location>
         <idno type="wikidata">Q48338</idno>
       </place>
       <place xml:id="Cilicie" source="https://www.wikidata.org/wiki/Q620864">
+        <placeName xml:lang="fra">Cilicie</placeName>
+        <placeName xml:lang="ita">Cilicia</placeName>
         <location>
           <geo>36.985 35.12</geo>
         </location>
         <idno type="wikidata">Q620864</idno>
       </place>
       <place xml:id="Santorin" source="https://www.wikidata.org/wiki/Q129296">
+        <placeName xml:lang="fra">Santorin</placeName>
+        <placeName xml:lang="ita">Santorini</placeName>
         <location>
           <geo>36.415 25.4325</geo>
         </location>
         <idno type="wikidata">Q129296</idno>
       </place>
       <place xml:id="Thirassia" source="https://www.wikidata.org/wiki/Q598563">
+        <placeName xml:lang="fra">Thirassia</placeName>
+        <placeName xml:lang="ita">Therasia</placeName>
         <location>
           <geo>36.433333333333 25.333333333333</geo>
         </location>
         <idno type="wikidata">Q598563</idno>
       </place>
       <place xml:id="Therma" source="https://www.wikidata.org/wiki/Q628768">
+        <placeName xml:lang="fra">Therma</placeName>
+        <placeName xml:lang="ita">Therma</placeName>
         <location>
           <geo>40.55 23.016611111111</geo>
         </location>
         <idno type="wikidata">Q628768</idno>
       </place>
       <place xml:id="Helice" source="https://www.wikidata.org/wiki/Q1432654">
+        <placeName xml:lang="fra">Hélice</placeName>
+        <placeName xml:lang="ita">Elice</placeName>
         <location>
           <geo>38.222049 22.131793</geo>
         </location>
         <idno type="wikidata">Q1432654</idno>
       </place>
       <place xml:id="Bouras" source="https://www.wikidata.org/wiki/Q3555318">
+        <placeName xml:lang="fra">Bouras</placeName>
+        <placeName xml:lang="ita">Bura</placeName>
         <location>
           <geo>38.142006 22.231166</geo>
         </location>
         <idno type="wikidata">Q3555318</idno>
       </place>
       <place xml:id="Tarragone" source="https://www.wikidata.org/wiki/Q15088">
+        <placeName xml:lang="fra">Tarragone</placeName>
+        <placeName xml:lang="ita">Tarragona</placeName>
         <location>
           <geo>41.1175 1.2527777777777778</geo>
         </location>
         <idno type="wikidata">Q15088</idno>
       </place>
       <place xml:id="Corse" source="https://www.wikidata.org/wiki/Q14112">
+        <placeName xml:lang="fra">Corse</placeName>
+        <placeName xml:lang="ita">Corsica</placeName>
         <location>
           <geo>42.15 9.0833333333333</geo>
         </location>
         <idno type="wikidata">Q14112</idno>
       </place>
       <place xml:id="Megaro" source="https://www.wikidata.org/wiki/Q6982112">
+        <placeName xml:lang="fra">Megaro</placeName>
+        <placeName xml:lang="ita">Megaro</placeName>
         <location>
           <geo>40.11333333 21.265</geo>
         </location>
         <idno type="wikidata">Q6982112</idno>
       </place>
       <place xml:id="Beotie" source="https://www.wikidata.org/wiki/Q187570">
+        <placeName xml:lang="fra">Béotie</placeName>
+        <placeName xml:lang="ita">Beozia</placeName>
         <location>
           <geo>38.9 22.5333</geo>
         </location>
         <idno type="wikidata">Q187570</idno>
       </place>
       <place xml:id="Leucade" source="https://www.wikidata.org/wiki/Q190138">
+        <placeName xml:lang="fra">Leucade</placeName>
+        <placeName xml:lang="ita">Leucade</placeName>
         <location>
           <geo>38.717778 20.643889</geo>
         </location>
         <idno type="wikidata">Q190138</idno>
       </place>
       <place xml:id="Peluse" source="https://www.wikidata.org/wiki/Q1145715">
+        <placeName xml:lang="fra">Péluse</placeName>
+        <placeName xml:lang="ita">Pelusio</placeName>
         <location>
           <geo>31.05 32.6</geo>
         </location>
         <idno type="wikidata">Q1145715</idno>
       </place>
       <place xml:id="Margiane" source="https://www.wikidata.org/wiki/Q154974">
+        <placeName xml:lang="fra">Margiane</placeName>
+        <placeName xml:lang="ita">Margiana</placeName>
         <location>
           <geo>37.663333333333334 62.17638888888889</geo>
         </location>
         <idno type="wikidata">Q154974</idno>
       </place>
       <place xml:id="Epire" source="https://www.wikidata.org/wiki/Q565751">
+        <placeName xml:lang="fra">Épire</placeName>
+        <placeName xml:lang="ita">Epiro</placeName>
         <location>
           <geo>39.737 20.704</geo>
         </location>
@@ -270,6 +1745,8 @@
         <idno type="wikidata">Q25373</idno>
       </place>
       <place xml:id="PlaceMaubert" source="https://www.wikidata.org/wiki/Q3030249">
+        <placeName xml:lang="fra">place Maubert</placeName>
+        <placeName xml:lang="ita">place Maubert</placeName>
         <location>
           <geo>48.8501 2.3488</geo>
         </location>
@@ -280,426 +1757,560 @@
         <idno type="wikidata">Q2983763</idno>
       </place>
       <place xml:id="IleNotreDame" source="https://www.wikidata.org/wiki/Q1845956">
+        <placeName xml:lang="fra">île Notre-Dame</placeName>
+        <placeName xml:lang="ita">île Notre-Dame</placeName>
         <location>
           <geo>48.8523 2.35515</geo>
         </location>
         <idno type="wikidata">Q1845956</idno>
       </place>
       <place xml:id="Pergame" source="https://www.wikidata.org/wiki/Q18986">
+        <placeName xml:lang="fra">Pergame</placeName>
+        <placeName xml:lang="ita">Pergamo</placeName>
         <location>
           <geo>39.116667 27.183333</geo>
         </location>
         <idno type="wikidata">Q18986</idno>
       </place>
       <place xml:id="Ecbatane" source="https://www.wikidata.org/wiki/Q696193">
+        <placeName xml:lang="fra">Ecbatane</placeName>
+        <placeName xml:lang="ita">Ecbatana</placeName>
         <location>
           <geo>34.8065 48.516247</geo>
         </location>
         <idno type="wikidata">Q696193</idno>
       </place>
       <place xml:id="MontsCerauniens" source="https://www.wikidata.org/wiki/Q1054699">
+        <placeName xml:lang="fra">monts Cérauniens</placeName>
+        <placeName xml:lang="ita">monti Cerauni</placeName>
         <location>
           <geo>40.198085 19.638963</geo>
         </location>
         <idno type="wikidata">Q1054699</idno>
       </place>
       <place xml:id="Cnossos" source="https://www.wikidata.org/wiki/Q173527">
+        <placeName xml:lang="fra">Cnossos</placeName>
+        <placeName xml:lang="ita">Cnosso</placeName>
         <location>
           <geo>35.297961111111 25.163155555556</geo>
         </location>
         <idno type="wikidata">Q173527</idno>
       </place>
       <place xml:id="Gythio" source="https://www.wikidata.org/wiki/Q992256">
+        <placeName xml:lang="fra">Gythio</placeName>
+        <placeName xml:lang="ita">Giteo</placeName>
         <location>
           <geo>36.76166667 22.56611111</geo>
         </location>
         <idno type="wikidata">Q992256</idno>
       </place>
       <place xml:id="Akhmim" source="https://www.wikidata.org/wiki/Q340572">
+        <placeName xml:lang="fra">Akhmîm</placeName>
+        <placeName xml:lang="ita">Akhmim</placeName>
         <location>
           <geo>26.564166666667 31.746111111111</geo>
         </location>
         <idno type="wikidata">Q340572</idno>
       </place>
       <place xml:id="RoyaumeDuPont" source="https://www.wikidata.org/wiki/Q7380487">
+        <placeName xml:lang="fra">royaume du Pont</placeName>
+        <placeName xml:lang="ita">regno del Ponto</placeName>
         <location>
           <geo>40.65 35.833333333333</geo>
         </location>
         <idno type="wikidata">Q7380487</idno>
       </place>
       <place xml:id="Hebron" source="https://www.wikidata.org/wiki/Q168225">
+        <placeName xml:lang="fra">Hébron</placeName>
+        <placeName xml:lang="ita">Hebron</placeName>
         <location>
           <geo>31.535 35.098611111111</geo>
         </location>
         <idno type="wikidata">Q168225</idno>
       </place>
       <place xml:id="PalaisTuileries" source="https://www.wikidata.org/wiki/Q234364">
+        <placeName xml:lang="fra">palais des Tuileries</placeName>
+        <placeName xml:lang="ita">palazzo delle Tuileries</placeName>
         <location>
           <geo>48.86222222222222 2.3311111111111114</geo>
         </location>
         <idno type="wikidata">Q234364</idno>
       </place>
       <place xml:id="Soissons" source="https://www.wikidata.org/wiki/Q167152">
+        <placeName xml:lang="fra">Soissons</placeName>
+        <placeName xml:lang="ita">Soissons</placeName>
         <location>
           <geo>49.381111111111 3.3225</geo>
         </location>
         <idno type="wikidata">Q167152</idno>
       </place>
       <place xml:id="Portus" source="https://www.wikidata.org/wiki/Q2037271">
+        <placeName xml:lang="fra">Portus</placeName>
+        <placeName xml:lang="ita">Portus</placeName>
         <location>
           <geo>41.77916667 12.26666667</geo>
         </location>
         <idno type="wikidata">Q2037271</idno>
       </place>
       <place xml:id="Pasargades" source="https://www.wikidata.org/wiki/Q230025">
+        <placeName xml:lang="fra">Pasargades</placeName>
+        <placeName xml:lang="ita">Pasargade</placeName>
         <location>
           <geo>30.2 53.179444444444</geo>
         </location>
         <idno type="wikidata">Q230025</idno>
       </place>
       <place xml:id="Chiusi" source="https://www.wikidata.org/wiki/Q91185">
+        <placeName xml:lang="fra">Chiusi</placeName>
+        <placeName xml:lang="ita">Chiusi</placeName>
         <location>
           <geo>43.016666666667 11.95</geo>
         </location>
         <idno type="wikidata">Q91185</idno>
       </place>
       <place xml:id="LaodiceeDuLycos" source="https://www.wikidata.org/wiki/Q849709">
+        <placeName xml:lang="fra">Laodicée du Lycos</placeName>
+        <placeName xml:lang="ita">Laodicea al Lico</placeName>
         <location>
           <geo>37.835833333333 29.1075</geo>
         </location>
         <idno type="wikidata">Q849709</idno>
       </place>
       <place xml:id="Ceryneia" source="https://www.wikidata.org/wiki/Q12879058">
+        <placeName xml:lang="fra">Cérynie</placeName>
+        <placeName xml:lang="ita">Cerinea</placeName>
         <location>
           <geo>38.1604 22.1436</geo>
         </location>
         <idno type="wikidata">Q12879058</idno>
       </place>
       <place xml:id="BoisDeVincennes" source="https://www.wikidata.org/wiki/Q271639">
+        <placeName xml:lang="fra">bois de Vincennes</placeName>
+        <placeName xml:lang="ita">bosco di Vincennes</placeName>
         <location>
           <geo>48.82805555555556 2.4330555555555557</geo>
         </location>
         <idno type="wikidata">Q271639</idno>
       </place>
       <place xml:id="Soucy" source="https://www.wikidata.org/wiki/Q208733">
+        <placeName xml:lang="fra">Soucy</placeName>
+        <placeName xml:lang="ita">Soucy</placeName>
         <location>
           <geo>48.249444444444 3.3241666666667</geo>
         </location>
         <idno type="wikidata">Q208733</idno>
       </place>
       <place xml:id="TellBasta" source="https://www.wikidata.org/wiki/Q603841">
+        <placeName xml:lang="fra">Tell Basta</placeName>
+        <placeName xml:lang="ita">Tell Basta</placeName>
         <location>
           <geo>30.572777777778 31.51</geo>
         </location>
         <idno type="wikidata">Q603841</idno>
       </place>
       <place xml:id="Tarse" source="https://www.wikidata.org/wiki/Q134287">
+        <placeName xml:lang="fra">Tarse</placeName>
+        <placeName xml:lang="ita">Tarso</placeName>
         <location>
           <geo>36.916666666667 34.9</geo>
         </location>
         <idno type="wikidata">Q134287</idno>
       </place>
       <place xml:id="Ashkelon" source="https://www.wikidata.org/wiki/Q60956">
+        <placeName xml:lang="fra">Ashkelon</placeName>
+        <placeName xml:lang="ita">Ascalona</placeName>
         <location>
           <geo>31.665833333333 34.566388888889</geo>
         </location>
         <idno type="wikidata">Q60956</idno>
       </place>
       <place xml:id="ArmenieMineure" source="https://www.wikidata.org/wiki/Q1148125">
+        <placeName xml:lang="fra">Arménie Mineure</placeName>
+        <placeName xml:lang="ita">Armenia Minore</placeName>
         <location>
           <geo>40.69 39.63</geo>
         </location>
         <idno type="wikidata">Q1148125</idno>
       </place>
       <place xml:id="Bucephalie" source="https://www.wikidata.org/wiki/Q786725">
+        <placeName xml:lang="fra">Bucéphalie</placeName>
+        <placeName xml:lang="ita">Bucefala</placeName>
         <location>
           <geo>32.93111111111111 73.73083333333334</geo>
         </location>
         <idno type="wikidata">Q786725</idno>
       </place>
       <place xml:id="Lysimacheia" source="https://www.wikidata.org/wiki/Q517690">
+        <placeName xml:lang="fra">Lysimachie</placeName>
+        <placeName xml:lang="ita">Lisimachia</placeName>
         <location>
           <geo>40.58 26.88</geo>
         </location>
         <idno type="wikidata">Q517690</idno>
       </place>
       <place xml:id="Siguenza" source="https://www.wikidata.org/wiki/Q47475">
+        <placeName xml:lang="fra">Sigüenza</placeName>
+        <placeName xml:lang="ita">Sigüenza</placeName>
         <location>
           <geo>41.069166666667 -2.6391666666667</geo>
         </location>
         <idno type="wikidata">Q47475</idno>
       </place>
       <place xml:id="Erice" source="https://www.wikidata.org/wiki/Q192917">
+        <placeName xml:lang="fra">Erice</placeName>
+        <placeName xml:lang="ita">Erice</placeName>
         <location>
           <geo>38.0375 12.5875</geo>
         </location>
         <idno type="wikidata">Q192917</idno>
       </place>
       <place xml:id="Milet" source="https://www.wikidata.org/wiki/Q169460">
+        <placeName xml:lang="fra">Milet</placeName>
+        <placeName xml:lang="ita">Mileto</placeName>
         <location>
           <geo>37.531111 27.275556</geo>
         </location>
         <idno type="wikidata">Q169460</idno>
       </place>
       <place xml:id="Persepolis" source="https://www.wikidata.org/wiki/Q129072">
+        <placeName xml:lang="fra">Persépolis</placeName>
+        <placeName xml:lang="ita">Persepoli</placeName>
         <location>
           <geo>29.935 52.89</geo>
         </location>
         <idno type="wikidata">Q129072</idno>
       </place>
       <place xml:id="Thermo" source="https://www.wikidata.org/wiki/Q13389655">
+        <placeName xml:lang="fra">Thermo</placeName>
+        <placeName xml:lang="ita">Termo</placeName>
         <location>
           <geo>38.5739 21.6674</geo>
         </location>
         <idno type="wikidata">Q13389655</idno>
       </place>
       <place xml:id="Etolie" source="https://www.wikidata.org/wiki/Q26857">
+        <placeName xml:lang="fra">Étolie</placeName>
+        <placeName xml:lang="ita">Etolia</placeName>
         <location>
           <geo>38.616666666667 21.4</geo>
         </location>
         <idno type="wikidata">Q26857</idno>
       </place>
-      <place xml:id="Cos" source="https://www.wikidata.org/wiki/Q187027">
-        <location>
-          <geo>36.815277777778 27.110277777778</geo>
-        </location>
-        <idno type="wikidata">Q187027</idno>
-      </place>
       <place xml:id="Phenicie" source="https://www.wikidata.org/wiki/Q41642">
+        <placeName xml:lang="fra">Phénicie</placeName>
+        <placeName xml:lang="ita">Fenicia</placeName>
         <location>
           <geo>34.116667 35.65</geo>
         </location>
         <idno type="wikidata">Q41642</idno>
       </place>
       <place xml:id="LePiree" source="https://www.wikidata.org/wiki/Q13426467">
+        <placeName xml:lang="fra">Le Pirée</placeName>
+        <placeName xml:lang="ita">Il Pireo</placeName>
         <location>
           <geo>37.937222222222225 23.64472222222222</geo>
         </location>
         <idno type="wikidata">Q13426467</idno>
       </place>
       <place xml:id="Tigranakert" source="https://www.wikidata.org/wiki/Q720583">
+        <placeName xml:lang="fra">Tigranakert</placeName>
+        <placeName xml:lang="ita">Tigranocefba</placeName>
         <location>
           <geo>38.14222222 41.00138889</geo>
         </location>
         <idno type="wikidata">Q720583</idno>
       </place>
       <place xml:id="IleDePharos" source="https://www.wikidata.org/wiki/Q2696558">
+        <placeName xml:lang="fra">île de Pharos</placeName>
+        <placeName xml:lang="ita">isola di Faro</placeName>
         <location>
           <geo>31.214166666667 29.885</geo>
         </location>
         <idno type="wikidata">Q2696558</idno>
       </place>
       <place xml:id="IleElephantine" source="https://www.wikidata.org/wiki/Q284009">
+        <placeName xml:lang="fra">île Éléphantine</placeName>
+        <placeName xml:lang="ita">isola Elefantina</placeName>
         <location>
           <geo>24.09 32.89</geo>
         </location>
         <idno type="wikidata">Q284009</idno>
       </place>
       <place xml:id="Phrygie" source="https://www.wikidata.org/wiki/Q32579">
+        <placeName xml:lang="fra">Phrygie</placeName>
+        <placeName xml:lang="ita">Frigia</placeName>
         <location>
           <geo>39 31</geo>
         </location>
         <idno type="wikidata">Q32579</idno>
       </place>
       <place xml:id="Paphos" source="https://www.wikidata.org/wiki/Q180918">
+        <placeName xml:lang="fra">Paphos</placeName>
+        <placeName xml:lang="ita">Pafo</placeName>
         <location>
           <geo>34.77612852 32.42651039</geo>
         </location>
         <idno type="wikidata">Q180918</idno>
       </place>
       <place xml:id="Tolede" source="https://www.wikidata.org/wiki/Q5836">
+        <placeName xml:lang="fra">Tolède</placeName>
+        <placeName xml:lang="ita">Toledo</placeName>
         <location>
           <geo>39.866666666667 -4.0333333333333</geo>
         </location>
         <idno type="wikidata">Q5836</idno>
       </place>
       <place xml:id="IleBerezan" source="https://www.wikidata.org/wiki/Q9454297">
+        <placeName xml:lang="fra">île Berezan</placeName>
+        <placeName xml:lang="ita">isola di Berezan'</placeName>
         <location>
           <geo>46.598333333333336 31.411944444444444</geo>
         </location>
         <idno type="wikidata">Q9454297</idno>
       </place>
       <place xml:id="Heraklion" source="https://www.wikidata.org/wiki/Q160544">
+        <placeName xml:lang="fra">Héraklion</placeName>
+        <placeName xml:lang="ita">Candia</placeName>
         <location>
           <geo>35.34027777777778 25.134444444444444</geo>
         </location>
         <idno type="wikidata">Q160544</idno>
       </place>
       <place xml:id="BozcaadaIlcesi" source="https://www.wikidata.org/wiki/Q10259759">
+        <placeName xml:lang="fra">Bozcaada</placeName>
+        <placeName xml:lang="ita">Tenedo</placeName>
         <location>
           <geo>39.821944444444 26.028888888889</geo>
         </location>
         <idno type="wikidata">Q10259759</idno>
       </place>
       <place xml:id="Tanagra" source="https://www.wikidata.org/wiki/Q779310">
+        <placeName xml:lang="fra">Tanagra</placeName>
+        <placeName xml:lang="ita">Tanagra</placeName>
         <location>
           <geo>38.32738 23.53655</geo>
         </location>
         <idno type="wikidata">Q779310</idno>
       </place>
       <place xml:id="Eubee" source="https://www.wikidata.org/wiki/Q173096">
+        <placeName xml:lang="fra">Eubée</placeName>
+        <placeName xml:lang="ita">Eubea</placeName>
         <location>
           <geo>38.5 24</geo>
         </location>
         <idno type="wikidata">Q173096</idno>
       </place>
       <place xml:id="Meroe" source="https://www.wikidata.org/wiki/Q5780">
+        <placeName xml:lang="fra">Méroé</placeName>
+        <placeName xml:lang="ita">Meroe</placeName>
         <location>
           <geo>16.935138888889 33.75075</geo>
         </location>
         <idno type="wikidata">Q5780</idno>
       </place>
       <place xml:id="Massada" source="https://www.wikidata.org/wiki/Q186312">
+        <placeName xml:lang="fra">Massada</placeName>
+        <placeName xml:lang="ita">Masada</placeName>
         <location>
           <geo>31.315555555556 35.353888888889</geo>
         </location>
         <idno type="wikidata">Q186312</idno>
       </place>
       <place xml:id="Etrurie" source="https://www.wikidata.org/wiki/Q206730">
+        <placeName xml:lang="fra">Étrurie</placeName>
+        <placeName xml:lang="ita">Etruria</placeName>
         <location>
           <geo>42.227871 11.838912</geo>
         </location>
         <idno type="wikidata">Q206730</idno>
       </place>
       <place xml:id="Tournai" source="https://www.wikidata.org/wiki/Q173219">
+        <placeName xml:lang="fra">Tournai</placeName>
+        <placeName xml:lang="ita">Tournai</placeName>
         <location>
           <geo>50.605555555555554 3.388055555555556</geo>
         </location>
         <idno type="wikidata">Q173219</idno>
       </place>
       <place xml:id="Turquie" source="https://www.wikidata.org/wiki/Q43">
+        <placeName xml:lang="fra">Turquie</placeName>
+        <placeName xml:lang="ita">Turchia</placeName>
         <location>
           <geo>39 36</geo>
         </location>
         <idno type="wikidata">Q43</idno>
       </place>
       <place xml:id="Palmyre" source="https://www.wikidata.org/wiki/Q5747">
+        <placeName xml:lang="fra">Palmyre</placeName>
+        <placeName xml:lang="ita">Palmira</placeName>
         <location>
           <geo>34.550381 38.269791</geo>
         </location>
         <idno type="wikidata">Q5747</idno>
       </place>
       <place xml:id="LaValette" source="https://www.wikidata.org/wiki/Q23800">
+        <placeName xml:lang="fra">La Valette</placeName>
+        <placeName xml:lang="ita">La Valletta</placeName>
         <location>
           <geo>35.897777777778 14.5125</geo>
         </location>
         <idno type="wikidata">Q23800</idno>
       </place>
       <place xml:id="Istanbul" source="https://www.wikidata.org/wiki/Q406">
+        <placeName xml:lang="fra">Istanbul</placeName>
+        <placeName xml:lang="ita">Istanbul</placeName>
         <location>
           <geo>41.01 28.960277777778</geo>
         </location>
         <idno type="wikidata">Q406</idno>
       </place>
       <place xml:id="Hawara" source="https://www.wikidata.org/wiki/Q26237">
+        <placeName xml:lang="fra">Hawara</placeName>
+        <placeName xml:lang="ita">Hawara</placeName>
         <location>
           <geo>29.274 30.899</geo>
         </location>
         <idno type="wikidata">Q26237</idno>
       </place>
       <place xml:id="Glasgow" source="https://www.wikidata.org/wiki/Q4093">
+        <placeName xml:lang="fra">Glasgow</placeName>
+        <placeName xml:lang="ita">Glasgow</placeName>
         <location>
           <geo>55.861111111111114 -4.25</geo>
         </location>
         <idno type="wikidata">Q4093</idno>
       </place>
       <place xml:id="Fano" source="https://www.wikidata.org/wiki/Q13142">
+        <placeName xml:lang="fra">Fano</placeName>
+        <placeName xml:lang="ita">Fano</placeName>
         <location>
           <geo>43.8425 13.01361111111111</geo>
         </location>
         <idno type="wikidata">Q13142</idno>
       </place>
       <place xml:id="Croatie" source="https://www.wikidata.org/wiki/Q224">
+        <placeName xml:lang="fra">Croatie</placeName>
+        <placeName xml:lang="ita">Croazia</placeName>
         <location>
           <geo>45.25 15.466667</geo>
         </location>
         <idno type="wikidata">Q224</idno>
       </place>
       <place xml:id="CampelloSulClitunno" source="https://www.wikidata.org/wiki/Q20146">
+        <placeName xml:lang="fra">Campello sul Clitunno</placeName>
+        <placeName xml:lang="ita">Campello sul Clitunno</placeName>
         <location>
           <geo>42.82007258 12.77692185</geo>
         </location>
         <idno type="wikidata">Q20146</idno>
       </place>
       <place xml:id="Bodrum" source="https://www.wikidata.org/wiki/Q1760178">
+        <placeName xml:lang="fra">Bodrum</placeName>
+        <placeName xml:lang="ita">Bodrum</placeName>
         <location>
           <geo>43.776907 11.258475</geo>
         </location>
         <idno type="wikidata">Q1760178</idno>
       </place>
       <place xml:id="Cythere" source="https://www.wikidata.org/wiki/Q207239">
+        <placeName xml:lang="fra">Cythère</placeName>
+        <placeName xml:lang="ita">Citera</placeName>
         <location>
           <geo>36.2575 22.9975</geo>
         </location>
         <idno type="wikidata">Q207239</idno>
       </place>
       <place xml:id="Izmir" source="https://www.wikidata.org/wiki/Q35997">
+        <placeName xml:lang="fra">Izmir</placeName>
+        <placeName xml:lang="ita">Smirne</placeName>
         <location>
           <geo>38.41273 27.13838</geo>
         </location>
         <idno type="wikidata">Q35997</idno>
       </place>
       <place xml:id="Priverno" source="https://www.wikidata.org/wiki/Q128139">
+        <placeName xml:lang="fra">Priverno</placeName>
+        <placeName xml:lang="ita">Priverno</placeName>
         <location>
           <geo>41.466666666667 13.183333333333</geo>
         </location>
         <idno type="wikidata">Q128139</idno>
       </place>
       <place xml:id="LeCaire" source="https://www.wikidata.org/wiki/Q85">
+        <placeName xml:lang="fra">Le Caire</placeName>
+        <placeName xml:lang="ita">Il Cairo</placeName>
         <location>
           <geo>30.044444444444444 31.235833333333332</geo>
         </location>
         <idno type="wikidata">Q85</idno>
       </place>
       <place xml:id="Sparte" source="https://www.wikidata.org/wiki/Q5690">
+        <placeName xml:lang="fra">Sparte</placeName>
+        <placeName xml:lang="ita">Sparta</placeName>
         <location>
           <geo>37.081944444444 22.423611111111</geo>
         </location>
         <idno type="wikidata">Q5690</idno>
       </place>
       <place xml:id="Heliopolis" source="https://www.wikidata.org/wiki/Q191687">
+        <placeName xml:lang="fra">Héliopolis</placeName>
+        <placeName xml:lang="ita">Eliopoli</placeName>
         <location>
           <geo>30.129527777778 31.288888888889</geo>
         </location>
         <idno type="wikidata">Q191687</idno>
       </place>
       <place xml:id="Marsique" source="https://www.wikidata.org/wiki/Q954684">
+        <placeName xml:lang="fra">Marsique</placeName>
+        <placeName xml:lang="ita">Marsica</placeName>
         <location>
           <geo>42.047027777778 13.438055555556</geo>
         </location>
         <idno type="wikidata">Q954684</idno>
       </place>
       <place xml:id="Marches" source="https://www.wikidata.org/wiki/Q1279">
+        <placeName xml:lang="fra">Marches</placeName>
+        <placeName xml:lang="ita">Marche</placeName>
         <location>
           <geo>43.316666666667 13</geo>
         </location>
         <idno type="wikidata">Q1279</idno>
       </place>
       <place xml:id="Cingoli" source="https://www.wikidata.org/wiki/Q73649">
+        <placeName xml:lang="fra">Cingoli</placeName>
+        <placeName xml:lang="ita">Cingoli</placeName>
         <location>
           <geo>43.37415 13.216355555556</geo>
         </location>
         <idno type="wikidata">Q73649</idno>
       </place>
       <place xml:id="Agrigente" source="https://www.wikidata.org/wiki/Q13678">
+        <placeName xml:lang="fra">Agrigente</placeName>
+        <placeName xml:lang="ita">Agrigento</placeName>
         <location>
           <geo>37.3125 13.575</geo>
         </location>
         <idno type="wikidata">Q13678</idno>
       </place>
       <place xml:id="Clazomenes" source="https://www.wikidata.org/wiki/Q536598">
+        <placeName xml:lang="fra">Clazomènes</placeName>
+        <placeName xml:lang="ita">Clazomene</placeName>
         <location>
           <geo>38.35816667 26.76758333</geo>
         </location>
         <idno type="wikidata">Q536598</idno>
       </place>
       <place xml:id="TyrAntique" source="https://www.wikidata.org/wiki/Q3991738">
+        <placeName xml:lang="fra">Tyr</placeName>
+        <placeName xml:lang="ita">Tiro</placeName>
         <location>
           <geo>33.269167 35.195833</geo>
         </location>
         <idno type="wikidata">Q3991738</idno>
       </place>
       <place xml:id="PeninsuleDeGallipoli" source="https://www.wikidata.org/wiki/Q192860">
+        <placeName xml:lang="fra">péninsule de Gallipoli</placeName>
+        <placeName xml:lang="ita">penisola di Gallipoli</placeName>
         <location>
           <geo>40.35 26.45</geo>
         </location>
@@ -714,30 +2325,40 @@
         <idno type="wikidata">Q243333</idno>
       </place>
       <place xml:id="MontsTaurus" source="https://www.wikidata.org/wiki/Q172556">
+        <placeName xml:lang="fra">monts Taurus</placeName>
+        <placeName xml:lang="ita">monti del Tauro</placeName>
         <location>
           <geo>36.9964 33.0019</geo>
         </location>
         <idno type="wikidata">Q172556</idno>
       </place>
       <place xml:id="MenfiItalie" source="https://www.wikidata.org/wiki/Q431831">
+        <placeName xml:lang="fra">Menfi</placeName>
+        <placeName xml:lang="ita">Menfi</placeName>
         <location>
           <geo>37.607777777778 12.968611111111</geo>
         </location>
         <idno type="wikidata">Q431831</idno>
       </place>
       <place xml:id="Jaffa" source="https://www.wikidata.org/wiki/Q180294">
+        <placeName xml:lang="fra">Jaffa</placeName>
+        <placeName xml:lang="ita">Giaffa</placeName>
         <location>
           <geo>32.052222222222 34.753055555556</geo>
         </location>
         <idno type="wikidata">Q180294</idno>
       </place>
       <place xml:id="Byblos" source="https://www.wikidata.org/wiki/Q173532">
+        <placeName xml:lang="fra">Byblos</placeName>
+        <placeName xml:lang="ita">Biblo</placeName>
         <location>
           <geo>34.116666666667 35.65</geo>
         </location>
         <idno type="wikidata">Q173532</idno>
       </place>
       <place xml:id="Pyrgi" source="https://www.wikidata.org/wiki/Q1724661">
+        <placeName xml:lang="fra">Pyrgi</placeName>
+        <placeName xml:lang="ita">Pyrgi</placeName>
         <location>
           <geo>42.015226 11.963414</geo>
         </location>
@@ -752,60 +2373,80 @@
         <idno type="wikidata">Q644966</idno>
       </place>
       <place xml:id="Gaule" source="https://www.wikidata.org/wiki/Q38060">
+        <placeName xml:lang="fra">Gaule</placeName>
+        <placeName xml:lang="ita">Gallia</placeName>
         <location>
           <geo>46.5 2.9</geo>
         </location>
         <idno type="wikidata">Q38060</idno>
       </place>
       <place xml:id="RocheTarpeienne" source="https://www.wikidata.org/wiki/Q752553">
+        <placeName xml:lang="fra">roche Tarpéienne</placeName>
+        <placeName xml:lang="ita">rupe Tarpea</placeName>
         <location>
           <geo>41.8915 12.482388888888888</geo>
         </location>
         <idno type="wikidata">Q752553</idno>
       </place>
       <place xml:id="MonteMorello" source="https://www.wikidata.org/wiki/Q3322556">
+        <placeName xml:lang="fra">monte Morello</placeName>
+        <placeName xml:lang="ita">Monte Morello</placeName>
         <location>
           <geo>43.8822 11.2314</geo>
         </location>
         <idno type="wikidata">Q3322556</idno>
       </place>
       <place xml:id="Pretola" source="https://www.wikidata.org/wiki/Q2318915">
+        <placeName xml:lang="fra">Pretola</placeName>
+        <placeName xml:lang="ita">Pretola</placeName>
         <location>
           <geo>43.115277777778 12.437222222222</geo>
         </location>
         <idno type="wikidata">Q2318915</idno>
       </place>
       <place xml:id="Mestre" source="https://www.wikidata.org/wiki/Q541405">
+        <placeName xml:lang="fra">Mestre</placeName>
+        <placeName xml:lang="ita">Mestre</placeName>
         <location>
           <geo>45.490555555556 12.238055555556</geo>
         </location>
         <idno type="wikidata">Q541405</idno>
       </place>
       <place xml:id="Veies" source="https://www.wikidata.org/wiki/Q677935">
+        <placeName xml:lang="fra">Véies</placeName>
+        <placeName xml:lang="ita">Veio</placeName>
         <location>
           <geo>42.023888888889 12.401388888889</geo>
         </location>
         <idno type="wikidata">Q677935</idno>
       </place>
       <place xml:id="Benevent" source="https://www.wikidata.org/wiki/Q13437">
+        <placeName xml:lang="fra">Bénévent</placeName>
+        <placeName xml:lang="ita">Benevento</placeName>
         <location>
           <geo>41.133333333333 14.783333333333</geo>
         </location>
         <idno type="wikidata">Q13437</idno>
       </place>
       <place xml:id="Durres" source="https://www.wikidata.org/wiki/Q83285">
+        <placeName xml:lang="fra">Durrës</placeName>
+        <placeName xml:lang="ita">Durazzo</placeName>
         <location>
           <geo>41.31333333333333 19.445833333333333</geo>
         </location>
         <idno type="wikidata">Q83285</idno>
       </place>
       <place xml:id="Carre" source="https://www.wikidata.org/wiki/Q3660711">
+        <placeName xml:lang="fra">Carrhes</placeName>
+        <placeName xml:lang="ita">Carre</placeName>
         <location>
           <geo>36.85 39.2167</geo>
         </location>
         <idno type="wikidata">Q3660711</idno>
       </place>
       <place xml:id="MontAlbain" source="https://www.wikidata.org/wiki/Q1129380">
+        <placeName xml:lang="fra">mont Albain</placeName>
+        <placeName xml:lang="ita">monte Albano</placeName>
         <location>
           <geo>41.73 12.7</geo>
         </location>
@@ -1094,12 +2735,6 @@
           <geo>41.885346 12.481799</geo>
         </location>
         <idno type="wikidata">Q1319348</idno>
-      </place>
-      <place xml:id="OstieAntique" source="https://www.wikidata.org/wiki/Q1012797">
-        <location>
-          <geo>41.75416666666667 12.2875</geo>
-        </location>
-        <idno type="wikidata">Q1012797</idno>
       </place>
       <place xml:id="Labicum" source="https://www.wikidata.org/wiki/Q1579896">
         <location>
@@ -2786,15 +4421,6 @@
           <geo>48.630833333333 6.3022222222222</geo>
         </location>
         <idno type="wikidata">Q125278</idno>
-      </place>
-      <place xml:id="SaintQuentin" source="https://www.wikidata.org/wiki/Q182744">
-        <placeName xml:lang="fra">Saint-Quentin</placeName>
-        <placeName xml:lang="ita">San Quintino</placeName>
-        <location>
-          <country>France</country>
-          <geo>49.847777777778 3.2855555555556</geo>
-        </location>
-        <idno type="wikidata">Q182744</idno>
       </place>
       <place xml:id="SainteColombe" source="https://www.wikidata.org/wiki/Q770710">
         <placeName xml:lang="fra">Sainte-Colombe</placeName>
@@ -4540,7 +6166,7 @@
         </location>
         <idno type="wikidata">Q2288441</idno>
       </place>
-      <place xml:id="MemphisEgypthe" source="https://www.wikidata.org/wiki/Q5715">
+      <place xml:id="MemphisEgypte" source="https://www.wikidata.org/wiki/Q5715">
         <placeName xml:lang="fra">Memphis</placeName>
         <placeName xml:lang="ita">Menfi</placeName>
         <location>
@@ -4713,7 +6339,7 @@
         </location>
         <idno type="wikidata">Q229</idno>
       </place>
-      <place xml:id="Israel" source="https://www.wikidata.org/wiki/Q801">
+      <place xml:id="Israel" source="https://www.wikidata.org/wiki/Q155321">
         <placeName xml:lang="fra">Israël</placeName>
         <placeName xml:lang="ita">Israele</placeName>
         <location>
@@ -4721,7 +6347,7 @@
           <country>Israël</country>
           <geo>31 35</geo>
         </location>
-        <idno type="wikidata">Q801</idno>
+        <idno type="wikidata">Q155321</idno>
       </place>
       <place xml:id="SriLanka" source="https://www.wikidata.org/wiki/Q854">
         <placeName xml:lang="fra">Sri Lanka</placeName>
@@ -5375,45 +7001,7 @@
         </location>
         <idno type="wikidata">Q45670</idno>
       </place>
-      <place xml:id="Bristol"/>
-      <place xml:id="Bâle"/>
-      <place xml:id="Bålsta"/>
-      <place xml:id="Careggi"/>
-      <place xml:id="Castello"/>
-      <place xml:id="Celana"/>
-      <place xml:id="Chantilly"/>
-      <place xml:id="Cremona"/>
-      <place xml:id="Dijon"/>
-      <place xml:id="Dresde"/>
-      <place xml:id="Escorial"/>
-      <place xml:id="FauxbourgSaintJacques"/>
-      <place xml:id="Gizeh"/>
-      <place xml:id="Grasse"/>
-      <place xml:id="Grenoble"/>
-      <place xml:id="Iran"/>
-      <place xml:id="IsolaBella"/>
-      <place xml:id="London"/>
-      <place xml:id="Maincy"/>
-      <place xml:id="Napoli"/>
-      <place xml:id="NewYork"/>
-      <place xml:id="Nottingham"/>
-      <place xml:id="Olympie"/>
-      <place xml:id="Ottawa"/>
-      <place xml:id="PalaisDuVatican"/>
-      <place xml:id="PoggioACaiano"/>
-      <place xml:id="Postdam"/>
-      <place xml:id="Reims"/>
-      <place xml:id="Rotterdam"/>
-      <place xml:id="Saint-Germain-en-Laye"/>
-      <place xml:id="Saint-Pétersbourg"/>
-      <place xml:id="Salzbourg"/>
-      <place xml:id="Stockholm"/>
-      <place xml:id="Suisse"/>
-      <place xml:id="Varsovie"/>
-      <place xml:id="Venic"/>
-      <place xml:id="Washington"/>
-      <place xml:id="Zaventem"/>
-      <place xml:id="Édimbourg"/>
+
     </listPlace>
   </settingDesc>
 </TEI>

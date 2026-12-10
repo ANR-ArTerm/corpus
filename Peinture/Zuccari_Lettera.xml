@@ -53,7 +53,7 @@
 				<msDesc>
 					<msIdentifier>
 						<country />
-						<settlement ref="#" />
+						<settlement/>
 						<institution>Google (à changer)</institution>
 						<repository />
 						<idno type="USTC">à compléter</idno>
@@ -269,8 +269,8 @@
 					scuole, come cosa utile, e necessaria; et per publico editto vietarono che non
 					s'insegnasse a' servi: finalmente alla Pittura diedero il primo grado dell'arti
 					liberali. Fu anche la Pittura appresso de' Romani in meraviglioso credito, et da
-					questa trasse il cognome la nobilissima casa de Fabii, poiché il <persName ref="#GaioFabio">primo Fabio</persName>
-					havendo dipinto le mura del <placeName ref="#TempioDellaSalus">tempio della Salute</placeName>,
+					questa trasse il cognome la nobilissima casa de Fabii, poiché il <persName ref="#GaiusFabiusPictor">primo Fabio</persName>
+					havendo dipinto le mura del <objectName ref="#FacadesTempleSanteRome">tempio della Salute</objectName>,
 					giudicando che potesse accrescere splendore, et ornamento alla sua fama,
 					lasciando memoria d'esser stato Pittore, gli inscrisse il suo nome. Vi attesero
 					anche fra ' <persName ref="#Pacuvius">Romani Pacuvio</persName> Poeta, e Pittor
@@ -377,7 +377,7 @@
 				<p xml:id="ZUC_L_L1_P12">Et fra gli altri gli Statuarii sono i più degni scultori che siano et sono
 					antichissimi, come lo dimostrò la <objectName ref="#HerculeCapitoliniRome">statua d'Hercole</objectName>
 					sacrata da <persName ref="#Evandre">Evandro</persName>, posta già nel
-					<placeName ref="#ForumBoarium">foro Boario</placeName> in <placeName ref="#Rome">Roma</placeName>; et quel <objectName ref="#AnonymeGianoBifronteVatican">Iano bifronte</objectName> dicato da
+					<objectName ref="#ForumBoariumRome">foro Boario</objectName> in <placeName ref="#Rome">Roma</placeName>; et quel <objectName ref="#AnonymeGianoBifronteVatican">Iano bifronte</objectName> dicato da
 						<persName ref="#NumaPompilius">Numa Pompilio</persName>, descritto da
 						<persName ref="#Pline">Plinio</persName>.</p>
 				<p xml:id="ZUC_L_L1_P13">Segue nell'ultimo luogo l'Architettura, la qual è un'arte di ben' edificare; et

@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <textes>
+    <giustiniani_diario>
+        <certainty xml:id="SaintPaulRome" locus="value">
+            <desc> Saint Paul avait alors au moins trois églises qui lui étaient dédiées à Rome :
+                    <objectName ref="#BasiliqueSaintPaulHorsLesMursRome">
+                    Saint-Paul­hors-les-murs</objectName>, <objectName
+                    ref="#CarloMadernoEgliseSantaMariaDellaVittoriaRome">Saint-Paul (qui à cette
+                    époque est rebaptisée Santa Maria della Vittoria)</objectName> et <objectName
+                    ref="#EgliseSanPaoloAllaRegolaRome">San Paolo alla Regola.</objectName> Toutes
+                ces églises ont été rebâties au cours du XVIIe siècle, perdant ainsi toute
+                similarité éventuelle avec la cathédrale d’Amiens. </desc>
+        </certainty>
+        <certainty xml:id="CathedraleSainteCecile" locus="value">
+            <desc> Il s'agit très probablement de la <objectName
+                    ref="#PonsDescoylCathedraleSainteCecileDAlbi">cathédrale Sainte-Cécile
+                    d'Albi</objectName>.</desc>
+        </certainty>
+        <certainty xml:id="TableauLeonardFontainebleau" locus="value">
+            <desc>On compte sept œuvres de Léonard conservées à Fontainebleau, des originaux et des
+                copies. Il s’agit sans doute ici de La <objectName
+                    ref="#LeonardoDaVinciMonaLisaLouvre">Joconde</objectName>, déjà considérée comme
+                la peinture par excellence de Léonard, ou bien du <objectName
+                    ref="#LeonardoDaVinciJocondeNueMuseeCondeChantilly">Portrait de dame
+                    nue</objectName>. </desc>
+        </certainty>
+    </giustiniani_diario>
+
     <Daret_VieRaphael>
         <certainty target="#HpMantegnaMiseTombeau" locus="value">
             <desc> Deux hypothèses d'identification possibles : <objectName
@@ -112,9 +138,9 @@
         </certainty>
         <certainty xml:id="TempleAthena" locus="value">
             <desc>Deux hypothèses d'identification possibles : <object
-                    ref="#TempleAthenaNikeAthenes">Temple d'Athéna Nikè</object>, <objectName
-                    ref="#AncienTempleAthenaPoliasAthenes">Ancien Temple
-                d'Athéna</objectName></desc>
+                    ref="#CallicratesTempleAthenaNikeAthenes">Temple d'Athéna Nikè</object>,
+                    <objectName ref="#AncienTempleAthenaPoliasAthenes">Ancien Temple
+                    d'Athéna</objectName></desc>
         </certainty>
     </Alberti_Bartoli_Architettura>
 
@@ -130,8 +156,9 @@
                     d'Oxford.</objectName></desc>
         </certainty>
         <certainty xml:id="TitienSaintJerome" locus="value">
-            <desc> Il est possible que l'œuvre citée par Piles soit <objectName ref="#TitienSaintJeromeBasiliqueSantaMariaDellaSaluteVenise">le petit saint Jérôme</objectName> sur un
-                panneau de bois conservé dans la basilique.</desc>
+            <desc> Il est possible que l'œuvre citée par Piles soit <objectName
+                    ref="#TitienSaintJeromeBasiliqueSantaMariaDellaSaluteVenise">le petit saint
+                    Jérôme</objectName> sur un panneau de bois conservé dans la basilique.</desc>
         </certainty>
         <certainty xml:id="JanVanDerStraetChambrePalazzoVecchio" locus="value">
             <desc> On ne sait pas exactement à quelle pièce Roger de Piles fait référence ici, il
@@ -156,11 +183,11 @@
         <certainty xml:id="WillemKeyPortraitFerdinandAlvareDeTolede" locus="value">
             <desc> L'auteur ne faisant pas référence à un portrait précis, il pourrait s'agir du
                     <objectName
-                    ref="#WillemKeyPortraitMiCorpsFerdinandAlvareDeToledeFoundationCasaDeAlba"
+                    ref="#WillemKeyPortraitMiCorpsFerdinandAlvareDeToledeFoundationCasaDeAlbaMadrid"
                     >portrait à mi-corps</objectName> ou du <objectName
-                    ref="#WillemKeyPortraitFerdinandAlvareDeToledeFoundationCasaDeAlba">portrait au
-                    format plus resseré</objectName>, tous deux conservés au Palais Liria, à la
-                Foundation Casa de Alba, ou encore <objectName
+                    ref="#WillemKeyPortraitFerdinandAlvareDeToledeFoundationCasaDeAlbaMadrid"
+                    >portrait au format plus resseré</objectName>, tous deux conservés au Palais
+                Liria, à la Foundation Casa de Alba, ou encore <objectName
                     ref="#WillemKeyPortraitFerdinandAlvareDeToledeCollectionPrivee">une version
                     actuellement conservée en collection particulière</objectName>. </desc>
         </certainty>
@@ -268,9 +295,9 @@
     <Martin_ArchitectureAlberti>
         <certainty xml:id="TempleAthenaMartin" locus="value">
             <desc>Deux hypothèses d'identification possibles : <object
-                    ref="#TempleAthenaNikeAthenes">Temple d'Athéna Nikè</object>, <objectName
-                    ref="#AncienTempleAthenaPoliasAthenes">Ancien Temple
-                d'Athéna</objectName></desc>
+                    ref="#CallicratesTempleAthenaNikeAthenes">Temple d'Athéna Nikè</object>,
+                    <objectName ref="#AncienTempleAthenaPoliasAthenes">Ancien Temple
+                    d'Athéna</objectName></desc>
         </certainty>
     </Martin_ArchitectureAlberti>
 </textes>
