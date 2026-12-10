@@ -10300,10 +10300,10 @@
               <l>Quanto honestà con veste ricoperse,</l>
               <l>Ch'altri tentato non havea, scoperse</l>
               <l>Con l'arte, e co'l pennello agli hocchi altrui.</l>
-            </lg></p>
-          <pb n="368"
-            facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0420.jp2/full/max/0/default.jpg"/>
-          <p>Di un Ser <persName ref="#PieroDaVinci">Piero da Vinci</persName> nacque <persName
+            </lg>
+            <pb n="368"
+              facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0420.jp2/full/max/0/default.jpg"
+            /> Di un Ser <persName ref="#PieroDaVinci">Piero da Vinci</persName> nacque <persName
               ref="#LeonardoDaVinci">Lionardo da Vinci</persName> pittore famosissimo, il quale non
             solamente molto valse nella pittura; ma fu bellissimo di corpo e di viso, gagliardissimo
             di forze, avenente nel parlare, eccellente nella scultura, raro nella mosica, cantò
@@ -10743,10 +10743,9 @@
             e disordinando nelle cose d'amore s'ammalò, e dando la colpa all'aria si fece portare in
               <placeName ref="#Florence">Firenze</placeName>, dove non gli giovando aiuti né
             ristori, in pochi giorni essendo d'età d'anni 45 si morì, e in <objectName>San Pier
-              Maggiore</objectName> gli fu dato sepoltura.</p>
-          <pb n="384"
-            facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0436.jp2/full/max/0/default.jpg"/>
-          <p><persName>Raffaellino del Garbo</persName> fu discepolo di <persName>Filippo
+              Maggiore</objectName> gli fu dato sepoltura. <pb n="384"
+              facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0436.jp2/full/max/0/default.jpg"/>
+            <persName>Raffaellino del Garbo</persName> fu discepolo di <persName>Filippo
               Lippi</persName>, e fece in sua gioventù molte opere degne di laude; ben è vero che
             essendo ultimamente carico di famiglia, et impoverito peggiorò assai nel dipignere.
             Perciò io farò solamente mentione delle cose sue più stimate. In <placeName ref="#Rome"
@@ -10776,101 +10775,116 @@
               facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0437.jp2/full/max/0/default.jpg"
             /> l'arco la <persName ref="#Marie">Madonna</persName> molto ben fatta. In
               <objectName>Santo Spirito</objectName> si veggono di suo quattro tavole, di cui la
-            migliore è quella dove è dipinto una Pietà, che fu tenuta assai buona. Fece per li
-            Monaci di Cestello nel lor Refettorio n'una facciata a fresco l'historia del miracolo di
-            Giesù <persName ref="#Jesus">Christo</persName> de'cinque pani, e due pesci: e per
-            l'Abate de'Panichi alla Chiesa di San Salui fuor della porta alla Croce, la tavola
-            dell'altar maggiore entroui la <persName ref="#Marie">Vergine Maria</persName>, San
-            Giovangualberto, et altri Santi, e nella predella di quella tavola ritrasse di naturale
-            il detto Abate, et il Generale, che governava in quel tempo. In San Pier <persName
-              ref="#Maggiore">Maggiore</persName>, nelle Murate, in San Brancatio, et in molti altri
-            luoghi sono dell'opere sue, sicome per le case de'cittadini molti quadri; ma bastici
-            quello che si è detto di lui, il quale finì la sua vita d'età d'anni 58; e fu sepellito
-            in San Simone l'anno <date when="1524">1524</date>. </p>
-          <p xml:id="BOR_R_L3_P60"> Hora bisognerebbe che il tempo ne concedesse di poter lungamente
-            ragionare; poiché dell'eccellentissimo Raffael <persName ref="#Raphael"
-              >Santio</persName> da <placeName ref="#Urbino">Urbino</placeName> mi conuien
-            favellare. Ma poi che lungo ragionamento non ne è conceduto, io d'una parte delle cose
-            sue tratterò brievemente. Nacque <persName ref="#Raphael">Raffaello</persName> in
-              <placeName ref="#Urbino">Urbino</placeName> l'anno 83 sopra <date when="1400"
-              >1400</date> il Venerdì Santo a hore tre di notte, d'un Giovanni de'Santij pittore di
-            non molto nome: e peruenuto in età di poter disegnare, fu dal padre indiritto al
-            disegno, e veggendo che egli riusciva di sì fatta maniera, che il saper suo trapassava,
-            e miglior maestro, <pb n="386"
+            migliore è quella dove è dipinto <objectName>una Pietà</objectName> che fu tenuta assai
+            buona. Fece per li Monaci di <placeName>Cestello</placeName> nel lor Refettorio n'una
+            facciata a fresco l'<objectName>historia del miracolo di <persName ref="#Jesus">Giesù
+                Christo</persName></objectName> de' cinque pani e due pesci. E per l'<persName>Abate
+              de' Panichi</persName> alla <objectName>Chiesa di San Salvi</objectName> fuor della
+            porta alla Croce, la <objectName>tavola dell'altar maggiore entrovi la <persName
+                ref="#Marie">Vergine Maria</persName>, <persName>San Giovangualberto</persName> et
+              altri Santi</objectName>, e nella predella di quella tavola ritrasse di naturale il
+            detto <persName>Abate</persName> et il <persName>Generale</persName> che governava in
+            quel tempo. In <objectName>San Pier Maggiore</objectName> nelle Murate, in
+              <objectName>San Brancatio</objectName>, et in molti altri luoghi sono dell'opere sue,
+            sicome per le case de' cittadini molti quadri; ma bastici quello che si è detto di lui,
+            il quale finì la sua vita d'età d'anni 58; e fu sepellito in <objectName>San
+              Simone</objectName> l'anno <date when="1524">1524</date>.</p>
+          <p>Hora bisognerebbe che il tempo ne concedesse di poter lungamente ragionare; poiché
+            dell'eccellentissimo <persName ref="#Raphael">Raffael Santio</persName> da <placeName
+              ref="#Urbino">Urbino</placeName> mi convien favellare. Ma poi che lungo ragionamento
+            non ne è conceduto, io d'una parte delle cose sue tratterò brievemente. Nacque <persName
+              ref="#Raphael">Raffaello</persName> in <placeName ref="#Urbino">Urbino</placeName>
+            l'anno 83 sopra <date when="1400">1400</date> il Venerdì Santo a hore tre di notte, d'un
+              <persName>Giovanni de' Santi</persName> pittore di non molto nome; e pervenuto in età
+            di poter disegnare, fu dal padre indiritto al disegno, e veggendo che egli riusciva di
+            sì fatta maniera, che il saper suo trapassava, e miglior maestro <pb n="386"
               facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0438.jp2/full/max/0/default.jpg"
             /> che egli non era per divenir valenthuomo havea di mestiero, il pose a stare con
               <persName ref="#Perugin">Pietro Perugino</persName>, del quale in brieve tempo
-            talmente imitò la maniera che le cose, che egli facea da quelle del maestro non si
-            conosccano. Ma poi partitosi da Pietro a poco, a poco andò migliorando la maniera finche
-            venne al colmo dell'eccellenza, e perfettione dell'arte. Di tre maniere si veggono
-            dell'opere sue, della prima, che è molto simile a quella del maestro; ma migliorata
-            alquanto, è in <placeName ref="#CittaDiCastello">Città di Castello</placeName> in
-              <persName ref="#SaintFrancois">San Francesco</persName> una tavola non molto grande
-            delle sposalitie della <persName ref="#Marie">Madonna</persName>, e due quadri sono in
-              <placeName ref="#Florence">Firenze</placeName> in casa i Taddei a cui egli (da loro
-            essendo stato alloggiato la prima volta che venne a <placeName ref="#Florence"
-              >Firenze</placeName>) gli fece per non esser vinto di cortesia. Della seconda maniera
-            è un quadretto d'un <persName ref="#Jesus">Christo</persName>, che ora nell'orto, tanto
-            finito che par di minio, nell'Ermo di Camaldoli nella camera del principale di quel
-            luogo: in Perugia nella Chiesa de'serui nella Cappella degli Ansidei una tavola di
-              <persName ref="#Marie">Nostradonna</persName> et alcuni Santi: in San Severo piccol
-            Monasterio dell'ordine di Camaldoli vi è dipinto a fresco <persName ref="#Jesus"
-              >Christo</persName> in gloria, <persName ref="#Dieu">Dio</persName> Padre con alcuni
-            Agnoli, e alcuni Santi a sedere, e vi si vede scritto il nome suo: nella Chiesa delle
-            donne di Santo Antonio da <placeName ref="#Padoue">Padova</placeName> una tavola entroui
-            la <persName ref="#Marie">Vergine</persName> gloriosa con <persName ref="#Jesus"
-              >Christo</persName> in grembo, <persName ref="#SaintPierre">San Piero</persName>, San
-            Paolo, santa Cecilia, e santa Caterina, le quai Sante hanno le più belle, e le più dolci
-            arie di teste, e le più varie acconciature di capo che <pb n="387"
+            talmente imitò la maniera che le cose che egli facea da quelle del maestro non si
+            conosceano. Ma poi partitosi da <persName>Pietro</persName>, a poco a poco andò
+            migliorando la maniera finché venne al colmo dell'eccellenza e perfettione dell'arte. Di
+            tre maniere si veggono dell'opere sue, della prima, che è molto simile a quella del
+            maestro, ma migliorata alquanto, è in <placeName ref="#CittaDiCastello">Città di
+              Castello</placeName> in <objectName><persName ref="#SaintFrancois">San
+                Francesco</persName></objectName> una <objectName>tavola non molto grande delle
+              sposalitie della <persName ref="#Marie">Madonna</persName></objectName>, e
+              <objectName>due quadri sono in <placeName ref="#Florence">Firenze</placeName> in casa
+              i Taddei</objectName> a cui egli (da loro essendo stato alloggiato la prima volta che
+            venne a <placeName ref="#Florence">Firenze</placeName>) gli fece per non esser vinto di
+            cortesia. Della seconda maniera è un <objectName>quadretto d'un <persName ref="#Jesus"
+                >Christo</persName></objectName> che ora nell'orto, tanto finito che par di minio,
+              nell'<objectName>Ermo di Camaldoli</objectName> nella camera del principale di quel
+            luogo. In <placeName>Perugia</placeName> nella <objectName>Chiesa de' Servi</objectName>
+            nella <objectName>Cappella degli Ansidei</objectName> una tavola di <persName
+              ref="#Marie">Nostradonna</persName> et alcuni Santi. In <objectName>San Severo piccol
+              Monasterio dell'ordine di Camaldoli</objectName> vi è dipinto <objectName>a fresco
+                <persName ref="#Jesus">Christo</persName> in gloria</objectName>, <persName
+              ref="#Dieu">Dio</persName> Padre con alcuni agnoli e alcuni Santi a sedere, e vi si
+            vede scritto il nome suo. Nella <objectName>Chiesa delle donne di <persName>Santo
+                Antonio</persName> da <placeName ref="#Padoue">Padova</placeName></objectName> una
+              <objectName>tavola entrovi la <persName ref="#Marie">Vergine</persName>
+              gloriosa</objectName> con <persName ref="#Jesus">Christo</persName> in grembo,
+              <persName ref="#SaintPierre">San Piero</persName>, <persName>San Paolo</persName>,
+              <persName>Santa Cecilia</persName> e <persName>Santa Caterina</persName>, le quai
+            Sante hanno le più belle e le più dolci arie di teste, e le più varie acconciature di
+            capo che <pb n="387"
               facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0439.jp2/full/max/0/default.jpg"
-            /> veder si possano, e sopra questa tavola in un mezo tondo è un <persName ref="#Dieu"
-              >Dio</persName> Padre bellissimo, e nella predella dell'Altare tre historie di figure
-            piccole, opera certo mirabile, e divota. Ritornato in <placeName ref="#Florence"
-              >Firenze</placeName> la seconda volta vi fece di questa maniera ad Agnol <persName
-              ref="#AntonFrancescoDoni">Doni</persName> due ritratti uno di lui, e l'altro della
-            donna sua, i quali veder si possono in casa i <persName ref="#AntonFrancescoDoni"
-              >Doni</persName> nel Corso de'Tintori: et a Domenico Canigiani dipinse in un quadro la
-              <persName ref="#Marie">Nostradonna</persName> con Giesù, che fa festa a un San
-            Giovannino, che ha in braccio santa Lisabetta, la quale rimira un San Giuseppe, che si
+            /> veder si possano, e sopra questa tavola in un <objectName>mezo tondo è un <persName
+                ref="#Dieu">Dio Padre</persName></objectName> bellissimo, e nella predella
+            dell'altare <objectName>tre historie di figure piccole</objectName>, opera certo
+            mirabile e divota. Ritornato in <placeName ref="#Florence">Firenze</placeName> la
+            seconda volta vi fece di questa maniera ad <persName>Agnol Doni</persName>
+            <objectName>due ritratti</objectName>, uno di lui e l'altro della donna sua, i quali
+            veder si possono in casa i Doni nel <placeName>Corso de' Tintori</placeName>. Et a
+              <persName>Domenico Canigiani</persName> dipinse in un <objectName>quadro la <persName
+                ref="#Marie">Nostradonna</persName> con <persName>Giesù</persName></objectName> che
+            fa festa a un <persName>San Giovannino</persName> che ha in braccio <persName>Santa
+              Lisabetta</persName>, la quale rimira un <persName>San Giuseppe</persName> che si
             appoggia con ambi le mani ad un bastone, la qual opera maravigliosa si ritrova hoggi
-            appresso a gli heredi del detto Domenico, che la tengono in quella stima, che si
-            conuiene a gemma così rara. Andato poscia a Perugia fece nella Chiesa di <persName
-              ref="#SaintFrancois">San Francesco</persName> per <persName ref="#Marie"
-              >Madonna</persName> Atalanta <persName ref="#GiovanniBaglione">Baglioni</persName> in
-            una tavola un <persName ref="#Jesus">Christo</persName> morto, che è portato a
-            sotterrare, e vi si vede la <persName ref="#Marie">Nostradonna</persName>, che si è
-            venuta meno, e le teste di tutte le figure con molto affetto nel pianto, e
-            particolarmente quella di San Giovanni, il quale muove a pietà chiunque lo rimira; et in
-            somma questa opera per l'aria delle figure, per la bellezza de'panni, per la vaghezza
-            de'colori, e per una estrema bontà, che ha in tutte le parti è cosa rarissima, e
-            maravigliosa. Finito questo lavoro sene tornò a <placeName ref="#Florence"
-              >Firenze</placeName>, dove gli fu dato a fare da i Dei la tavola, che andava alla
-            Cappella dell'altar maggiore di santo Spirito, et egli la cominciò, e la bozza a
-            bonissimo termine condusse, et <pb n="388"
+            appresso agli heredi del detto <persName>Domenico</persName>, che la tengono in quella
+            stima che si conviene a gemma così rara. Andato poscia a <placeName>Perugia</placeName>
+            fece nella <objectName>Chiesa di <persName ref="#SaintFrancois">San
+              Francesco</persName></objectName> per <persName>Madonna Atalanta Baglioni</persName>
+            in una <objectName>tavola un <persName ref="#Jesus">Christo</persName>
+              morto</objectName> che è portato a sotterrare, e vi si vede la <persName ref="#Marie"
+              >Nostradonna</persName> che si è venuta meno, e le teste di tutte le figure con molto
+            affetto nel pianto, e particolarmente quella di <persName>San Giovanni</persName>, il
+            quale muove a pietà chiunque lo rimira; et in somma questa opera per l'aria delle
+            figure, per la bellezza de' panni, per la vaghezza de' colori, e per una estrema bontà
+            che ha in tutte le parti è cosa rarissima e maravigliosa. Finito questo lavoro se ne
+            tornò a <placeName ref="#Florence">Firenze</placeName>, dove gli fu dato a fare dai Dei
+            la <objectName>tavola che andava alla Cappella dell'altar maggiore di <objectName>Santo
+                Spirito</objectName></objectName>, et egli la cominciò, e la bozza a bonissimo
+            termine condusse, et <pb n="388"
               facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0440.jp2/full/max/0/default.jpg"
-            /> in tanto fece un quadro, che si mandò a <placeName ref="#Sienne">Siena</placeName>,
-            il quale nella partita di <persName ref="#Raphael">Raffaello</persName> rimase a
-              <persName ref="#RidolfoSirigatti">Ridolfo</persName> del Ghirlandaio, perché gli
-            finisse un panno azurro, che vi mancava: e la tavola de i Dei non finita, fu poi posta
-            da messer Baldassarre da Pescia nella Pieve della patria sua, percioché <persName
-              ref="#Raphael">Raffaello</persName> la lasciò imperfetta essendo chiamato a <placeName
-              ref="#Rome">Roma</placeName> da <persName ref="#JulesII">Giulio secondo</persName>,
-            dove nella camera della segnatura dipinse una historia, quando i Teologi accordano la
-            Filosofia, e l'Astrologia con la Teologia, dove son ritratti tutti i savi del mondo, che
-            disputano in vari modi, et a lato al ritratto di <persName ref="#Zoroastre"
-              >Zoroastro</persName> vi dipinse se stesso ritrattosi nello specchio: vi sono molte
-            Dee poste a lor convenevoli luoghi, le Virtù, e molti Santi, e il Monte Parnaso con le
-            Muse, et altre belle inventioni accomodate con grandissima gratia a gli Astrologi,
-            a'Poeti, a'Filosofi, et a Teologi. Quì troppo lungo sarei s'io volessi partitamente
-            raccontare l'eccellenze di quest'opera, perché sono infinite, e basti il sapere che
-            ell'è di Raffael da <placeName ref="#Urbino">Urbino</placeName>, e che il Papa veduta
-            questa fece gittare a terra tutte le historie degli altri maestri antichi, e moderni, e
-            volle che egli solo havesse il vanto di tutte le fatiche, che in tali opere si fossero
-            fatte, o si havessero a fare. Ritrasse poscia <persName ref="#JulesII">Papa
-              Giulio</persName> in un quadro a olio tanto vivo, che dava il ritratto timore a
-            guardarlo, il quale è hoggi in Santa Maria del Popolo con un quadro della Natività
-            bellissimo fatto nel medesimo tenpo da lui, dove è la <persName ref="#Marie"
-              >Vergine</persName>, che con un velo copre <pb n="389"
+            /> in tanto fece un <objectName>quadro che si mandò a <placeName ref="#Sienne"
+                >Siena</placeName></objectName>, il quale nella partita di <persName ref="#Raphael"
+              >Raffaello</persName> rimase a <persName>Ridolfo del Ghirlandaio</persName>, perché
+            gli finisse un panno azurro che vi mancava. E la <objectName>tavola dei Dei</objectName>
+            non finita, fu poi posta da messer <persName>Baldassarre da
+                <placeName>Pescia</placeName></persName> nella <objectName>Pieve</objectName> della
+            patria sua, percioché <persName ref="#Raphael">Raffaello</persName> la lasciò imperfetta
+            essendo chiamato a <placeName ref="#Rome">Roma</placeName> da <persName ref="#JulesII"
+              >Giulio secondo</persName>, dove nella camera della segnatura dipinse <objectName>una
+              historia</objectName>, quando i teologi accordano la filosofia, e l'astrologia con la
+            teologia, dove son ritratti tutti i savi del mondo che disputano in vari modi, et a lato
+            al ritratto di <persName ref="#Zoroastre">Zoroastro</persName> vi dipinse se stesso
+            ritrattosi nello specchio; vi sono molte Dee poste a lor convenevoli luoghi, le Virtù, e
+            molti Santi, e il <placeName>Monte Parnaso</placeName> con le <persName>Muse</persName>,
+            et altre belle inventioni accomodate con grandissima gratia agli astrologi, a' poeti, a'
+            filosofi, et a teologi. Qui troppo lungo sarei s'io volessi partitamente raccontare
+            l'eccellenze di quest'opera, perché sono infinite, e basti il sapere che ell'è di
+              <persName ref="#Raphael">Raffael da <placeName ref="#Urbino"
+              >Urbino</placeName></persName>, e che il <persName>Papa</persName> veduta questa fece
+            gittare a terra tutte le historie degli altri maestri antichi e moderni, e volle che
+            egli solo havesse il vanto di tutte le fatiche che in tali opere si fossero fatte, o si
+            havessero a fare. Ritrasse poscia <objectName><persName ref="#JulesII">Papa
+                Giulio</persName> in un quadro a olio</objectName> tanto vivo che dava il ritratto
+            timore a guardarlo, il quale è hoggi in <objectName>Santa Maria del Popolo</objectName>
+            con un <objectName>quadro della Natività</objectName> bellissimo fatto nel medesimo
+            tempo da lui, dove è <objectName>la <persName ref="#Marie"
+              >Vergine</persName></objectName> che con un velo copre <pb n="389"
               facs="https://iiif.archive.org/image/iiif/3/riposodiraffaell00borg%2Friposodiraffaell00borg_jp2.zip%2Friposodiraffaell00borg_jp2%2Friposodiraffaell00borg_0441.jp2/full/max/0/default.jpg"
             /> il figliuolo, il quale è di somma bellezza, e la testa della Maddonna oltre all'esser
             gratiosissima, dimostra allegrezza, e pietà insieme, et evui ancora un San Giuseppe, che
