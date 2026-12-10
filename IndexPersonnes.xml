@@ -2,6 +2,55 @@
 <TEI>
   <particDesc xmlns="http://www.tei-c.org/ns/1.0">
     <listPerson>
+      <person xml:id="TullioLombardo" source="https://www.wikidata.org/wiki/Q1350301"></person>
+      <person xml:id="NicolasAudebert" source="https://www.wikidata.org/wiki/Q110136438"></person>
+
+      <person xml:id="AntonioAbbondiLoScarpagnino" source="https://www.wikidata.org/wiki/Q599457"></person>
+      <person xml:id="RaymondDuTemple" source="https://www.wikidata.org/wiki/Q2134288"></person>
+      <person xml:id="Rainaldo" source="https://www.wikidata.org/wiki/Q3929637"></person>
+      <person xml:id="PierreNepveu" source="https://www.wikidata.org/wiki/Q3386424"></person>
+      <person xml:id="PierreDeChelles" source="https://www.wikidata.org/wiki/Q3387499"></person>
+      <person xml:id="PierreDeChaul" source="https://www.wikidata.org/wiki/Q125279390"></person>
+      <person xml:id="OrazioTorriani" source="https://www.wikidata.org/wiki/Q3884944"></person>
+      <person xml:id="NicolaMichetti" source="https://www.wikidata.org/wiki/Q1383123"></person>
+      <person xml:id="NiccoloPizzolo" source="https://www.wikidata.org/wiki/Q3339593"></person>
+      <person xml:id="AmedeoDiFrancescoDaSettignano" source="https://www.wikidata.org/wiki/Q5984688"></person>
+      <person xml:id="MartinoLonghiIlVecchio" source="https://www.wikidata.org/wiki/Q349522"></person>
+      <person xml:id="MartinoFischer"></person>
+      <person xml:id="LuigiArrigucci" source="https://www.wikidata.org/wiki/Q87128958" ></person>
+      <person xml:id="LudovicoRusconiSassi" source="https://www.wikidata.org/wiki/Q3839141"></person>
+      <person xml:id="LouisMetezeau" source="https://www.wikidata.org/wiki/Q361489"></person>
+      <person xml:id="LorenzoDiMariano" source="https://www.wikidata.org/wiki/Q3837119"></person>
+      <person xml:id="JehanDeChelles" source="https://www.wikidata.org/wiki/Q374131"></person>
+      <person xml:id="JeanRavy" source="https://www.wikidata.org/wiki/Q16645563"></person>
+      <person xml:id="JeanLeBouteiller" source="https://www.wikidata.org/wiki/Q97293101"></person>
+      <person xml:id="JacquesSourdeau" source="https://www.wikidata.org/wiki/Q3160024"></person>
+      <person xml:id="JacquesGermainSoufflot" source="https://www.wikidata.org/wiki/Q550244"></person>
+      <person xml:id="AntonioSolosmeoDaSettignano" source="https://www.wikidata.org/wiki/Q33246496"></person>
+      <person xml:id="GiovanniDAlemagna" source="https://www.wikidata.org/wiki/Q684959"></person>
+      <person xml:id="GiovanGiacomoDiConforto" source="https://www.wikidata.org/wiki/Q3766126"></person>
+      <person xml:id="GiovanBattistaCavagna" source="https://www.wikidata.org/wiki/Q3766062"></person>
+      <person xml:id="GiacomoMoraglia" source="https://www.wikidata.org/wiki/Q3762192"></person>
+      <person xml:id="GiacomoDellaPorta" source="https://www.wikidata.org/wiki/Q175566"></person>
+      <person xml:id="GiacomoDelDuca" source="https://www.wikidata.org/wiki/Q1522199"></person>
+      <person xml:id="FransStuyck" source="https://www.wikidata.org/wiki/Q80788957"></person>
+      <person xml:id="FrancescoTalenti" source="https://www.wikidata.org/wiki/Q1441250"></person>
+      <person xml:id="FrancescoGrimaldi" source="https://www.wikidata.org/wiki/Q652912"></person>
+      <person xml:id="FrancescoFontana" source="https://www.wikidata.org/wiki/Q3749996"></person>
+      <person xml:id="FrancescoBorromini" source="https://www.wikidata.org/wiki/Q123150"></person>
+      <person xml:id="GiovanniDegliEremitani" source="https://www.wikidata.org/wiki/Q21208164"></person>
+      <person xml:id="FabioMangone" source="https://www.wikidata.org/wiki/Q3737763"></person>
+      <person xml:id="EupolemosDArgos" source="https://www.wikidata.org/wiki/Q5851992"></person>
+      <person xml:id="DominikusDeWaghemakere" source="https://www.wikidata.org/wiki/Q17628998"></person>
+      <person xml:id="DomenicoCastelli" source="https://www.wikidata.org/wiki/Q20751624"></person>
+      <person xml:id="CarloRainaldi" source="https://www.wikidata.org/wiki/Q372066"></person>
+      <person xml:id="CarloLambardi" source="https://www.wikidata.org/wiki/Q5041542"></person>
+      <person xml:id="CarloFontana" source="https://www.wikidata.org/wiki/Q704356"></person>
+      <person xml:id="BonoDaFerrara" source="https://www.wikidata.org/wiki/Q2910322"></person>
+      <person xml:id="BartolomeoRizzo"></person>
+      <person xml:id="AntonioNuvolone"></person>
+      <person xml:id="AntonioDaPonte" source="https://www.wikidata.org/wiki/Q605926"></person>
+      <person xml:id="AnsuinoDaForli" source="https://www.wikidata.org/wiki/Q1054355"></person>
       <person xml:id="AnneDeThou">
         <trait>
           <p>Anne de Thou correspond à une certaine « Madame de Chanteloup » désignée comme
@@ -22442,7 +22491,7 @@
           <addName>Frontin</addName>
         </persName>
         <birth when="0030">
-          <placeName ref="https://www.wikidata.org/wiki/Q26897">Gaule narbonnaise</placeName>
+          <placeName ref="https://www.wikidata.org/wiki/Q38060">Gaule narbonnaise</placeName>
         </birth>
         <death when="0103"/>
         <trait type="categorie">
@@ -28334,8 +28383,7 @@
           <objectName>basilique San Paolo fuori le mura</objectName>
         </floruit>
       </person>
-      <person xml:id="HansHolbeinLeJeune" role="peintre et graveur allemand (1497–1543)"
-        source="https://www.wikidata.org/wiki/Q48319">
+      <person xml:id="HansHolbeinDeJonge" role="peintre et graveur allemand (1497–1543)" source="https://www.wikidata.org/wiki/Q48319">
         <persName ref="https://vocab.getty.edu/ulan/500005259">
           <forename>Hans</forename>
           <surname>Holbein</surname>
@@ -28967,7 +29015,7 @@
             Saint-Germain-en-Laye</placeName>
         </birth>
         <death when="1559-07-10">
-          <placeName ref="https://www.wikidata.org/wiki/Q1476769">hôtel des Tournelles</placeName>
+          <placeName ref="https://www.wikidata.org/wiki/Q90">Paris</placeName>
         </death>
         <trait type="categorie">
           <label>personnage politique</label>
@@ -37693,7 +37741,7 @@
           <placeName ref="https://www.wikidata.org/wiki/Q4055">château de Blois</placeName>
         </birth>
         <death when="1515-01-01">
-          <placeName ref="https://www.wikidata.org/wiki/Q1476769">hôtel des Tournelles</placeName>
+          <placeName ref="https://www.wikidata.org/wiki/Q90">Paris</placeName>
         </death>
         <trait type="categorie">
           <label>personnage politique</label>
@@ -40084,10 +40132,10 @@
           <addName>Mademoiselle de Guise</addName>
         </persName>
         <birth when="1615-08-15">
-          <placeName ref="https://www.wikidata.org/wiki/Q917337">hôtel de Soubise</placeName>
+          <placeName ref="https://www.wikidata.org/wiki/Q90">Paris</placeName>
         </birth>
         <death when="1688-03-03">
-          <placeName ref="https://www.wikidata.org/wiki/Q917337">hôtel de Soubise</placeName>
+          <placeName ref="https://www.wikidata.org/wiki/Q90">Paris</placeName>
         </death>
         <trait type="categorie">
           <label>personnage politique</label>
@@ -53450,7 +53498,7 @@
           <addName>S.Matteo</addName>
         </persName>
         <birth when="0010">
-          <placeName ref="https://www.wikidata.org/wiki/Q801">Terre d'Israël</placeName>
+          <placeName ref="https://www.wikidata.org/wiki/Q155321">Terre d'Israël</placeName>
         </birth>
         <death when="0074">
           <placeName ref="https://www.wikidata.org/wiki/Q115">Ethiopie</placeName>
@@ -56032,7 +56080,7 @@
           <addName>C. Tacite</addName>
         </persName>
         <birth when="0055">
-          <placeName ref="https://www.wikidata.org/wiki/Q26897">Gaule narbonnaise</placeName>
+          <placeName ref="https://www.wikidata.org/wiki/Q38060">Gaule narbonnaise</placeName>
         </birth>
         <death when="0120">
           <placeName ref="https://www.wikidata.org/wiki/Q220">Empire romain</placeName>
@@ -59278,96 +59326,85 @@
       <person xml:id="ErcoleProcaccini" source="https://www.wikidata.org/wiki/Q3056023"/>
       <person xml:id="EtienneHippolyteGodde" source="https://www.wikidata.org/wiki/Q289151"/>
       <person xml:id="EtienneMartellange" source="https://www.wikidata.org/wiki/Q3592270"/>
-      <person xml:id="FraRistoroDaCampi"/>
-      <person xml:id="FraSistoDaFirenze"/>
-      <person xml:id="FrancescoDiGiorgioMartini"/>
-      <person xml:id="FrancescoPecorari"/>
-      <person xml:id="FranciscoMelo"/>
-      <person xml:id="Galien"/>
-      <person xml:id="GaudenzioFerrari"/>
-      <person xml:id="GeorgesCharmeton"/>
-      <person xml:id="GeorgesLallemant"/>
-      <person xml:id="GianLorenzoBernini"/>
-      <person xml:id="GiovanniAntonioAmadeo"/>
-      <person xml:id="GiovanniBattistaDaSangallo"/>
-      <person xml:id="GiovanniBattistaMichelozzi"/>
-      <person xml:id="GiovanniBattistaLorenzi"/>
-      <person xml:id="GiovanniBuora"/>
-      <person xml:id="GiovanniDiBalduccio"/>
-      <person xml:id="GiovanniDiBenedettoBandini"/>
-      <person xml:id="GiovanniSolari"/>
-      <person xml:id="GirolamoArganini"/>
-      <person xml:id="GiuseppeArchimboldo"/>
-      <person xml:id="HansBock"/>
-      <person xml:id="HansBurgkmair"/>
-      <person xml:id="HansHolbeinDeJonge"/>
-      <person xml:id="IuliusCapitolinus"/>
-      <person xml:id="JeanBaptisteLesueur"/>
-      <person xml:id="LeoVonKlenze"/>
-      <person xml:id="Leonard"/>
-      <person xml:id="LorenzoLotto"/>
-      <person xml:id="LouisLeVau"/>
-      <person xml:id="MarcoDaRavenna"/>
-      <person xml:id="MartinChambiges"/>
-      <person xml:id="NeriDiFioravante"/>
-      <person xml:id="NicholasMignard"/>
-      <person xml:id="ParisBordon"/>
-      <person xml:id="PerinDelVaga"/>
-      <person xml:id="PieroDiJacopoRosselli"/>
-      <person xml:id="PieroDiGherardoCapponi"/>
-      <person xml:id="PierreChambiges"/>
-      <person xml:id="PieterPost"/>
-      <person xml:id="PietroLombardo"/>
-      <person xml:id="RiccardoTaurigny"/>
-      <person xml:id="RombautIIKeldermans"/>
-      <person xml:id="SainteVerdiana"/>
-      <person xml:id="SebastianoDaLugano"/>
+      <person xml:id="FraRistoroDaCampi" source="https://www.wikidata.org/wiki/Q3749182"/>
+      <person xml:id="FraSistoDaFirenze" />
+      <person xml:id="FrancescoDiGiorgioMartini" source="https://www.wikidata.org/wiki/Q434425"/>
+      <person xml:id="FrancescoPecorari" source="https://www.wikidata.org/wiki/Q3750436"/>
+      <person xml:id="FranciscoMelo" source="https://www.wikidata.org/wiki/Q252902"/>
+      <person xml:id="GaudenzioFerrari" source="https://www.wikidata.org/wiki/Q734108"/>
+      <person xml:id="GeorgesCharmeton" source="https://www.wikidata.org/wiki/Q21567931"/>
+      <person xml:id="GeorgesLallemant" source="https://www.wikidata.org/wiki/Q1508985"/>
+      <person xml:id="GianLorenzoBernini" source="https://www.wikidata.org/wiki/Q160538"/>
+      <person xml:id="GiovanniAntonioAmadeo" source="https://www.wikidata.org/wiki/Q284282"/>
+      <person xml:id="GiovanniBattistaDaSangallo" source="https://www.wikidata.org/wiki/Q5563772"/>
+      <person xml:id="GiovanniBattistaMichelozzi" />
+      <person xml:id="GiovanniBattistaLorenzi" source="https://www.wikidata.org/wiki/Q15991399"/>
+      <person xml:id="GiovanniBuora" source="https://www.wikidata.org/wiki/Q3766906"/>
+      <person xml:id="GiovanniDiBalduccio" source="https://www.wikidata.org/wiki/Q1389326"/>
+      <person xml:id="GiovanniSolari" />
+      <person xml:id="GirolamoArganini" source="https://www.wikidata.org/wiki/Q17279810"/>
+      <person xml:id="GiuseppeArchimboldo" source="https://www.wikidata.org/wiki/Q7751"/>
+      <person xml:id="HansBurgkmair" source="https://www.wikidata.org/wiki/Q313163"/>
+      <person xml:id="IuliusCapitolinus" source="https://www.wikidata.org/wiki/Q391514"/>
+      <person xml:id="JeanBaptisteLesueur" source="https://www.wikidata.org/wiki/Q3164230"/>
+      <person xml:id="LeoVonKlenze" source="https://www.wikidata.org/wiki/Q60163"/>
+      <person xml:id="LorenzoLotto" source="https://www.wikidata.org/wiki/Q310973"/>
+      <person xml:id="LouisLeVau" source="https://www.wikidata.org/wiki/Q310530"/>
+      <person xml:id="MarcoDaRavenna" source="https://www.wikidata.org/wiki/Q712750"/>
+      <person xml:id="MartinChambiges" source="https://www.wikidata.org/wiki/Q3295374"/>
+      <person xml:id="NeriDiFioravante" source="https://www.wikidata.org/wiki/Q3338342"/>
+      <person xml:id="PieroDiJacopoRosselli" />
+      <person xml:id="PieroDiGherardoCapponi" />
+      <person xml:id="PierreChambiges" source="https://www.wikidata.org/wiki/Q517618"/>
+      <person xml:id="PieterPost" source="https://www.wikidata.org/wiki/Q577598"/>
+      <person xml:id="PietroLombardo" source="https://www.wikidata.org/wiki/Q369279"/>
+      <person xml:id="RiccardoTaurigny" />
+      <person xml:id="RombautIIKeldermans" source="https://www.wikidata.org/wiki/Q2165053"/>
+      <person xml:id="SainteVerdiana" source="https://www.wikidata.org/wiki/Q3949268"/>
+      <person xml:id="SebastianoDaLugano" source="https://www.wikidata.org/wiki/Q52418648"/>
       <person xml:id="SebastianoMariani"/>
-      <person xml:id="SimoneDaOrsenigo"/>
-      <person xml:id="SimoneTalenti"/>
-      <person xml:id="Stradanus"/>
-      <person xml:id="Talasius"/>
-      <person xml:id="TheodoreBallu"/>
-      <person xml:id="TheophaneDeMythilene"/>
-      <person xml:id="ValerioCigoli"/>
+      <person xml:id="SimoneDaOrsenigo" source="https://www.wikidata.org/wiki/Q7520449"/>
+      <person xml:id="SimoneTalenti" source="https://www.wikidata.org/wiki/Q3484617"/>
+      <person xml:id="Talasius" />
+      <person xml:id="TheodoreBallu" source="https://www.wikidata.org/wiki/Q690231"/>
+      <person xml:id="TheophaneDeMythilene" />
+      <person xml:id="ValerioCigoli" source="https://www.wikidata.org/wiki/Q2257363"/>
       <person xml:id="VictorBaltard"/>
-      <person xml:id="VincenzoAlamanni"/>
-      <person xml:id="VincenzoCartari"/>
-      <person xml:id="WillemDePannemaker"/>
-      <person xml:id="Zeus"/>
-      <person xml:id=" GianGiacomoDolcebuono"/>
-      <person xml:id="AgostinoSolari"/>
-      <person xml:id="AlbertHaelwegh" source="https://www.wikidata.org/wiki/Q5781696"/>
-      <person xml:id="AntonioGiusti" source="https://www.wikidata.org/wiki/Q51571784"/>
-      <person xml:id="CornelisVanDalenII" source="https://www.wikidata.org/wiki/Q22027836"/>
-      <person xml:id="DrouetDammartin"/>
-      <person xml:id="DrouetDeDammartin" source="https://www.wikidata.org/wiki/Q2628249"/>
-      <person xml:id="EtienneBobillet" source="https://www.wikidata.org/wiki/Q81823779"/>
-      <person xml:id="FelixDuban" source="https://www.wikidata.org/wiki/Q653434"/>
-      <person xml:id="Franciabigio"/>
-      <person xml:id="GiovanniBattagio"/>
-      <person xml:id="GiulianoDaMaiano" source="https://www.wikidata.org/wiki/Q716519"/>
-      <person xml:id="GuidoMazzoni" source="https://www.wikidata.org/wiki/Q2262257"/>
-      <person xml:id="GuillaumeRegnault" source="https://www.wikidata.org/wiki/Q3120150"/>
-      <person xml:id="GuyDeDammartin" source="https://www.wikidata.org/wiki/Q1557616"/>
-      <person xml:id="JeanDeCambrai"/>
-      <person xml:id="JeanPerreal" source="https://www.wikidata.org/wiki/Q1381434"/>
-      <person xml:id="JeremiasFalck" source="https://www.wikidata.org/wiki/Q474224"/>
-      <person xml:id="JeromePacherot" source="https://www.wikidata.org/wiki/Q98136759"/>
-      <person xml:id="JonasSuyderhoef" source="https://www.wikidata.org/wiki/Q385997"/>
-      <person xml:id="MichelColombe" source="https://www.wikidata.org/wiki/Q2275572"/>
-      <person xml:id="PacelloDaMercogliano"/>
-      <person xml:id="PasioGaggini" source="https://www.wikidata.org/wiki/Q3888423"/>
-      <person xml:id="PaulMosselman" source="https://www.wikidata.org/wiki/Q115941008"/>
-      <person xml:id="PierreDeMontreuil" source="https://www.wikidata.org/wiki/Q1314747"/>
-      <person xml:id="PierreIIChambiges"/>
-      <person xml:id="ReinierVanPersijn" source="https://www.wikidata.org/wiki/Q2230385"/>
-      <person xml:id="Tamagnino" source="https://www.wikidata.org/wiki/Q2857515"/>
-      <person xml:id="TheodorMatham" source="https://www.wikidata.org/wiki/Q7781604"/>
-      <person xml:id="GiulioParigi" source="https://www.wikidata.org/wiki/Q3107948"/>
-      <person xml:id="LouisBoitte" source="https://www.wikidata.org/wiki/Q3261295"/>
-      <person xml:id="PierreFrancoisLeonardFontaine" source="https://www.wikidata.org/wiki/Q652952"
-      />
+      <person xml:id="VincenzoAlamanni" source="https://www.wikidata.org/wiki/Q114909631"/>
+      <person xml:id="VincenzoCartari" source="https://www.wikidata.org/wiki/Q2526869"/>
+      <person xml:id="WillemDePannemaker" source="https://www.wikidata.org/wiki/Q6167534"/>
+      <person xml:id=" GianGiacomoDolcebuono" source="https://www.wikidata.org/wiki/Q737808"/>
+      <person xml:id="AgostinoSolari" />
+      <person xml:id="AlbertHaelwegh" source="https://www.wikidata.org/wiki/Q5781696" />
+      <person xml:id="AntonioGiusti" source="https://www.wikidata.org/wiki/Q51571784" />
+      <person xml:id="CornelisVanDalenII" source="https://www.wikidata.org/wiki/Q22027836" />
+      <person xml:id="DrouetDammartin" />
+      <person xml:id="DrouetDeDammartin" source="https://www.wikidata.org/wiki/Q2628249" />
+      <person xml:id="EtienneBobillet" source="https://www.wikidata.org/wiki/Q81823779" />
+      <person xml:id="FelixDuban" source="https://www.wikidata.org/wiki/Q653434" />
+      <person xml:id="Franciabigio" />
+      <person xml:id="GiovanniBattagio" />
+      <person xml:id="GiulianoDaMaiano" source="https://www.wikidata.org/wiki/Q716519" />
+      <person xml:id="GuidoMazzoni" source="https://www.wikidata.org/wiki/Q2262257" />
+      <person xml:id="GuillaumeRegnault" source="https://www.wikidata.org/wiki/Q3120150" />
+      <person xml:id="GuyDeDammartin" source="https://www.wikidata.org/wiki/Q1557616" />
+      <person xml:id="JeanDeCambrai" />
+      <person xml:id="JeanPerreal" source="https://www.wikidata.org/wiki/Q1381434" />
+      <person xml:id="JeremiasFalck" source="https://www.wikidata.org/wiki/Q474224" />
+      <person xml:id="JeromePacherot" source="https://www.wikidata.org/wiki/Q98136759" />
+      <person xml:id="JonasSuyderhoef" source="https://www.wikidata.org/wiki/Q385997" />
+      <person xml:id="MichelColombe" source="https://www.wikidata.org/wiki/Q2275572" />
+      <person xml:id="PacelloDaMercogliano" />
+      <person xml:id="PasioGaggini" source="https://www.wikidata.org/wiki/Q3888423" />
+      <person xml:id="PaulMosselman" source="https://www.wikidata.org/wiki/Q115941008" />
+      <person xml:id="PierreDeMontreuil" source="https://www.wikidata.org/wiki/Q1314747" />
+      <person xml:id="PierreIIChambiges" />
+      <person xml:id="ReinierVanPersijn" source="https://www.wikidata.org/wiki/Q2230385" />
+      <person xml:id="Tamagnino" source="https://www.wikidata.org/wiki/Q2857515" />
+      <person xml:id="TheodorMatham" source="https://www.wikidata.org/wiki/Q7781604" />
+      <person xml:id="GiulioParigi" source="https://www.wikidata.org/wiki/Q3107948" />
+      <person xml:id="LouisBoitte" source="https://www.wikidata.org/wiki/Q3261295" />
+      <person xml:id="PierreFrancoisLeonardFontaine" source="https://www.wikidata.org/wiki/Q652952" />
     </listPerson>
   </particDesc>
 </TEI>
