@@ -281,9 +281,8 @@
         </location>
         <idno type="wikidata">Q1754</idno>
       </place>
-
-      <place xml:id="Cana"/>
-      <place xml:id="Eden" source=" https://www.wikidata.org/wiki/Q19014"/>
+      <place xml:id="Cana" />
+      <place xml:id="Eden" source=" https://www.wikidata.org/wiki/Q19014" />
       <place xml:id="BadenBaden" source=" https://www.wikidata.org/wiki/Q4100">
         <placeName xml:lang="fra">Baden-Baden</placeName>
         <placeName xml:lang="ita">Baden-Baden</placeName>
@@ -410,11 +409,9 @@
         </location>
         <idno type="wikidata">Q676780</idno>
       </place>
-
-
       <place xml:id="PaddanAram" source=" https://www.wikidata.org/wiki/Q1257454">
         <placeName xml:lang="fra">Paddan-Aram</placeName>
-        <location/>
+        <location />
         <idno type="wikidata">Q1257454</idno>
       </place>
       <place xml:id="Siegen" source=" https://www.wikidata.org/wiki/Q3167">
@@ -525,24 +522,6 @@
         </location>
         <idno type="wikidata">Q193819</idno>
       </place>
-      <place xml:id="ChateauDeBlois" source=" https://www.wikidata.org/wiki/Q4055">
-        <placeName xml:lang="fra">château de Blois</placeName>
-        <placeName xml:lang="ita">Castello di Blois</placeName>
-        <location>
-          <country>France</country>
-          <geo>47.585501 1.33095</geo>
-        </location>
-        <idno type="wikidata">Q4055</idno>
-      </place>
-      <place xml:id="PalaisDuLouvre" source=" https://www.wikidata.org/wiki/Q1075988">
-        <placeName xml:lang="fra">palais du Louvre</placeName>
-        <placeName xml:lang="ita">palazzo del Louvre</placeName>
-        <location>
-          <country>France</country>
-          <geo>48.861028 2.335886</geo>
-        </location>
-        <idno type="wikidata">Q1075988</idno>
-      </place>
       <place xml:id="Lugdunum" source=" https://www.wikidata.org/wiki/Q665">
         <placeName xml:lang="fra">Lugdunum</placeName>
         <placeName xml:lang="ita">Lugdunum</placeName>
@@ -597,7 +576,6 @@
         </location>
         <idno type="wikidata">Q233576</idno>
       </place>
-
       <place xml:id="Tous" source=" https://www.wikidata.org/wiki/Q681427">
         <placeName xml:lang="fra">Tous</placeName>
         <placeName xml:lang="ita">Tus</placeName>
@@ -1062,7 +1040,6 @@
         </location>
         <idno type="wikidata">Q72</idno>
       </place>
-
       <place xml:id="Kos" source="https://www.wikidata.org/wiki/Q187027">
         <placeName xml:lang="fra">Kos</placeName>
         <placeName xml:lang="ita">Coo</placeName>
@@ -1178,8 +1155,6 @@
         </location>
         <idno type="wikidata">Q22890</idno>
       </place>
-
-
       <place xml:id="Hippone" source="https://www.wikidata.org/wiki/Q858024">
         <placeName xml:lang="fra">Hippone</placeName>
         <placeName xml:lang="ita">Ippona</placeName>
@@ -1282,12 +1257,6 @@
         </location>
         <idno type="wikidata">Q71</idno>
       </place>
-
-
-
-
-
-
       <place xml:id="Transylvanie" source="https://www.wikidata.org/wiki/Q39473">
         <placeName xml:lang="fra">Transylvanie</placeName>
         <placeName xml:lang="ita">Transilvania</placeName>
@@ -1457,7 +1426,7 @@
         <idno type="wikidata">Q217373</idno>
       </place>
       <place xml:id="DucatoDiSora" source="https://www.wikidata.org/wiki/Q2738954">
-        <location/>
+        <location />
         <idno type="wikidata">Q2738954</idno>
       </place>
       <place xml:id="Arce" source="https://www.wikidata.org/wiki/Q116423">
@@ -1501,7 +1470,7 @@
         <idno type="wikidata">Q6149</idno>
       </place>
       <place xml:id="Panchaea" source="https://www.wikidata.org/wiki/Q1120415">
-        <location/>
+        <location />
         <idno type="wikidata">Q1120415</idno>
       </place>
       <place xml:id="Carmania" source="https://www.wikidata.org/wiki/Q1734044">
@@ -1617,7 +1586,7 @@
         <idno type="wikidata">Q854843</idno>
       </place>
       <place xml:id="CaputCilla" source="https://www.wikidata.org/wiki/Q1035211">
-        <location/>
+        <location />
         <idno type="wikidata">Q1035211</idno>
       </place>
       <place xml:id="Kayseri" source="https://www.wikidata.org/wiki/Q48338">
@@ -1741,7 +1710,7 @@
         <idno type="wikidata">Q565751</idno>
       </place>
       <place xml:id="Atlantide" source="https://www.wikidata.org/wiki/Q25373">
-        <location/>
+        <location />
         <idno type="wikidata">Q25373</idno>
       </place>
       <place xml:id="PlaceMaubert" source="https://www.wikidata.org/wiki/Q3030249">
@@ -1753,7 +1722,7 @@
         <idno type="wikidata">Q3030249</idno>
       </place>
       <place xml:id="CollegeDeLaon" source="https://www.wikidata.org/wiki/Q2983763">
-        <location/>
+        <location />
         <idno type="wikidata">Q2983763</idno>
       </place>
       <place xml:id="IleNotreDame" source="https://www.wikidata.org/wiki/Q1845956">
@@ -2317,11 +2286,11 @@
         <idno type="wikidata">Q192860</idno>
       </place>
       <place xml:id="Tazata" source="https://www.wikidata.org/wiki/Q19819711">
-        <location/>
+        <location />
         <idno type="wikidata">Q19819711</idno>
       </place>
       <place xml:id="Hyperboreens" source="https://www.wikidata.org/wiki/Q243333">
-        <location/>
+        <location />
         <idno type="wikidata">Q243333</idno>
       </place>
       <place xml:id="MontsTaurus" source="https://www.wikidata.org/wiki/Q172556">
@@ -2365,11 +2334,11 @@
         <idno type="wikidata">Q1724661</idno>
       </place>
       <place xml:id="FaubourgSaintJacques" source="https://www.wikidata.org/wiki/Q3067309">
-        <location/>
+        <location />
         <idno type="wikidata">Q3067309</idno>
       </place>
       <place xml:id="AgerGallicus" source="https://www.wikidata.org/wiki/Q644966">
-        <location/>
+        <location />
         <idno type="wikidata">Q644966</idno>
       </place>
       <place xml:id="Gaule" source="https://www.wikidata.org/wiki/Q38060">
@@ -2495,7 +2464,7 @@
         <idno type="wikidata">Q981293</idno>
       </place>
       <place xml:id="MarcheAncone" source="https://www.wikidata.org/wiki/Q1054409">
-        <location/>
+        <location />
         <idno type="wikidata">Q1054409</idno>
       </place>
       <place xml:id="AlbanoLaziale" source="https://www.wikidata.org/wiki/Q191115">
@@ -2583,7 +2552,7 @@
         <idno type="wikidata">Q7506929</idno>
       </place>
       <place xml:id="PeraGenes" source="https://www.wikidata.org/wiki/Q25432366">
-        <location/>
+        <location />
         <idno type="wikidata">Q25432366</idno>
       </place>
       <place xml:id="Procida" source="https://www.wikidata.org/wiki/Q72432">
@@ -3108,9 +3077,9 @@
         </location>
         <idno type="wikidata">Q647</idno>
       </place>
-      <place xml:id="Calidonia"/>
-      <place xml:id="Adee"/>
-      <place xml:id="Cotton"/>
+      <place xml:id="Calidonia" />
+      <place xml:id="Adee" />
+      <place xml:id="Cotton" />
       <place xml:id="Afrique" source="https://www.wikidata.org/wiki/Q15">
         <placeName xml:lang="fra">Afrique</placeName>
         <placeName xml:lang="ita">Africa</placeName>
@@ -3137,13 +3106,13 @@
       </place>
       <place xml:id="Catalogne" source="https://www.wikidata.org/wiki/Q113834065">
         <placeName xml:lang="fra">Catalogne (région culturelle)</placeName>
-        <location/>
+        <location />
         <idno type="wikidata">Q113834065</idno>
       </place>
       <place xml:id="Barbarie" source="https://www.wikidata.org/wiki/Q501768">
         <placeName xml:lang="fra">Côte des Barbaresques</placeName>
         <placeName xml:lang="ita">Stati barbareschi</placeName>
-        <location/>
+        <location />
         <idno type="wikidata">Q501768</idno>
       </place>
       <place xml:id="Europe" source="https://www.wikidata.org/wiki/Q46">
@@ -3157,7 +3126,7 @@
       <place xml:id="Ogygie" source="https://www.wikidata.org/wiki/Q1232442">
         <placeName xml:lang="fra">Ogygie</placeName>
         <placeName xml:lang="ita">Ogigia</placeName>
-        <location/>
+        <location />
         <idno type="wikidata">Q1232442</idno>
       </place>
       <place xml:id="AixLaChapelle" source="https://www.wikidata.org/wiki/Q1017">
@@ -3660,15 +3629,6 @@
           <geo>48.446666666667 1.4883333333333</geo>
         </location>
         <idno type="wikidata">Q130272</idno>
-      </place>
-      <place xml:id="Chateaudun" source="https://www.wikidata.org/wiki/Q181886">
-        <placeName xml:lang="fra">Châteaudun</placeName>
-        <placeName xml:lang="ita">Châteaudun</placeName>
-        <location>
-          <country>France</country>
-          <geo>48.070833333333 1.3377777777778</geo>
-        </location>
-        <idno type="wikidata">Q181886</idno>
       </place>
       <place xml:id="ConchesEnOuche" source="https://www.wikidata.org/wiki/Q326369">
         <placeName xml:lang="fra">Conches-en-Ouche</placeName>
@@ -4322,15 +4282,6 @@
           <geo>48.956666666667 4.3644444444444</geo>
         </location>
         <idno type="wikidata">Q47135</idno>
-      </place>
-      <place xml:id="ChateauneufDuPape" source="https://www.wikidata.org/wiki/Q338877">
-        <placeName xml:lang="fra">Châteauneuf-du-Pape</placeName>
-        <placeName xml:lang="ita">Châteauneuf-du-Pape</placeName>
-        <location>
-          <country>France</country>
-          <geo>44.056388888889 4.8316666666667</geo>
-        </location>
-        <idno type="wikidata">Q338877</idno>
       </place>
       <place xml:id="Gaillon" source="https://www.wikidata.org/wiki/Q627220">
         <placeName xml:lang="fra">Gaillon</placeName>
@@ -7000,8 +6951,7 @@
           <geo>38.7 -9.18333333</geo>
         </location>
         <idno type="wikidata">Q45670</idno>
-      </place>
-
+      </place>  
     </listPlace>
   </settingDesc>
 </TEI>
