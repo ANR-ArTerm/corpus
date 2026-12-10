@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TEI>
-  <settingDesc xmlns="http://www.tei-c.org/ns/1.0">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <settingDesc>
     <listPlace>
       <place xml:id="Dresde" source="https://www.wikidata.org/wiki/Q1731">
         <placeName xml:lang="fra">Dresde</placeName>
@@ -853,15 +853,6 @@
           <country>Royaume du Pont</country>
         </location>
         <idno type="wikidata">Q27088966</idno>
-      </place>
-      <place xml:id="PalaisDePlacentia" source=" https://www.wikidata.org/wiki/Q1424839">
-        <placeName xml:lang="fra">palais de Placentia</placeName>
-        <placeName xml:lang="ita">Palace of Placentia</placeName>
-        <location>
-          <country>Royaume-Uni</country>
-          <geo>51.482222222222 -0.0066666666666667</geo>
-        </location>
-        <idno type="wikidata">Q1424839</idno>
       </place>
       <place xml:id="Terni" source=" https://www.wikidata.org/wiki/Q8621">
         <placeName xml:lang="fra">Terni</placeName>
@@ -1796,14 +1787,6 @@
           <geo>31.535 35.098611111111</geo>
         </location>
         <idno type="wikidata">Q168225</idno>
-      </place>
-      <place xml:id="PalaisTuileries" source="https://www.wikidata.org/wiki/Q234364">
-        <placeName xml:lang="fra">palais des Tuileries</placeName>
-        <placeName xml:lang="ita">palazzo delle Tuileries</placeName>
-        <location>
-          <geo>48.86222222222222 2.3311111111111114</geo>
-        </location>
-        <idno type="wikidata">Q234364</idno>
       </place>
       <place xml:id="Soissons" source="https://www.wikidata.org/wiki/Q167152">
         <placeName xml:lang="fra">Soissons</placeName>
@@ -6951,7 +6934,14 @@
           <geo>38.7 -9.18333333</geo>
         </location>
         <idno type="wikidata">Q45670</idno>
-      </place>  
+      </place>
+      <place xml:id="Agen" source="https://www.wikidata.org/wiki/Q6625" />
+      <place xml:id="IsolaBella" />
+      <place xml:id="Memphis" />
+      <place xml:id="Nantes" />
+      <place xml:id="Napoli" />
+      <place xml:id="OstieAntique" />
+      <place xml:id="Peloponnese " />
     </listPlace>
   </settingDesc>
 </TEI>
