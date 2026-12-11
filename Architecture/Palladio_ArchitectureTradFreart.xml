@@ -6345,10 +6345,10 @@
             plus aucun vestige. Pendant que j'estois à <placeName ref="#Rome">Rome</placeName> j'en
             veis démolir une partie qui restoit encore en pied. Aux aisles du temple il y avoit deux
             autres entrées ouvertes, c'est à dire sans portiques et dans le milieu de son cortil
-            estoit la <objectName>statuë de l'Empereur à cheval</objectName>, faite de bronze,
-            laquelle est presentement dans la <objectName
-              ref="#MichelAngeGiacomoDellaPortaCapitoleRome">place du Capitole</objectName>. J'ay
-            fait cinq divers desseins de ce temple. </p>
+            estoit la <objectName cert="low" xml:id="StatueEquestreMarcAureleFreart">statuë de
+              l'Empereur à cheval</objectName>, faite de bronze, laquelle est presentement dans la
+              <objectName ref="#MichelAngeGiacomoDellaPortaCapitoleRome">place du
+              Capitole</objectName>. J'ay fait cinq divers desseins de ce temple. </p>
           <p xml:id="PAL_ATF_L4_L4C9_P4"> Dans le premier, est l'élevation d'un des costez par le
             dehors: par le moyen des entre-colonnes du portique on void l'ordre des colonnes et les
             ornemens lesquels regnoient autour du cortil. </p>
@@ -6391,8 +6391,8 @@
           <figure type="plan"/>
           <pb n="224"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f236/full/full/0/native.jpg"/>
-          <figure type="coupe"/>
-          <figure type="plan"/>
+          <figure type="coupe" place="left"/>
+          <figure type="plan" place="right"/>
           <pb n="225"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f237/full/full/0/native.jpg"/>
           <figure type="élévation"/>
@@ -6403,35 +6403,45 @@
         <div2 xml:id="L4C10" type="chapitre" n="10">
           <pb n="227"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f239/full/full/0/native.jpg"/>
-          <head> Des Temples du Soleil et de la Lune. CHAPITRE X. </head>
-          <p xml:id="PAL_ATF_L4_L4C10_P1"> IYErs j'Arc de <persName ref="#Titus">Titus</persName>,
-            dans j'enclos de Saincte <persName ref="#Marie">Marie</persName>-Neuve, on trouve deux
-            temples d'yUne mesme forme, et avec les mesmes ornemens, j'un desquels on croit avoir
-            autrefois esté le temple du Soleil, parce qu'il est tourné au Levant ; et j'autre, qui
-            regarde vers le Couchant, celuy de la Lune. Ces deux temples furent bastis par T. Tatius
-            Roy des Romains, et ils tiennent aucunement de la forme ronde, en ce qu'ils sont aussi
-            longs que larges : ce qu'on observa pour la consideration du cours de ces deux
-            planettes, qui est circulaire. Les loges qui estoient à j'entrée de ces deux temples
-            sont entierement ruinées, et l'on n'y remarque plus aucune autre sorte d'ornemens que
-            ceux des voutes, le compartiment desquels estoit de stuc, travaillé avec une extréme
-            diligence, et d'un excellent dessein. Les murs ont une épaisseur extraordinaire, et
-            entre ces temples, sur les aisses des grandes chapelles qui sont au droit de j'entrée,
-            on trouve quelques vestiges d'escaliers, qui montoient sans doute jusques à la
-            couverture. j'ay desseigné la face exterieure de ces loges, et les ornemens du dedans,
-            selon que j'ay pû m'imaginer que tout cela devoit estre, par la coniecture des vestiges
-            qu'on en void encore, et de ce que j'en ay observé sur les fondemens. j'ay fait deux
-            divers desseins de ces temples. </p>
-          <p xml:id="PAL_ATF_L4_L4C10_P2"> Au premier, on a leurs plans comme ils sont conioints
-            ensemble, et l'on void le lieu des escaliers que i'ay dit devoir monter jusques à la
+          <head><hi rend="it">Des Temples du Soleil et de la Lune.</hi>
+            <hi rend="capitals">CHAPITRE X. </hi></head>
+          <p xml:id="PAL_ATF_L4_L4C10_P1"><hi rend="capitals">Vers</hi> l'<objectName
+              ref="#ArcTitusRome">arc de Titus</objectName>, dans l'enclos de <objectName
+              ref="#CarloLambardiBasiliqueSantaFrancescaRomanaRome">Saincte
+            Marie-Neuve</objectName>, on trouve deux temples d'une mesme forme, et avec les mesmes
+            ornemens, l'un desquels on croit avoir autrefois esté le <objectName cert="low"
+              xml:id="TempleDeSolFreart">temple du Soleil</objectName>, parce qu'il est tourné au
+            levant et l'autre, qui regarde vers le couchant, <objectName cert="low"
+              xml:id="TempleDeLaLuneFreart">celuy de la Lune</objectName>. Ces deux temples furent
+            bastis par <persName ref="#TitusTatius">Titus Tatius</persName> roy des Romains et ils
+            tiennent aucunement de la forme ronde, en ce qu'ils sont aussi longs que larges: ce
+            qu'on observa pour la consideration du cours de ces deux planettes, qui est circulaire.
+            Les loges qui estoient à l'entrée de ces deux temples sont entierement ruinées et l'on
+            n'y remarque plus aucune autre sorte d'ornemens que ceux des voutes, le compartiment
+            desquels estoit de stuc, travaillé avec une extréme diligence et d'un excellent dessein.
+            Les murs ont une épaisseur extraordinaire et entre ces temples, sur les aisles des
+            grandes chapelles qui sont au droit de l'entrée, on trouve quelques vestiges
+            d'escaliers, qui montoient sans doute jusques à la couverture. J'ay desseigné la face
+            exterieure de ces loges et les ornemens du dedans, selon que j'ay pû m'imaginer que tout
+            cela devoit estre, par la conjecture des vestiges qu'on en void encore et de ce que j'en
+            ay observé sur les fondemens. J'ay fait deux divers desseins de ces temples. </p>
+          <p xml:id="PAL_ATF_L4_L4C10_P2"> Au premier, on a leurs plans comme ils sont conjoints
+            ensemble et l'on void le lieu des escaliers que j'ay dit devoir monter jusques à la
             couverture. A costé des plans, j'ay fait leurs élevations pour les dehors et pour le
             dedans. </p>
-          <p xml:id="PAL_ATF_L4_L4C10_P3"> Au second, i'ay desseigné les compartimens des voutes
-            seulement, les autres ne paroissant plus ; avec une élevation de leur dedans, veu par le
+          <p xml:id="PAL_ATF_L4_L4C10_P3"> Au second, j'ay desseigné les compartimens des voutes
+            seulement, les autres ne paroissant plus; avec une élevation de leur dedans, veu par le
             costé. </p>
-          <p xml:id="PAL_ATF_L4_L4C10_P4"> A. Sont les compartimens des chapelles qui sont vis à vis
-            des portes, et en chacune il y a douze quarrez. C. Est le profil et la sacome des mesmes
-            quarrez. B. Sont les compartimens de la grande nef, qui est divisée en neuf quarrez. D.
-            Est le prosil et le panneau des susdits quarrez. </p>
+          <p xml:id="PAL_ATF_L4_L4C10_P4">
+            <list rend="numbered">
+              <item>A. <hi rend="it">Sont les compartimens des chapelles qui sont vis à vis des
+                  portes et en chacune il y a douze quarrez. </hi></item>
+              <item>C. <hi rend="it">Est le profil et la sacome des mesmes quarrez. </hi></item>
+              <item>B. <hi rend="it">Sont les compartimens de la grande nef, qui est divisée en neuf
+                  quarrez. </hi></item>
+              <item>D. <hi rend="it">Est le prosil et le panneau des susdits quarrez.</hi></item>
+            </list>
+          </p>
           <pb n="228"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f240/full/full/0/native.jpg"/>
           <figure type="plan" place="left"/>
@@ -6446,32 +6456,40 @@
         <div2 xml:id="L4C11" type="chapitre" n="11">
           <pb n="230"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f242/full/full/0/native.jpg"/>
-          <head> D'un Temple communèment appellè le Galluce. CHAPITRE XI. </head>
-          <p xml:id="PAL_ATF_L4_L4C11_P1"> Vrres des trophées de Marius on rencontre cét edifice de
-            forme ronde, qui, à la reserve du Pantheon, est la plus grande fabrique de cette figure
-            qui soit à <placeName ref="#Rome">Rome</placeName> : il est appellé communément le
-            Galluce : ce qui a fait dire à quelques-uns que c'estoit la Basilique de Caius et de
-            Lucius, qui fut bastie par <persName ref="#Auguste">Auguste</persName>, avec un
-            tres-beau portique, en j'honneur de ses deux neveux Caius et Lucius : ce que je ne
-            sçaurois croire, cet edifice n'ayant aucune partie de celles dont les Basiliques
-            estoient composées, comme on a veu cy-devant au troisième livre, où j'en ay traitté,
-            lors que selon la doctrine de <persName ref="#Vitruve">Vitruve</persName> j'ay fait le
-            compartiment des places publiques. C'est pourquoy j'estime plustost que ce pouvoit estre
-            un temple. Tout cét edifice est construit de brique, et apparemment il devoit estre
-            encrousté de marbre, bien que ma intenant il n'y en ait plus aucune piece. La nef du
-            milieu, dont la figure est un rond parfait, est divisée en dix faces, dont chacune fait
-            une chapelle pratiquée dans le corps du mur, horsmis celle qui est à l'entree. Les deux
-            nefs qui sont aux costez devoient estre richement ornées, parce que l'ony void plusieurs
-            niches ; et il y a bien de j'apparence qu'elles fussent mesme accompagnees de colonnes,
-            et d'autres semblables enrichissemens, lesquels devoient faire un tres-bon effect avec
-            ces niches. Ceux qui dresserent dans j'Eglise de <persName ref="#SaintPierre">S.
-              Pierre</persName> les deux chapelles de j'Empereur et du Roy de <placeName
-              ref="#France">France</placeName>, qu'ona depuis ruinées, en prirent j'exemple sur cet
-            edifice, lequel ayant en chacune de ses parties, des membres qui leur servent de
-            contreforts, s'est bien maintenu, et depuis un si long-temps qu'il est basty, se
-            soustient encore. N'estant plus resté (comme j'ay dit) à ce temple aucun de ses
-            ornemens, je n'en ay fait qu'une seule planche, où r'ay desseigné son plan, avec
-            j'élevation du dedans. </p>
+          <head><hi rend="it">D'un <objectName ref="#TempleMinerveMedicaRome">Temple communèment
+                appellè le Galluce</objectName>.</hi>
+            <hi rend="capitals">CHAPITRE XI.</hi>
+          </head>
+          <p xml:id="PAL_ATF_L4_L4C11_P1"><hi rend="capitals">Auprés</hi> des <objectName
+              ref="#NympheeAlexandreRome">trophées de Marius</objectName> on rencontre <objectName
+              ref="#TempleMinerveMedicaRome">cét edifice</objectName> de forme ronde, qui, à la
+            reserve du <objectName ref="#PantheonRome">Pantheon</objectName>, est la plus grande
+            fabrique de cette figure qui soit à <placeName ref="#Rome">Rome</placeName>: il est
+            appellé communément le Galluce, ce qui a fait dire à quelques-uns que c'estoit la
+              <objectName>Basilique de Caius et de Lucius</objectName>, qui fut bastie par <persName
+              ref="#Auguste">Auguste</persName>, avec un tres-beau portique, en l'honneur de ses
+            deux neveux <persName ref="#CaiusJuliusCaesarVipsanianus">Caius</persName> et <persName
+              ref="#LuciusJuliusCaesarVipsanianus">Lucius</persName>: ce que je ne sçaurois croire,
+            cét edifice n'ayant aucune partie de celles dont les basiliques estoient composées,
+            comme on a veu cy-devant au troisiéme livre, où j'en ay traitté, lors que selon la
+            doctrine de <persName ref="#Vitruve">Vitruve</persName> j'ay fait le compartiment des
+            places publiques. C'est pourquoy j'estime plustost que ce pouvoit estre un temple. Tout
+            cét edifice est construit de brique et apparemment il devoit estre encrousté de marbre,
+            bien que ma intenant il n'y en ait plus aucune piece. La nef du milieu, dont la figure
+            est un rond parfait, est divisée en dix faces, dont chacune fait une chapelle pratiquée
+            dans le corps du mur, horsmis celle qui est à l'entree. Les deux nefs qui sont aux
+            costez devoient estre richement ornées, parce que l'on y void plusieurs niches et il y a
+            bien de l'apparence qu'elles fussent mesme accompagnees de colonnes, et d'autres
+            semblables enrichissemens, lesquels devoient faire un tres-bon effect avec ces niches.
+            Ceux qui dresserent dans l'<objectName ref="#BasiliqueVaticaneAntique">Eglise de Saint
+              Pierre</objectName> les deux chapelles <objectName
+              ref="#EgliseSantaMariaDellaFebbreVatican">de l'Empereur</objectName> et <objectName
+              ref="#MausoleeHonoriVatican">du Roy de <placeName ref="#France"
+              >France</placeName></objectName>, qu'on a depuis ruinées, en prirent l'exemple sur cét
+            edifice, lequel ayant en chacune de ses parties des membres qui leur servent de
+            contreforts, s'est bien maintenu et depuis un si long-temps qu'il est basty se soustient
+            encore. N'estant plus resté (comme j'ay dit) à ce temple aucun de ses ornemens, je n'en
+            ay fait qu'une seule planche, où j'ay desseigné son plan, avec l'élevation du dedans. </p>
           <pb n="231"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f243/full/full/0/native.jpg"/>
           <figure type="plan"/>
