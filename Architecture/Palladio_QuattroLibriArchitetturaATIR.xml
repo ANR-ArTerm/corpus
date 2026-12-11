@@ -5545,7 +5545,8 @@
           <pb n="11"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f207/full/full/0/native.jpg"/>
           <head><hi rend="capitals">DEI DISEGNI DI ALCUNI TEMPI ANTICHI CHE SONO </hi>in <placeName
-              ref="#Rome">Roma</placeName>, e prima di quello della Pace. Cap. VI. </head>
+              ref="#Rome">Roma</placeName>, e prima di <objectName>quello della Pace</objectName>.
+            Cap. VI. </head>
           <p xml:id="PAL_QLA_L4_L4C7_P1"><figure type="lettrine"/><hi rend="capitals"
               >Comincieremo</hi> adunque con buono augurio dai disegni del tempio già dedicato alla
               <objectName cert="low" xml:id="TempleDeLaPaix">Pace</objectName>, del quale si veggono
@@ -5623,41 +5624,42 @@
         <div2 xml:id="L4C8" type="chapitre" n="8">
           <pb n="15"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f211/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL TEMPIO DI MARTE VENDICATORE</hi>. Cap. VII. </head>
+          <head><hi rend="capitals">DEL <objectName ref="#TempleMarsVengeur">TEMPIO DI MARTE
+                VENDICATORE</objectName></hi>. Cap. VII. </head>
           <p xml:id="PAL_QLA_L4_L4C8_P1"><figure type="lettrine"/><hi rend="capitals">Appresso</hi>
             la <objectName ref="#ToursDesContiRome">Torre dei Conti</objectName> si veggono le ruine
-            del tempio edificato già da <persName ref="#Auguste">Augusto</persName>
-            <objectName ref="#TempleMarsVengeur">a Marte Vendicatore</objectName>, pel voto che egli
-            fece quando insieme con <persName ref="#MarcAntoine">Marco Antonio</persName> essendo in
-              <placeName ref="#Pharsale">Farsaglia</placeName> contra di <persName
-              ref="#MarcusJuniusBrutus">Bruto</persName> e <persName ref="#CaiusCassiusLonginus"
-              >Cassio</persName> per far vendetta della morte di <persName ref="#JulesCesar"
-              >Cesare</persName> fece fatto d'arme et vinse. Per quelle parti che ne sono rimase si
-            comprende che questo era un ornatissimo et meraviglioso edificio e molto più mirabile lo
-            dovea rendere il <objectName ref="#ForumAugusteRome">foro</objectName> che gli era
-            davanti, nel quale si legge, che portavano le insegne della vittoria et trionfo quelli
-            che vincitori e trionfanti tornavano nella città; et che <persName ref="#Auguste"
-              >Augusto</persName> nella sua più bella parte pose <objectName>due
-            tavole</objectName>, nelle quali era dipinto il modo di far battaglia et di trionfare,
-            et <objectName>due altre tavole</objectName> di mano di <persName ref="#Apelle"
-              >Apelle</persName>, in una delle quali vi era <persName ref="#Castor"
-              >Castore</persName>, e <persName ref="#Pollux">Polluce</persName>, la dea della
-              <persName ref="#Victoire">Vittoria</persName>, et <persName ref="#AlexandreLeGrand"
-              >Alessandro Magno</persName>; nell'altra una rappresentatione di battaglia, et
-              un'<persName ref="#AlexandreLeGrand">Alessandro</persName>. Vi erano due portici, nei
-            quali esso <persName ref="#Auguste">Augusto</persName> dedicò le statue di tutti coloro
-            che trionfanti erano tornati in <placeName ref="#Rome">Roma</placeName>. Hora di questo
-            foro non se ne vede vestigio alcuno, se forse quelle ale di muro, che sono dai lati del
-              <objectName ref="#TempleMarsVengeur">Tempio</objectName> non fossero parte di esso, il
-            che è molto verisimile per li molti luoghi da statue che vi sono. L'aspetto del tempio è
-            lo alato a torno, il quale di sopra habbiamo chiamato con il nome di <persName
-              ref="#Vitruve">Vitruvio</persName> peripteros, e perché la larghezza della cella
-            eccede venti piedi, vi sono poste le colonne tra le due anti o pilastri dell'antitempio
-            rincontro a quelle del portico come è stato detto di sopra che si deve fare in simil
-            caso: il portico non continoua intorno tutto il tempio, et ancho nelle ale dei muri
-            aggiunti dall'uno e dall'altro lato, non è osservato nella parte di fuori lo istesso
-            ordine, benché di dentro tutte le parti corrispondano. Onde si comprende che di dietro
-            et a canto vi dovea essere la strada publica, et che <persName ref="#Auguste"
+            del <objectName ref="#TempleMarsVengeur">tempio</objectName> edificato già da <persName
+              ref="#Auguste">Augusto</persName>
+            <persName ref="#Mars">a Marte Vendicatore</persName>, pel voto che egli fece quando
+            insieme con <persName ref="#MarcAntoine">Marco Antonio</persName> essendo in <placeName
+              ref="#Pharsale">Farsaglia</placeName> contra di <persName ref="#MarcusJuniusBrutus"
+              >Bruto</persName> e <persName ref="#CaiusCassiusLonginus">Cassio</persName> per far
+            vendetta della morte di <persName ref="#JulesCesar">Cesare</persName> fece fatto d'arme
+            et vinse. Per quelle parti che ne sono rimase si comprende che questo era un ornatissimo
+            et meraviglioso edificio e molto più mirabile lo dovea rendere il <objectName
+              ref="#ForumAugusteRome">foro</objectName> che gli era davanti, nel quale si legge, che
+            portavano le insegne della vittoria et trionfo quelli che vincitori e trionfanti
+            tornavano nella città; et che <persName ref="#Auguste">Augusto</persName> nella sua più
+            bella parte pose <objectName>due tavole</objectName>, nelle quali era dipinto il modo di
+            far battaglia et di trionfare, et <objectName>due altre tavole</objectName> di mano di
+              <persName ref="#Apelle">Apelle</persName>, in una delle quali vi era <persName
+              ref="#Castor">Castore</persName>, e <persName ref="#Pollux">Polluce</persName>, la dea
+            della <persName ref="#Victoire">Vittoria</persName>, et <persName
+              ref="#AlexandreLeGrand">Alessandro Magno</persName>; nell'altra una rappresentatione
+            di battaglia, et un'<persName ref="#AlexandreLeGrand">Alessandro</persName>. Vi erano
+            due portici, nei quali esso <persName ref="#Auguste">Augusto</persName> dedicò le statue
+            di tutti coloro che trionfanti erano tornati in <placeName ref="#Rome">Roma</placeName>.
+            Hora di questo foro non se ne vede vestigio alcuno, se forse quelle ale di muro, che
+            sono dai lati del <objectName ref="#TempleMarsVengeur">Tempio</objectName> non fossero
+            parte di esso, il che è molto verisimile per li molti luoghi da statue che vi sono.
+            L'aspetto del tempio è lo alato a torno, il quale di sopra habbiamo chiamato con il nome
+            di <persName ref="#Vitruve">Vitruvio</persName> peripteros, e perché la larghezza della
+            cella eccede venti piedi, vi sono poste le colonne tra le due anti o pilastri
+            dell'antitempio rincontro a quelle del portico come è stato detto di sopra che si deve
+            fare in simil caso: il portico non continoua intorno tutto il tempio, et ancho nelle ale
+            dei muri aggiunti dall'uno e dall'altro lato, non è osservato nella parte di fuori lo
+            istesso ordine, benché di dentro tutte le parti corrispondano. Onde si comprende che di
+            dietro et a canto vi dovea essere la strada publica, et che <persName ref="#Auguste"
               >Augusto</persName> si volse accommodare al sito per non disagiare, ne tuorre le case
             vicine ai padroni. La maniera di questo tempio è la picnostilos, i portici sono larghi
             quanto gli intercolunni: nella parte di dentro, cioè nella cella non si vede indicio né
@@ -5745,7 +5747,8 @@
         <div2 xml:id="L4C9" type="chapitre" n="9">
           <pb n="23"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f219/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL TEMPIO DI NERVA TRAIANO</hi>. Cap. VIII. </head>
+          <head><hi rend="capitals">DEL <objectName ref="#TempleMinerveRome">TEMPIO DI NERVA
+                TRAIANO</objectName></hi>. Cap. VIII. </head>
           <p xml:id="PAL_QLA_L4_L4C9_P1"><figure type="lettrine"/><hi rend="capitals">Appresso</hi>
             il detto <objectName ref="#TempleMarsVengeur">Tempio</objectName> edificato da <persName
               ref="#Auguste">Augusto</persName> si veggono i vestigi del <objectName
@@ -5756,20 +5759,20 @@
             sale al portico; nelle estreme parti di queste sponde vi erano <objectName>due
               statue</objectName>, cioè una per testa del basamento. La basa delle colonne è attica,
             diversa in questo da quella che ci insegna <persName ref="#Vitruve">Vitruvio</persName>,
-            et che io ho posta nel <bibl key="vitruveArchitectura" ref="Livre I">primo libro</bibl>,
-            che in lei vi sono due tondini di più, uno sotto il cavetto et l'altro sotto la cimbia.
-            Le lingue del capitello sono intagliate a foglie di olivo e sono queste foglie ordinate
-            a cinque a cinque, come sono le dita nelle mani degli huomini: et così ho osservato che
-            sono fatti tutti i capitelli antichi di questa sorte, e riescono meglio et con più
-            gratia di quelli, nei quali si fanno le dette foglie a quattro a quattro.
-            Nell'architrave sono bellissimi intagli che dividono una fascia dall'altra et questi
-            intagli, e queste divisioni sono dai lati del tempio solamente: perché nella facciata
-            l'architrave, et il fregio furno fatti tutti a un piano per potervi porre commodamente
-            la inscrittione, della quale si veggono ancora queste poche lettere, benché tronche
-            ancor esse, et guaste dal tempo.</p>
+            et che io ho posta nel <ptr target="L1" type="renvoi">primo libro</ptr>, che in lei vi
+            sono due tondini di più, uno sotto il cavetto et l'altro sotto la cimbia. Le lingue del
+            capitello sono intagliate a foglie di olivo e sono queste foglie ordinate a cinque a
+            cinque, come sono le dita nelle mani degli huomini: et così ho osservato che sono fatti
+            tutti i capitelli antichi di questa sorte, e riescono meglio et con più gratia di
+            quelli, nei quali si fanno le dette foglie a quattro a quattro. Nell'architrave sono
+            bellissimi intagli che dividono una fascia dall'altra et questi intagli, e queste
+            divisioni sono dai lati del tempio solamente: perché nella facciata l'architrave, et il
+            fregio furno fatti tutti a un piano per potervi porre commodamente la inscrittione,
+            della quale si veggono ancora queste poche lettere, benché tronche ancor esse, et guaste
+            dal tempo.</p>
           <p xml:id="PAL_QLA_L4_L4C9_P2">
-            <hi rend="capitals"> IMPERATOR NERVA CAESAR AVG. PONT. MAX. TRIB. POT. II. IMPERATOR II.
-              PROCOS. </hi>
+            <foreign xml:lang="lat"><hi rend="capitals"> IMPERATOR NERVA CAESAR AVG. PONT. MAX.
+                TRIB. POT. II. IMPERATOR II. PROCOS. </hi></foreign>
           </p>
           <p xml:id="PAL_QLA_L4_L4C9_P3">La cornice è molto bene intagliata, et ha bellissimi e
             molto convenienti sporti. Sono l'architrave, il fregio et la cornice tutti insieme per
@@ -5782,16 +5785,16 @@
             Onde essendo venuto <persName ref="#ConstanceII">Costanzo Imperatore</persName> a
               <placeName ref="#Rome">Roma</placeName> prima si meravigliò della rara struttura di
             questo edificio, poi rivolto ad un suo architetto disse che voleva fare in <placeName
-              ref="#Constantinople">Costantinopoli</placeName> un cavallo simile a quello di
-              <objectName ref="#TempleMinerveRome">Nerva</objectName> in memoria sua, a cui rispose
-              <persName>Ormisida</persName> (cosi havea nome quell'architetto) che era prima bisogno
-            farli una stalla simile mostrandoli questa piazza. Le colonne che le sono intorno non
-            hanno piedestilo, ma nascono da terra; e fu molto ragionevole che il tempio fusse più
-            eminente dell'altre parti; sono ancor queste di opera corinthia et al diritto loro sopra
-            la cornice vi erano pilastrelli, sopra i quali doveano esser poste delle statue; né si
-            meraviglierà alcuno che io ponga tanta copia di statue in questi edifici, perché si
-            legge che tante ne erano in <placeName ref="#Rome">Roma</placeName>, che parevano un
-            altro popolo. Di questo edificio ho fatto sei tavole.</p>
+              ref="#Constantinople">Costantinopoli</placeName> un <objectName>cavallo</objectName>
+            simile a quello di <objectName ref="#TempleMinerveRome">Nerva</objectName> in memoria
+            sua, a cui rispose <persName>Ormisida</persName> (cosi havea nome quell'architetto) che
+            era prima bisogno farli una stalla simile mostrandoli questa piazza. Le colonne che le
+            sono intorno non hanno piedestilo, ma nascono da terra; e fu molto ragionevole che il
+            tempio fusse più eminente dell'altre parti; sono ancor queste di opera corinthia et al
+            diritto loro sopra la cornice vi erano pilastrelli, sopra i quali doveano esser poste
+            delle statue; né si meraviglierà alcuno che io ponga tanta copia di statue in questi
+            edifici, perché si legge che tante ne erano in <placeName ref="#Rome">Roma</placeName>,
+            che parevano un altro popolo. Di questo edificio ho fatto sei tavole.</p>
           <p xml:id="PAL_QLA_L4_L4C9_P4"><hi rend="capitals">NELLA</hi> Prima vi è la metà della
             facciata del tempio. <hi rend="capitals">T, E</hi> la entrata che gli è per fianco.</p>
           <p xml:id="PAL_QLA_L4_L4C9_P5"><hi rend="capitals">Nella</hi> Seconda vi è l'alzato nella
@@ -5817,15 +5820,12 @@
             rincontro al portico del tempio. </p>
           <pb n="24"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f220/full/full/0/native.jpg"/>
-          <figure type="planche">
-            <figure type="élévation"/>
-            <figure type="plan"/>
-          </figure>
+          <figure type="élévation"/>
+          <figure type="plan"/>
           <pb n="25"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f221/full/full/0/native.jpg"/>
-          <figure type="coupe"/>
-          <figure type="plan"/>
-          <figure type="plan"/>
+          <figure type="coupe" place="left"/>
+          <figure type="plan" place="right"/>
           <pb n="26"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f222/full/full/0/native.jpg"/>
           <figure type="coupe"/>
@@ -6554,7 +6554,8 @@
             spogliato di statue et d'altri ornamenti. Egli fu edificato secondo la opinione di
             alcuni da <persName ref="#MarcusVipsaniusAgrippa">Marco Agrippa</persName> circa
               all'<date when="14">anno di Christo <choice>
-                <sic>XIIII</sic><corr>XIV</corr>
+                <sic>XIIII</sic>
+                <corr>XIV</corr>
               </choice></date>. ma io credo che il corpo del tempio fusse fatto al tempo della
             republica, e che <persName ref="#MarcusVipsaniusAgrippa">Marco Agrippa</persName> vi
             aggiungesse solo il portico, il che si comprende dalli due frontespici che sono nella
