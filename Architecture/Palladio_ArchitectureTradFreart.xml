@@ -7376,43 +7376,53 @@
         <div2 xml:id="L4C24" type="chapitre" n="24">
           <pb n="289"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f301/full/full/0/native.jpg"/>
-          <head> Du Temple de <persName ref="#Castor">Castor</persName> et de <persName
-              ref="#Pollux">Pollux</persName>. CHAPITRE XXIV. </head>
-          <p xml:id="PAL_ATF_L4_L4C24_P1"><placeName ref="#Naples">Naples</placeName>, dans un des
-            plus beaux quartiers de la ville, entre la Vicarerie et le Chasteau, on void le portique
-            d'un temple basty et consacré aux deux freres <persName ref="#Castor">Castor</persName>
-            et <persName ref="#Pollux">Pollux</persName>, par Tiberius Julius Tarsus, et par Pelagon
-            affranchy d'<persName ref="#Auguste">Auguste</persName>, comme il paroist en son
-            inscription, laquelle est Grecque. </p>
-          <p xml:id="PAL_ATF_L4_L4C24_P2"> TIBEPIOX IOYAIOZ TAPZOZ AIOZKOYPOIZ KAI THI TIOAEI TON
-            NAON KAI TAEN TQI NAQI HEAATQN ZEBAZTOY AIIEAEYOEPOZ KAI EIIITPOIIOX NTEAEZAX EK TON
-            IAIQN KAOIEPQZEN </p>
-          <p xml:id="PAL_ATF_L4_L4C24_P3"> C'est à dire, Tiberius Julius Tarsus Iouis filiis et vrbi
-            templum et quae in templo. Pelagon Augusti libertus et procurator perficiens ex propriis
-            consecravit. </p>
-          <p xml:id="PAL_ATF_L4_L4C24_P4"> Lesquelles paroles disent que Tiberius Julius Tarsus
-            commença à bastir ce temple aux deux fils de <persName ref="#Jupiter"
-            >Jupiter</persName>, <persName ref="#Castor">Castor</persName> et <persName
-              ref="#Pollux">Pollux</persName>, et à j'honneur de la ville : et que Pelagon affranchy
-            et secretaire d'<persName ref="#Auguste">Auguste</persName>, le fit acheuer à ses
-            dépens, et le consacra. </p>
-          <p xml:id="PAL_ATF_L4_L4C24_P5"> Le portique est Corinthien : les entre-colonnes ont plus
-            d'un diametre et demy, et aussi moins de deux entiers. Les bases sont Attiques, et les
-            chapiteaux à feuilles d'olive travaillées par excellence. L'invention des caulicoles
-            sous la roze est belle, et particuliere, en ce qu'ils se lient et s'entrelassent j'un
-            j'autre, et semblent naistre des feuilles qui vont montant sui les autres caulicoles qui
-            portent les cornes du tailloir du chapiteau. De cet exemple, et de quelques autres
-            encore qui se trouveront dans le recueil de ce livre, on peut connoistre que
-            l'Architecte se peut quelquefois un peu écarter de la maniere ordinaire, pourveu qu'il
-            le fasse de bonne grace, et tousjours conformément à la nature des choses qu'il
-            represente. Le frontispice est enrichy d'une histoire de sacrifice en bas-relief, de
-            tres-bonne main. Quelques-uns disent qu'il y avoit là deux temples, j'un rond, et
-            j'autre quarré. Du premier il ne paroist plus aucun vestige, et le quarré est, à mon
-            avis, moderne. C'est pourquoy laissant à part le corps du temple, j'ay seulement mis
-            j'élevation de la façade du portique au premier dessein, et ses membres particuliers
-            dans le second. </p>
-          <p xml:id="PAL_ATF_L4_L4C24_P6"> A. La base. B. Le chapiteau. C. L'architrave, frize, et
-            corniche. D. Le pied dinisé en douze pouces, avec lequel tous ces membres sont mesurez. </p>
+          <head><hi rend="it">Du Temple de Castor et de Pollux.</hi>
+            <hi rend="capitals">CHAPITRE XXIV. </hi></head>
+          <p xml:id="PAL_ATF_L4_L4C24_P1"><hi rend="capitals">A</hi>
+            <placeName ref="#Naples">Naples</placeName>, dans un des plus beaux quartiers de la
+            ville, entre la <objectName>Vicarerie</objectName> et le
+              <objectName>Chasteau</objectName>, on void le portique d'un <objectName
+              ref="#TempleDesDioscuresNaples">temple</objectName> basty et consacré aux deux freres
+              <persName ref="#Castor">Castor</persName> et <persName ref="#Pollux"
+            >Pollux</persName>, par <persName>Tiberius Iulius Tarsus</persName> et par
+              <persName>Pelagon</persName> affranchy d'<persName ref="#Auguste">Auguste</persName>,
+            comme il paroist en son inscription, laquelle est Grecque. </p>
+          <p xml:id="PAL_ATF_L4_L4C24_P2">
+            <foreign xml:lang="gre"><hi rend="capitals">TIBEPIOX IOYAIOZ TAPZOZ AIOZKOYPOIZ KAI THI
+                TIOAEI TON NAON KAI TAEN TQI NAQI HEAATQN ZEBAZTOY AIIEAEYOEPOZ KAI EIIITPOIIOX
+                NTEAEZAX EK TON IAIQN KAOIEPQZEN </hi></foreign></p>
+          <p xml:id="PAL_ATF_L4_L4C24_P3"> C'est à dire, <foreign xml:lang="lat"><hi rend="it"
+                >Tiberius Iulius Tarsus Iouis filiis et vrbi templum et quae in templo. Pelagon
+                Augusti libertus et procurator perficiens ex propriis consecravit.</hi></foreign>
+          </p>
+          <p xml:id="PAL_ATF_L4_L4C24_P4"> Lesquelles paroles disent que <persName>Tiberius Iulius
+              Tarsus</persName> commença à bastir ce temple aux deux fils de <persName
+              ref="#Jupiter">Jupiter</persName>, <persName ref="#Castor">Castor</persName> et
+              <persName ref="#Pollux">Pollux</persName>, et à l'honneur de la ville: et que
+              <persName>Pelagon</persName> affranchy et secretaire d'<persName ref="#Auguste"
+              >Auguste</persName>, le fit achever à ses dépens et le consacra. </p>
+          <p xml:id="PAL_ATF_L4_L4C24_P5"> Le portique est corinthien: les entre-colonnes ont plus
+            d'un diametre et demy, et aussi moins de deux entiers. Les bases sont attiques et les
+            chapiteaux à feüilles d'olive travaillées par excellence. L'invention des caulicoles
+            sous la roze est belle et particuliere, en ce qu'ils se lient et s'entrelassent l'un
+            l'autre et semblent naistre des feüilles qui vont montant sui les autres caulicoles qui
+            portent les cornes du tailloir du chapiteau. De cét exemple et de quelques autres encore
+            qui se trouveront dans le recueil de ce livre, on peut connoistre que l'architecte se
+            peut quelquefois un peu écarter de la maniere ordinaire, pourueu qu'il le fasse de bonne
+            grace et tousjours conformément à la nature des choses qu'il represente. Le frontispice
+            est enrichy d'une histoire de sacrifice en bas-relief, de tres-bonne main. Quelques-uns
+            disent qu'il y avoit là deux temples, l'<objectName>un rond</objectName> et
+              l'<objectName>autre quarré</objectName>. Du premier il ne paroist plus aucun vestige
+            et le quarré est, à mon avis, moderne. C'est pourquoy laissant à part le corps du
+            temple, j'ay seulement mis l'élevation de la façade du portique au premier dessein et
+            ses membres particuliers dans le second. </p>
+          <p xml:id="PAL_ATF_L4_L4C24_P6"><list rend="numbered">
+              <item>A. <hi rend="it">La base.</hi></item>
+              <item>B. <hi rend="it">Le chapiteau.</hi></item>
+              <item>C. <hi rend="it">L'architrave, frize et corniche.</hi></item>
+              <item>D. <hi rend="it">Le pied divisé en douze pouces, avec lequel tous ces membres
+                  sont mesurez.</hi></item>
+            </list></p>
           <pb n="290"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f302/full/full/0/native.jpg"/>
           <figure type="élévation"/>
