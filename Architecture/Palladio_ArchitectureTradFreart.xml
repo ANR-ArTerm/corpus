@@ -6903,12 +6903,12 @@
             raisonnable et juste de donner place à quelqu'un de ses ouvrages parmy les antiques.
             J'ay donc voulu inserer icy le <objectName ref="#BramanteTempiettoSanPietroMontorioRome"
               >temple</objectName> suivant, qu'il a construit sur le mont anciennement appellé
-              <placeName>Ianiculum</placeName>, et dautant qu'il a esté élevé à la memoire du
-            martyre de <persName ref="#SaintPierre">Sainct Pierre</persName>, qu'on tient avoir esté
-            crucifié en ce lieu-là, il se nomme maintenant San Pietro in Montorio. Ce temple est
-            d'ordre dorique aussi bien par le dedans que par le dehors. Les colonnes sont de granit
-            mais les bases et les chapiteaux sont de marbre, tout le reste est de pierre tiburtine.
-            J'en ay fait deux planches. </p>
+              <placeName ref="#Janicule">Ianiculum</placeName>, et dautant qu'il a esté élevé à la
+            memoire du martyre de <persName ref="#SaintPierre">Sainct Pierre</persName>, qu'on tient
+            avoir esté crucifié en ce lieu-là, il se nomme maintenant San Pietro in Montorio. Ce
+            temple est d'ordre dorique aussi bien par le dedans que par le dehors. Les colonnes sont
+            de granit mais les bases et les chapiteaux sont de marbre, tout le reste est de pierre
+            tiburtine. J'en ay fait deux planches. </p>
           <p xml:id="PAL_ATF_L4_L4C17_P2"> Dans la premiere, est le plan.</p>
           <p>En la seconde, est l'élevation de la partie du dehors et de celle du dedans. </p>
           <pb n="257"
@@ -6921,37 +6921,42 @@
         <div2 xml:id="L4C18" type="chapitre" n="18">
           <pb n="259"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f271/full/full/0/native.jpg"/>
-          <head> Du Temple de <persName ref="#Jupiter">Jupiter</persName> Stator. CHAPITRE XVIII. </head>
-          <p xml:id="PAL_ATF_L4_L4C18_P1"> Ntre le mont Palatin et le <placeName ref="#Capitole"
-              >Capitole</placeName>, dans le Forum Romanum, on void trois colonnes d'orEdre
-            Corinthien, qui, selon quelques autheurs, estoient d'un des flancs du temple du
-              <persName ref="#Dieu">Dieu</persName>
-            <persName ref="#Vulcain">Vulcan</persName>, ou, selon d'autres, du temple de <persName
-              ref="#Romulus">Romulus</persName> : il s'en trouve encore qui les disent estre du
-            temple de <persName ref="#Jupiter">Jupiter</persName> surnommé Stator : et de vray,
-            j'estime que ce pouvoit bien estre celuy que <persName ref="#Romulus">Romulus</persName>
-            luy vova, lors que les Sabins s'estant emparez par trahison et du capitole et du
-            chasteau, ils alloient victorieux droit au palais. D'autres ont jugè que ces colonnes,
-            aussi bien que celles qui sont au pied du capitole, estoient d'un pont que <persName
-              ref="#Caligula">Caligula</persName> fit faire pour passer du mont Palatin à celuy du
-            capitole ; mais cette opinion est entierement éloignée de toute apparence, veu qu'il est
-            aisé de voir à la difference de leurs ornemens, qu'elles n'estoient point d'un mesme
-            edifice, outre que le pont dequoy ils parlent fut basty de bois, et passoit tout au
-            travers du Forum Romanum. Mais pour reprendre nostre suiet, ces colonnes, de quelque
-            temple ou autre edifice qu'elles fussent, sont si belles, et d'une maniere de travail si
-            elegante, que je n'en ay jamais veu de plus accomplies ; tous leurs membres sont d'un
-            excellent dessein, et fort reguliers. Je croy que j'aspect de ce temple estoit celuy que
-              <persName ref="#Vitruve">Vitruve</persName> nomme Peripteros, c'est à dire entouré de
-            loges, et que sa manière estoit la Pycnostylos, ou de colonnes pressées. A la face des
-            entrées il y avoit huit colonnes, et quinze aux costez, en y comprenant celles des
-            angles. Les bases sont composées de j'Attique et de j'Ionique : et les chapiteaux
-            meritent d'estre bien considerez, à cause de la gentille invention des ornemens qui sont
-            entaillez sur j'abaco. Les architrave, frize, et corniche ont un quart de la longveur
-            des colonnes : la corniche seule n'a guere moins de hauteur que l'architrave et la frize
-            ensemble, ce que je n'ay jamais veu ailleurs en aucun temple. l'ay dressé trois divers
-            desseins de ce temple. </p>
-          <p xml:id="PAL_ATF_L4_L4C18_P2"> Dans le premier, est j'élevation de la façade. Dans le
-            second, est le plan. Au troisième, sont les membres particuliers. </p>
+          <head><hi rend="it">Du Temple de Jupiter</hi> Stator. <hi rend="capitals">CHAPITRE XVIII.
+            </hi></head>
+          <p xml:id="PAL_ATF_L4_L4C18_P1"><hi rend="capitals">Entre</hi> le <placeName
+              ref="#MontPalatin">mont Palatin</placeName> et le <placeName ref="#Capitole"
+              >Capitole</placeName>, dans le <hi rend="it">Forum Romanum</hi>, on void trois
+            colonnes d'ordre corinthien, qui, selon quelques autheurs, estoient d'un des flancs du
+              <objectName>temple du Dieu Vulcan</objectName>, ou, selon d'autres, du
+              <objectName>temple de Romulus</objectName>: il s'en trouve encore qui les disent estre
+            du <objectName cert="low" xml:id="TempleJupiterStatorFreart">temple de Jupiter surnommé
+                <hi rend="it">Stator</hi></objectName>; et de vray, j'estime que ce pouvoit bien
+            estre celuy que <persName ref="#Romulus">Romulus</persName> luy voüa, lors que les
+            Sabins s'estant emparez par trahison et du capitole et du chasteau, ils alloient
+            victorieux droit au palais. D'autres ont jugè que ces colonnes, aussi bien que celles
+            qui sont au pied du capitole, estoient d'un <objectName>pont</objectName> que <persName
+              ref="#Caligula">Caligula</persName> fit faire pour passer du <placeName
+              ref="#MontPalatin">mont Palatin</placeName> à celuy du <placeName ref="#Capitole"
+              >Capitole</placeName>, mais cette opinion est entierement éloignée de toute apparence,
+            veu qu'il est aisé de voir à la difference de leurs ornemens, qu'elles n'estoient point
+            d'un mesme edifice, outre que le pont dequoy ils parlent fut basty de bois et passoit
+            tout au travers du <hi rend="it">Forum Romanum</hi>. Mais pour reprendre nostre sujet,
+            ces colonnes, de quelque temple ou autre edifice qu'elles fussent, sont si belles et
+            d'une maniere de travail si elegante, que je n'en ay jamais veu de plus accomplies; tous
+            leurs membres sont d'un excellent dessein et fort reguliers. Je croy que l'aspect de ce
+            temple estoit celuy que <persName ref="#Vitruve">Vitruve</persName> nomme <hi rend="it"
+              >Peripteros</hi>, c'est à dire entouré de loges, et que sa manière estoit la <hi
+              rend="it">Pycnostylos</hi>, ou de colonnes pressées. A la face des entrées il y avoit
+            huit colonnes et quinze aux costez, en y comprenant celles des angles. Les bases sont
+            composées de l'attique et de l'ionique: et les chapiteaux meritent d'estre bien
+            considerez, à cause de la gentille invention des ornemens qui sont entaillez sur
+            l'abaco. Les architrave, frize et corniche ont un quart de la longueur des colonnes: la
+            corniche seule n'a guere moins de hauteur que l'architrave et la frize ensemble, ce que
+            je n'ay jamais veu ailleurs en aucun temple. J'ay dressé trois divers desseins de ce
+            temple. </p>
+          <p xml:id="PAL_ATF_L4_L4C18_P2"> Dans le premier, est l'élevation de la façade.</p>
+          <p>Dans le second, est le plan.</p>
+          <p>Au troisiéme, sont les membres particuliers. </p>
           <pb n="260"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f272/full/full/0/native.jpg"/>
           <figure type="élévation"/>
@@ -6965,48 +6970,62 @@
         <div2 xml:id="L4C19" type="chapitre" n="19">
           <pb n="263"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f275/full/full/0/native.jpg"/>
-          <head> Du Temple de <persName ref="#Jupiter">Jupiter</persName> Tonant. CHAPITRE XIX. </head>
-          <p xml:id="PAL_ATF_L4_L4C19_P1"> V pied du <placeName ref="#Capitole">Capitole</placeName>
-            on trouve quelques vestiges du dessein suivant, qu'on dit avoir autrefois esté le temple
-            de <persName ref="#Jupiter">Jupiter</persName> Tonant, qui fut basty par <persName
-              ref="#Auguste">Auguste</persName>, en memoire d'un peril qu'il eschappa dans la guerre
-            Cantabrique, où marchant de nuict sa litiere fut frappée du foudre, et un de ses
-            serviteurs tué au devant, sans que la personne de j'Empereur se trouvast aucunement
-            offensée. Neantmoins j'en fais quelque doute, parce que les ornemens qu'on y void sont
-            travaillez d'une maniere tres-delicate, et d'un excellent dessein, et que nous sçavons
-            qu'au temps d'<persName ref="#Auguste">Auguste</persName> on recherchoit principalement
-            la solidité dans les ouvrages, comme il paroist bien au portique de la Rotonde, basty
-            par M. <persName ref="#MarcusVipsaniusAgrippa">Agrippa</persName>, lequel portique est
-            fort simple, et en divers autres edifices du mesme siecle. Quelques-uns ont voulu dire
-            que les colonnes qui s'y voyent estoient du pont que <persName ref="#Caligula"
-              >Caligula</persName> fit dresser ; ce que j'ay desja montré estre faux. L'aspect de ce
-            temple estoit de la maniere nommée Dipteros, c'est à dire à doubles aisses Il est bien
-            vray que du costé qui regarde le <placeName ref="#Capitole">Capitole</placeName> il n'y
-            avoit point de portique ; mais suivant ce que j'ay encore observé en d'autres bastimens
-            de parcille assiette, je m'imagine qu'il pouvoit estre comme il paroist sur le plan,
-            c'est à dire qu'il eust un mur fort épais, lequel enfermast la nef avec les portiques,
-            et aprés un peu d'espace, un autre mur avec de bons contre-forts, qui entrassent dans le
-            mont : d'autant qu'en ces occasions les anciens donnoient beaucoup d'épaisseur au
-            premier mur, afin que j'humidité ne pûst penetrer au dedans de j'edifice, et appuyoient
-            j'autre mur de contreforts, pour soustenir et resister mieux à la contindelle charge et
-            poussée du mont ; et j'espace d'entre les deux murs servoit à faire passage aux eaux de
-            la pluye,qui s'écoulant par le pied du mont, eussent pû avec le temps apporter quelque
-            dommage à la fabrique . La mansere de ce temple estoit la Pycnostylos ; j'architrave, et
-            la frize sous le frontispice estoient applanis, tout en une seule face, pour y pouvoir
-            mettre j'inscription, dont il reste encore quelques characteres. L'ouicule de la
-            corniche sur la frize est different de tous ceux que j'ay iamais veus ; et la varieté
-            que l'on remarque dans les ornemens de cette corniche, principalement en ce qui concerne
-            la repetition des ouicules, est fort judicieuse. Les modillons de cette mesme corniche
-            sont tellement distribuez, qu'au droit de chaque colonne, il se rencontre une espace
-            vuide, au lieu d'y avoir un modillon, comme on void encore en quelques autres corniches
-            ; bien que par la regle generale il faille tousjours que les modillons se trouvent sur
-            les colonnes. Et parce que les desseins precedens font assez comprendre le profil de
-            celui-cy, je n'en ay fait que deux planches. </p>
-          <p xml:id="PAL_ATF_L4_L4C19_P2"> Dans la premiere, est le plan. A. Est j'espace d'entre
-            les deux murs. B. Sont les contre-forts entrans dans le mont. C. Sont les distances
-            d'entre chaque contre-fort. Dans la seconde, sont les membres particuliers du portique.
-            A. La base. B. Le chapiteau. C. L'architrave, frize, et corniche. D. Le sofsite de
-            j'architrave entre les colonnes. </p>
+          <head><hi rend="it">Du Temple de Jupiter Tonant.</hi>
+            <hi rend="capitals">CHAPITRE XIX.</hi>
+          </head>
+          <p xml:id="PAL_ATF_L4_L4C19_P1"><hi rend="capitals">Au</hi> pied du <placeName
+              ref="#Capitole">Capitole</placeName> on trouve quelques vestiges du dessein suivant,
+            qu'on dit avoir autrefois esté le <objectName cert="low"
+              xml:id="TempleJupiterTonnantFreart">temple de Jupiter Tonant</objectName>, qui fut
+            basty par <persName ref="#Auguste">Auguste</persName>, en memoire d'un peril qu'il
+            eschappa dans la guerre Cantabrique, où marchant de nuict sa litiere fut frappée du
+            foudre et un de ses serviteurs tué au devant, sans que la personne de l'empereur se
+            trouvast aucunement offensée. Neantmoins j'en fais quelque doute, parce que les ornemens
+            qu'on y void sont travaillez d'une maniere tres-delicate et d'un excellent dessein, et
+            que nous sçavons qu'au temps d'<persName ref="#Auguste">Auguste</persName> on
+            recherchoit principalement la solidité dans les ouvrages, comme il paroist bien au
+            portique de la <objectName ref="#PantheonRome">Rotonde</objectName>, basty par <persName
+              ref="#MarcusVipsaniusAgrippa">Marcus Agrippa</persName>, lequel portique est fort
+            simple et en divers autres edifices du mesme siecle. Quelques-uns ont voulu dire que les
+            colonnes qui s'y voyent estoient du <objectName>pont</objectName> que <persName
+              ref="#Caligula">Caligula</persName> fit dresser, ce que j'ay desja montré estre faux.
+            L'aspect de ce temple estoit de la maniere nommée <hi rend="it">Dipteros</hi>, c'est à
+            dire à doubles aisles. Il est bien vray que du costé qui regarde le <placeName
+              ref="#Capitole">Capitole</placeName> il n'y avoit point de portique mais suivant ce
+            que j'ay encore observé en d'autres bastimens de pareille assiette, je m'imagine qu'il
+            pouvoit estre comme il paroist sur le plan, c'est à dire qu'il eust un mur fort épais,
+            lequel enfermast la nef avec les portiques et aprés un peu d'espace, un autre mur avec
+            de bons contre-forts, qui entrassent dans le mont: d'autant qu'en ces occasions les
+            anciens donnoient beaucoup d'épaisseur au premier mur, afin que l'humidité ne pûst
+            penetrer au dedans de l'edifice, et appuyoient l'autre mur de contreforts, pour
+            soustenir et resister mieux à la continuelle charge et poussée du mont et l'espace
+            d'entre les deux murs servoit à faire passage aux eaux de la pluye, qui s'écoulant par
+            le pied du mont, eussent pû avec le temps apporter quelque dommage à la fabrique. La
+            maniere de ce temple estoit la <hi rend="it">Pycnostylos</hi>, l'architrave et la frize
+            sous le frontispice estoient applanis, tout en une seule face, pour y pouvoir mettre
+            l'inscription, dont il reste encore quelques characteres. L'ovicule de la corniche sur
+            la frize est different de tous ceux que j'ay iamais veus et la varieté que l'on remarque
+            dans les ornemens de cette corniche, principalement en ce qui concerne la repetition des
+            ovicules, est fort judicieuse. Les modillons de cette mesme corniche sont tellement
+            distribuez, qu'au droit de chaque colonne, il se rencontre une espace vuide, au lieu d'y
+            avoir un modillon, comme on void encore en quelques autres corniches; bien que par la
+            regle generale il faille tousjours que les modillons se trouvent sur les colonnes. Et
+            parce que les desseins precedens font assez comprendre le profil de celui-cy, je n'en ay
+            fait que deux planches. </p>
+          <p xml:id="PAL_ATF_L4_L4C19_P2"> Dans la premiere, est le plan.</p>
+          <p><list rend="numbered">
+              <item>A. <hi rend="it">Est l'espace d'entre les deux murs. </hi></item>
+              <item>B. <hi rend="it">Sont les contre-forts entrans dans le mont. </hi></item>
+              <item>C. <hi rend="it">Sont les distances d'entre chaque contre-fort.</hi></item>
+            </list>
+          </p>
+          <p>Dans la seconde, sont les membres particuliers du portique.</p>
+          <p><list rend="numbered">
+              <item>A. <hi rend="it">La base. </hi></item>
+              <item>B. <hi rend="it">Le chapiteau. </hi></item>
+              <item>C. <hi rend="it">L'architrave, frize et corniche.</hi></item>
+              <item>D. <hi rend="it">Le soffite de l'architrave entre les colonnes. </hi></item>
+            </list></p>
           <pb n="264"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f276/full/full/0/native.jpg"/>
           <figure type="plan"/>
@@ -7017,117 +7036,157 @@
         <div2 xml:id="L4C20" type="chapitre" n="20">
           <pb n="266"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f278/full/full/0/native.jpg"/>
-          <head> Du Pantheon, aviourd'huy nommè la Rotonde. CHAPITRE XX. </head>
-          <p xml:id="PAL_ATF_L4_L4C20_P1"> LNtre tous les temples que l'on void à <placeName
-              ref="#Rome">Rome</placeName>, il n'y en a point de plus celebre que le Pantheon,
-            communement nommé la Rotonde, ny qui soit reste plus entier, veu qu'il se trouve encore
-            aviourd'huy presque au mesme estat, en ce qui concerne la maçonnerie, que lors qu'il
-            vint d'estre fait : mais il a esté dépouillé de la pluspart de ses ornemens, et
-            particulierement des excellentes statuës dont il estoit plein. Quelques-uns croyent
-            qu'environ quatorze ans aprés la venuë de nostre Scigneur, M. <persName
-              ref="#MarcusVipsaniusAgrippa">Agrippa</persName> le fit construire ; neantmo ins
-            j'estime que le corps du temple estoit basty dés le temps de la Republique, et
-              qu'<persName ref="#MarcusVipsaniusAgrippa">Agrippa</persName> n'y ioignit que le
-            portique : ce qu'on peut juger par le double frontispice de la façade. Ce temple fut
-            appellé Pantheon, parce qu'il estoit consacré non seulement à lupiter, mais encore à
-            tous les Dieux : ou peut-estre à cause de sa figure qui semble representer le globe du
-            monde, car sa rondeur est tellement compassée, que la hauteur, depuis j'aire jusques à
-            cette ouverture par où il reçoit le iour, est égale à sa largeur prise diametralement
-            d'un costé du mur à j'autre : et encore que maintenant il faille desçendre pour entrer
-            dedans, il est neantmoins à croire qu'anciennement on y montoit par quelque nombre de
-            marches. Parmy les plus singulieres choses qui se lisent avoir esté dans ce temple, on
-            remarque une Minerue d'yvoire faite par <persName ref="#Phidias">Phidias</persName>, et
-            une <persName ref="#Venus">Venus</persName>, à j'oreille de laquelle pendoit la moitié
-            de cette precieuse perle que <persName ref="#Cleopatre">Cleopatre</persName> beut en un
-            festin, où elle entreprit de surmonter la somptuosite de M. Antoine. On tient que cette
-            portion de perle fut estimée deux cens cinquante mille ducats. Tout ce temple est de
-            j'ordre Corinthien, autant par dehors que par de dans. Les bases des colonnes sont
-            composées de j'Attique et de j'Ionique : les chapiteaux sont taillez à feuilles d'olive
-            : les architraves, frizes, et corniches ont de tres-belles mouleures, et ne sont guere
-            chargées d'ornemens. Dans j'épaisseur du gros mur qui fait j'enceinte du temple, il y a
-            de certains espaces vuides pratiquez exprés, afin que les tremblemens de terre ne
-            fussent pas tant à craindre pour cette fabrique, et pour épargner aussi une notable
-            dépense qui eust esté superfluë. Ce temple a en face un tres-beau portique, dans la
-            frize duquel ces mots sont écrits : </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P2"> M. AGRIPPA L. F. COS. TERTIVM FECIT. Au dessous desquels,
-            c'est à dire, dans les bandes de j'architrave, ces autres mots sont en plus petit
-            charactere, et font connoistre que les Empereurs Septimius Seuerus, et M. Aurelius
-            restaurerent les ruines que le temps y avoit faites. 1: </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P3"> IMP. CAES. L. SEPTIMIVS. SEVERVS. PIVS. PERTINAX
-            ARABICVS. PARTHICVS. MAXIMVS. PONTIF. MAX. TRIB. POT XI. COS. III. P. P. PROCOS. ET.
-            IMP. CAES. M AVRELIVS. ANTONINVS. PIVS. FELIX. AVG. TRIB POTEST. V. COS. PROCOS.
-            PANTHEVM. VETVSTATE CORRVPTVM. CVM. OMNI. CVLTV. RESTITVERUNT. </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P4"> Le dedans du temple est comparty en sept chapelles avec
-            des niches, toutes lesquelles sont pratiquées dans le corps du mur, et les niches
-            devoient avoir des statuës ; entre deux chapelles ily a par tout un tabernacle, de sorte
-            qu'ils viennent au nombre de huit. Plusieurs croyent, que la chapelle du milieu, qui est
-            au droit de j'entrée du temple, ne soit pas antique, parce que son'cintre va rompre
-            quelques colonnes du second ordre ; mais que pendant le Pontificat de Boniface, lequel
-            dedia ce temple au veritable culte divin, elle fut accreuë par les Chrestiens, et
-            accommodée conformément à leur usage, auquel il est necessaire d'avoir un autel
-            principal entre les autres : neantmoins comme je voy qu'elle accompagne tres-bien le
-            reste de j'œeuvre. et que tous ses membres sont travaillez par excellence, je ne doute
-            point qu'elle ne soit aussi ancienne que tout le feste de cét edifice. Cette chapelle a
-            deux colonnes, c'est à dire, une de chaque costé, lesquelles sortent hors d'œeuvre, et
-            ont une espece de canneleure particuliere : car j'espace plein qui separe chaque
-            canneleure, est enrichy de petits tondins fort proprement <pb n="267"
+          <head><hi rend="it">Du <objectName ref="#PantheonRome">Pantheon</objectName>, aujourd'huy
+              nommè la Rotonde.</hi>
+            <hi rend="capitals">CHAPITRE XX. </hi></head>
+          <p xml:id="PAL_ATF_L4_L4C20_P1"><hi rend="capitals">Entre</hi> tous les temples que l'on
+            void à <placeName ref="#Rome">Rome</placeName>, il n'y en a point de plus celebre que le
+              <objectName ref="#PantheonRome">Pantheon</objectName>, communement nommé la Rotonde,
+            ny qui soit reste plus entier, veu qu'il se trouve encore aujourd'huy presque au mesme
+            estat, en ce qui concerne la maçonnerie, que lors qu'il vint d'estre fait: mais il a
+            esté dépoüillé de la pluspart de ses ornemens et particulierement des excellentes
+            statuës dont il estoit plein. Quelques-uns croyent qu'environ quatorze ans aprés la
+            venuë de nostre Seigneur <persName ref="#MarcusVipsaniusAgrippa">Marcus
+              Agrippa</persName> le fit construire; neantmoins j'estime que le corps du temple
+            estoit basty dés le temps de la Republique et qu'<persName ref="#MarcusVipsaniusAgrippa"
+              >Agrippa</persName> n'y joignit que le portique: ce qu'on peut juger par le double
+            frontispice de la façade. Ce temple fut appellé <objectName ref="#PantheonRome"
+              >Pantheon</objectName>, parce qu'il estoit consacré non seulement à <persName
+              ref="#Jupiter">Jupiter</persName> mais encore à tous les Dieux: ou peut-estre à cause
+            de sa figure qui semble representer le globe du monde, car sa rondeur est tellement
+            compassée que la hauteur, depuis l'aire jusques à cette ouverture par où il reçoit le
+            jour, est égale à sa largeur prise diametralement d'un costé du mur à l'autre: et encore
+            que maintenant il faille desçendre pour entrer dedans, il est neantmoins à croire
+            qu'anciennement on y montoit par quelque nombre de marches. Parmy les plus singulieres
+            choses qui se lisent avoir esté dans ce temple, on remarque <objectName>une
+              Minerve</objectName> d'yvoire faite par <persName ref="#Phidias">Phidias</persName>,
+            et <objectName>une Venus</objectName>, à l'oreille de laquelle pendoit la moitié de
+            cette precieuse perle que <persName ref="#Cleopatre">Cleopatre</persName> beut en un
+            festin, où elle entreprit de surmonter la somptuosite de <persName ref="#MarcAntoine"
+              >Marc Antoine</persName>. On tient que cette portion de perle fut estimée deux cens
+            cinquante mille ducats. Tout ce temple est de l'ordre corinthien, autant par dehors que
+            par de dans. Les bases des colonnes sont composées de l'attique et de l'ionique: les
+            chapiteaux sont taillez à feüilles d'olive: les architraves, frizes et corniches ont de
+            tres-belles mouleures et ne sont guere chargées d'ornemens. Dans l'épaisseur du gros mur
+            qui fait l'enceinte du temple, il y a de certains espaces vuides pratiquez exprés, afin
+            que les tremblemens de terre ne fussent pas tant à craindre pour cette fabrique et pour
+            épargner aussi une notable dépense qui eust esté superfluë. Ce temple a en face un
+            tres-beau portique, dans la frize duquel ces mots sont écrits: </p>
+          <p xml:id="PAL_ATF_L4_L4C20_P2">
+            <foreign xml:lang="lat"><hi rend="capitals">M. AGRIPPA L. F. COS. TERTIVM
+              FECIT.</hi></foreign></p>
+          <p>Au dessous desquels, c'est à dire, dans les bandes de l'architrave, ces autres mots
+            sont en plus petit charactere et font connoistre que les Empereurs <persName
+              ref="#SeptimeSevere">Septimius Severus</persName> et <persName ref="#MarcAurele"
+              >Marcus Aurelius</persName> restaurerent les ruines que le temps y avoit faites. </p>
+          <p xml:id="PAL_ATF_L4_L4C20_P3">
+            <foreign xml:lang="lat"><hi rend="capitals">IMP. CAES. L. SEPTIMIVS. SEVERVS. PIVS.
+                PERTINAX ARABICVS. PARTHICVS. MAXIMVS. PONTIF. MAX. TRIB. POT XI. COS. III. P. P.
+                PROCOS. ET. IMP. CAES. M AVRELIVS. ANTONINVS. PIVS. FELIX. AVG. TRIB POTEST. V. COS.
+                PROCOS. PANTHEVM. VETVSTATE CORRVPTVM. CVM. OMNI. CVLTV.
+              RESTITVERUNT.</hi></foreign>
+          </p>
+          <p xml:id="PAL_ATF_L4_L4C20_P4">Le dedans du temple est comparty en sept chapelles avec
+            des niches, toutes lesquelles sont pratiquées dans le corps du mur et les niches
+            devoient avoir des statuës; entre deux chapelles il y a par tout un tabernacle, de sorte
+            qu'ils viennent au nombre de huit. Plusieurs croyent que la chapelle du milieu, qui est
+            au droit de l'entrée du temple, ne soit pas antique, parce que son cintre va rompre
+            quelques colonnes du second ordre mais que pendant le Pontificat de <persName
+              ref="#BonifaceIV">Boniface</persName>, lequel dedia ce temple au veritable culte
+            divin, elle fut accreuë par les chrestiens et accommodée conformément à leur usage,
+            auquel il est necessaire d'avoir un autel principal entre les autres. Neantmoins comme
+            je voy qu'elle accompagne tres-bien le reste de l'oeuvre et que tous ses membres sont
+            travaillez par excellence, je ne doute point qu'elle ne soit aussi ancienne que tout le
+            feste de cét edifice. Cette chapelle a deux colonnes, c'est à dire, une de chaque costé,
+            lesquelles sortent hors d'oeuvre, et ont une espece de canneleure particuliere: car
+            l'espace plein qui separe chaque canneleure est enrichy de petits tondins fort
+            proprement <pb n="267"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f279/full/full/0/native.jpg"
             /> travaillez. Et dautant que toutes les parties de ce temple meritent d'estre
             diligemment observées, pour ne laisser rien à desirer, j'en ay fait dix planches. </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P5"> La premiere, est pour le plan : les escaliers qui se
-            voyent aux deux costez de j'entrée, conduisent sur les chapelles par un petit cori dor
-            secret qui va tout autour du temple, et sortant dehors se va rendre au pied de certaines
-            marches qui regnent tout à j'entour de la couverture, et montent jusques au sommet de
-            j'edifice. La seconde, est la moitié de la façade de devant. </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P6"> La troisième, est la moitié de la façade sous le
+          <p xml:id="PAL_ATF_L4_L4C20_P5">La premiere, est pour le plan: les escaliers qui se voyent
+            aux deux costez de l'entrée, conduisent sur les chapelles par un petit coridor secret
+            qui va tout autour du temple et sortant dehors se va rendre au pied de certaines marches
+            qui regnent tout à l'entour de la couverture et montent jusques au sommet de
+            l'edifice.</p>
+          <p>La seconde, est la moitié de la façade de devant. </p>
+          <p xml:id="PAL_ATF_L4_L4C20_P6"> La troisiéme, est la moitié de la façade sous le
             portique. </p>
           <p xml:id="PAL_ATF_L4_L4C20_P7"> Ces deux desseins de façade montrent que le temple a deux
-            frontispices, j'un au portique, et l'autre attaché au mur du temple. Al'endroit qui est
-            marqué T, il ya quelques avances de pierres, mais je ne sçaurois m'imaginer à quelle fin
-            elles ont esté laissées. Sur le portique la trauée est toute de bronze. </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P8"> La quatrième, est j'élevation d'un des costez par dehors.
-            X. Est la seconde corniche qui regne à j'entour du temple. </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P9"> La cinquième, est j'élevation d'un costé par le dedans. </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P10"> La sixième, est des ornemens du portique. A. La base. Le
-            chapiteau. C. L'architrave, frize, et corniche. La sacome des ornemens sur les colonnes,
-            et les pilastres dessous le portique. Les pilastres du portique qui respondent aux
-            colonnes. V. Les contournemens des caulicoles des chapiteaux. X. Le soffite de
-            j'architrave entre une colonne et j'autre. </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P11"> La septième, est d'une partie de j'élevation de la face
-            du dedans qui regarde vers j'entrée, dans laquelle on void comme les chapelles et les
+            frontispices, l'un au portique et l'autre attaché au mur du temple. A l'endroit qui est
+            marqué T, il y a quelques avances de pierres, mais je ne sçaurois m'imaginer à quelle
+            fin elles ont esté laissées. Sur le portique la travée est toute de bronze. </p>
+          <p xml:id="PAL_ATF_L4_L4C20_P8"> La quatriéme, est l'élevation d'un des costez par dehors. </p>
+          <p><list rend="numbered">
+              <item>X. <hi rend="it">Est la seconde corniche qui regne à j'entour du temple.</hi>
+              </item>
+            </list>
+          </p>
+          <p xml:id="PAL_ATF_L4_L4C20_P9"> La cinquiéme, est l'élevation d'un costé par le dedans. </p>
+          <p xml:id="PAL_ATF_L4_L4C20_P10"> La sixiéme, est des ornemens du portique.</p>
+          <p><list rend="numbered">
+              <item>A. <hi rend="it">La base.</hi>
+              </item>
+              <item>B. <hi rend="it">Le chapiteau.</hi>
+              </item>
+              <item>C. <hi rend="it">L'architrave, frize et corniche. </hi></item>
+              <item>D. <hi rend="it">La sacome des ornemens sur les colonnes et les pilastres
+                  dessous le portique.</hi>
+              </item>
+              <item>T. <hi rend="it">Les pilastres du portique qui respondent aux colonnes.
+                </hi></item>
+              <item>V. <hi rend="it">Les contournemens des caulicoles des chapiteaux. </hi></item>
+              <item>X. <hi rend="it">Le soffite de l'architrave entre une colonne et l'autre.
+                </hi></item>
+            </list></p>
+          <p xml:id="PAL_ATF_L4_L4C20_P11"> La septiéme, est d'une partie de l'élevation de la face
+            du dedans qui regarde vers l'entrée, dans laquelle on void comme les chapelles et les
             tabernacles sont disposez, quels sont leurs ornemens, comment les quadrangles de la
             voute sont compartis, lesquels devoient estre vray-semblablement enrichis de lames
             d'argent, dont il reste encore quelques vestiges, parce que si leurs ornemens n'eussent
-            esté que de bronze, il est bien certain qu on auroit encore en mesme temps enlevé ceux
+            esté que de bronze, il est bien certain qu'on auroit encore en mesme temps enlevé ceux
             du portique. </p>
           <p xml:id="PAL_ATF_L4_L4C20_P12"> La huitiéme, qui est desseignée un peu plus en grand,
-            montre j'ordonnance d'un des tabernacles veu de front, avec une partie des chapelles
+            montre l'ordonnance d'un des tabernacles veu de front, avec une partie des chapelles
             qu'il a à chaque costé. </p>
           <p xml:id="PAL_ATF_L4_L4C20_P13"> La neufiéme, est des ornemens des colonnes et des
-            pilastres qui sont au dedans. L. Est la base. M. Le chapiteau. N. L'architrave, frize,
-            et corniche. O. Les contournemens des caulicoles des chapiteaux. P. Les canneleures des
-            pilastres. </p>
+            pilastres qui sont au dedans.</p>
+          <p><list rend="numbered">
+              <item>L. <hi rend="it">Est la base. </hi></item>
+              <item>M. <hi rend="it">Le chapiteau. </hi></item>
+              <item>N. <hi rend="it">L'architrave, frize et corniche. </hi></item>
+              <item>O. <hi rend="it">Les contournemens des caulicoles des chapiteaux. </hi></item>
+              <item>P. <hi rend="it">Les canneleures des pilastres. </hi></item>
+            </list></p>
           <p xml:id="PAL_ATF_L4_L4C20_P14"> La dixiéme, est des ornemens des tabernacles qui sont
             entre les chapelles, dans lesquels on doit observer la belle et judicieuse consideration
-            de l'architecte, à resserrer j'architrave, frize, et corniche de ces tabernacles ; car
-            les pilastres des chapelles n'ayant pas assez de relief en dehors du mur pour contenir
-            toute la saillie de cette corniche, il luy laissa seulement sa grande doucine ou gveule
-            droite, pour servir d'entablement, et reduisit toutes les mouleures des autres membres
-            en une large fascie ou platte-bande, laquelle descend jusque sur la frize, comme ce
-            dessein le represente au haut de la page, à la main droite, vers le finiment de la <pb
-              n="268"
+            de l'architecte, à resserrer l'architrave, frize et corniche de ces tabernacles; car les
+            pilastres des chapelles n'ayant pas assez de relief en dehors du mur pour contenir toute
+            la saillie de cette corniche, il luy laissa seulement sa grande doucine ou gueule
+            droite, pour servir d'entablement et reduisit toutes les mouleures des autres membres en
+            une large fascie ou platte-bande, laquelle descend jusque sur la frize, comme ce dessein
+            le represente au haut de la page, à la main droite, vers le finiment de la <pb n="268"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f280/full/full/0/native.jpg"
             /> corniche marquée K, si bien que cette fascie est aussi large que tout le plein de la
             frize, dont elle n'est distinguée que par la saillie que pourroit avoir un ove, ou un
-            denticule, quoy qu'il n'y ait rien de figuré. E. La sacome des ornemens de la porte. F.
-            Les festons qui ornent les deux costez de la porte. G. L'échele des profileures de cette
-            feuille, faisant un pied divisé en douze pouces. H. La forme du piédestail continu, ou
-            embasement, servant d'autel aux huit tabernacles qui sont à j'entour du temple entre les
-            chapelles. La colonne des autels ou tabernacles, avec sa base et son chapiteau. I. K.
-            L'architrave, frize, et corniche des tabernacles. </p>
-          <p xml:id="PAL_ATF_L4_L4C20_P15"> Et toutes ces mesmes lettres de renuoy sont encore aux
-            trois desseins precedens, et tousiours placées sur les mesmes membres, afin d'éuiter
-            toute sorte de difficulté, et de confusion. </p>
+            denticule, quoy qu'il n'y ait rien de figuré.</p>
+          <p><list rend="numbered">
+              <item>E. <hi rend="it">La sacome des ornemens de la porte. </hi></item>
+              <item>F. <hi rend="it">Les festons qui ornent les deux costez de la porte.
+                </hi></item>
+              <item>G. <hi rend="it">L'échele des profileures de cette feüille, faisant un pied
+                  divisé en douze pouces. </hi></item>
+              <item>H. <hi rend="it">La forme du piédestail continu, ou embasement, servant d'autel
+                  aux huit tabernacles qui sont à l'entour du temple entre les chapelles.
+                </hi></item>
+              <item>I. <hi rend="it">La colonne des autels ou tabernacles, avec sa base et son
+                  chapiteau. </hi></item>
+              <item>K. <hi rend="it">L'architrave, frize et corniche des tabernacles.</hi></item>
+            </list>
+          </p>
+          <p xml:id="PAL_ATF_L4_L4C20_P15"> Et toutes ces mesmes lettres de renvoy sont encore aux
+            trois desseins precedens et tousjours placées sur les mesmes membres, afin d'éviter
+            toute sorte de difficulté et de confusion. </p>
           <p xml:id="PAL_ATF_L4_L4C20_P16"> Ce dessein est le dernier que j'ay fait des temples qui
             sont à <placeName ref="#Rome">Rome</placeName>. </p>
           <pb n="269"
@@ -7164,38 +7223,52 @@
         <div2 xml:id="L4C21" type="chapitre" n="21">
           <pb n="279"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f291/full/full/0/native.jpg"/>
-          <head> Des desseins de quelques Temples oui sont hors de <placeName ref="#Rome"
-              >Rome</placeName>, et dans j'<placeName ref="#Italie">Italie</placeName>: et
-            premierement du Temple de <persName ref="#Bacchus">Bacchus</persName>. CHAPITRE XXI. </head>
-          <p xml:id="PAL_ATF_L4_L4C21_P1"> IORS la porte qu'on appelle maintenant de Saincte Agnés,
-            qui se nommoit anciennement Viminale, à cause d'un mont de ce mesme nom ; sur lequel
-            elle est, on void encore le temple suivant assez entier, et qui est presentement dedié à
-            Saincte Agnés. Il me semble que ce devoit estre quelque sepulture, veu qu'on a trouvé
-            dedans un fort grand vase ou monument de porphyre, enrichy de bas-reliefs qui
-            representent de petits enfans parmy des pampres de vigne, cueillans des raisins ; ce qui
-            a fait croire à quelques-uns que c'estoit le temple du dieu <persName ref="#Bacchus"
-              >Bacchus</persName> : et comme c'est j'opinion commune, et que maintenant il sert
-            d'eglise, je j'ay voulu mettre au rang des temples. Au devant de son portique on void
-            les vestiges d'une cour ovale, qui, à mon avis, estoit ornée de colonnes, entre
+          <head><hi rend="it">Des desseins de quelques Temples oui sont hors de <placeName
+                ref="#Rome">Rome</placeName> et dans l'<placeName ref="#Italie">Italie</placeName>:
+              et premierement du Temple de Bacchus. </hi><hi rend="capitals">CHAPITRE XXI.
+            </hi></head>
+          <p xml:id="PAL_ATF_L4_L4C21_P1"><hi rend="capitals">Hors</hi> la porte qu'on appelle
+            maintenant de <objectName ref="#PorteViminaleRome">Saincte Agnés</objectName>, qui se
+            nommoit anciennement Viminale, à cause d'un <placeName ref="#Viminal">mont</placeName>
+            de ce mesme nom sur lequel elle est, on void encore le <objectName cert="low"
+              xml:id="TempleDeBacchusRomeFreart">temple</objectName> suivant assez entier et qui est
+            presentement dedié à Saincte Agnés. Il me semble que ce devoit estre quelque sepulture,
+            veu qu'on a trouvé dedans un fort grand vase ou monument de porphyre, enrichy de
+            bas-reliefs qui representent de petits enfans parmy des pampres de vigne, cueillans des
+            raisins; ce qui a fait croire à quelques-uns que c'estoit le temple du dieu <persName
+              ref="#Bacchus">Bacchus</persName>: et comme c'est l'opinion commune, et que maintenant
+            il sert d'eglise, je l'ay voulu mettre au rang des temples. Au devant de son portique on
+            void les vestiges d'une cour ovale, qui, à mon avis, estoit ornée de colonnes, entre
             lesquelles il pouvoit bien y avoir des niches avec des statuës. </p>
-          <figure type="ornement"/>
+          <figure type="plan"/>
           <pb n="280"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f292/full/full/0/native.jpg"/>
           <p xml:id="PAL_ATF_L4_L4C21_P2"> La loge du temple, à ce qu'on en peut juger par ce qui
-            reste, estoit avec des pilastres, et avoit trois ouvertures. Au dedans du temple, les
-            colonnes qui portoient le dôme estoient deux à deux. Toutes ces colonnes sont de granit,
-            et les bases, les chapiteaux, et les corniches de marbre : la forme des bases est
-            Attique, et les chapiteaux sont Composites, d'un fort beau dessein : du pied de la roze
-            il sort une certaine traisnée de feuilles, desquelles il semble que lesvolutes prennent
-            leur naissance, et avec beaucoup de grace. Les architrave, frize et corniche sont plus
-            grossierement travaillez, d'où je coniecture que ce temple n'a pas esté fait dans le bon
-            temps, mais peut-estre sur le declin de j'Empire : il ne laisse pas d'estre enrichy de
-            quantité d'ornemens, de compartimens, de belles pierres, et de mosaîque, aussi bien sur
-            le paué que sur les murs et dans la voute. T'ay fait trois desseins de ce temple. </p>
-          <p xml:id="PAL_ATF_L4_L4C21_P3"> Le premier, est de son plan. Le second, de j'élevation.
-            Et le troisième, de j'ordonnance des colonnes qui portent les arcs, sur lesquels pose le
-            dôme. A. La base. B. Le chapiteau. C. L'architrave, frize, et corniche. D. Le
-            commencement des arcs. E. Le pied ou échelle avec quoy tout a esté mesuré. </p>
+            reste, estoit avec des pilastres et avoit trois ouvertures. Au dedans du temple, les
+            colonnes qui portoient le dôme estoient deux à deux. Toutes ces colonnes sont de granit
+            et les bases, les chapiteaux et les corniches de marbre: la forme des bases est attique
+            et les chapiteaux sont composites, d'un fort beau dessein, du pied de la roze il sort
+            une certaine traisnée de feüilles, desquelles il semble que les volutes prennent leur
+            naissance et avec beaucoup de grace. Les architrave, frize et corniche sont plus
+            grossierement travaillez, d'où je conjecture que ce temple n'a pas esté fait dans le bon
+            temps, mais peut-estre sur le declin de l'Empire: il ne laisse pas d'estre enrichy de
+            quantité d'ornemens, de compartimens, de belles pierres et de mosaïque, aussi bien sur
+            le pavé que sur les murs et dans la voute. J'ay fait trois desseins de ce temple. </p>
+          <p xml:id="PAL_ATF_L4_L4C21_P3"> Le premier, est de son plan.</p>
+          <p>Le second, de l'élevation.</p>
+          <p>Et le troisième, de l'ordonnance des colonnes qui portent les arcs, sur lesquels pose
+            le dôme.</p>
+          <p><list rend="numbered">
+              <item>A. <hi rend="it">La base.</hi>
+              </item>
+              <item>B. <hi rend="it">Le chapiteau.</hi>
+              </item>
+              <item>C. <hi rend="it">L'architrave, frize et corniche.</hi>
+              </item>
+              <item>D. <hi rend="it">Le commencement des arcs. </hi></item>
+              <item>E. <hi rend="it">Le pied ou échelle avec quoy tout a esté mesuré.</hi></item>
+            </list>
+          </p>
           <figure type="élévation"/>
           <pb n="281"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f293/full/full/0/native.jpg"/>
@@ -7204,28 +7277,42 @@
         <div2 xml:id="L4C22" type="chapitre" n="22">
           <pb n="282"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f294/full/full/0/native.jpg"/>
-          <head> D'un Temple dont on void les vestiges prés j'eglise de sainct Sebastien, sur le
-            grand chemin d'Appius. CHAPITRE XXII. </head>
-          <p xml:id="PAL_ATF_L4_L4C22_P1"> ORS la porte qui va à sainct Sebastien, qu'on appelloit
-            autrefois Appia, à cause de ce merueilleux chemin que Appius Claudius fit faire avec une
-            si grande dépense, on void les vestiges de j'edifice suivant prés j'eglise de S.
-            Sebastien. A ce que je puis coniecturer il estoit tout fait de brique ; une partie des
-            loges qui environnoient la cour est encore en pied : cette cour ou peristyle avoit
-            double rang de loges à son entrée, avec quelques chambres de part et d'autre pour
-            j'usage des ministres qui servoient au temple, lequel estoit situé dans le milieu de la
-            cour ; et ce qui s'en void maintenant élevé du rez de chaussée, où devoit estre j'aire
-            du temple, est un ouvrage tres-sode, et ne prend son iour que par les portes, et six
-            petites fenestres qui sont dans les niches, si bien qu'il est un peu sombre, comme la
-            pluspart des temples antiques. Sur le devant de ce temple, au droit de j'entrée du
-            peristyle, on trouve les fondemens du portique, mais les colonnes en ont esté emportées
-            : je n'ay pas neantmoins laissé de representer en mon dessein et leur hauteur et leur
-            distance, comme il m'a esté facile de le remarquer dans lesfondemens. Et parce qu'on ne
-            void plus aucune partie des ornemens de ce temple, je n'en ay fait qu'un dessein où j'ay
-            mis son plan. </p>
-          <p xml:id="PAL_ATF_L4_L4C22_P2"> A. Est le plan ou j'aire du temple et de son portique, où
-            les colonnes devoient estre assises. D. Le plan du temple et du portique en la partie
-            qui est sous ce plan. B. Sont les pilastres angulaires du peristyle. C. Les autres
-            pilastres qui forment les loges tout autour. </p>
+          <head><hi rend="it">D'un Temple dont on void les vestiges prés l'<objectName
+                ref="#FlaminioPonzioBasiliqueSaintSebastienHorsLesMursRome">eglise de sainct
+                Sebastien</objectName>, sur le grand <objectName ref="#ViaAppiaRome">chemin
+                d'Appius</objectName>.</hi>
+            <hi rend="capitals">CHAPITRE XXII. </hi></head>
+          <p xml:id="PAL_ATF_L4_L4C22_P1"><hi rend="capitals">Hors</hi> la <objectName
+              ref="#PortaSanSebastianoRome">porte</objectName> qui va à <objectName
+              ref="#FlaminioPonzioBasiliqueSaintSebastienHorsLesMursRome">sainct
+              Sebastien</objectName>, qu'on appelloit autrefois Appia, à cause de ce merveilleux
+              <objectName ref="#ViaAppiaRome">chemin</objectName> que <persName
+              ref="#AppiusClaudiusCaecus">Appius Claudius</persName> fit faire avec une si grande
+            dépense, on void les vestiges de l'<objectName ref="#MausoleeMaxenceRome">edifice
+              suivant</objectName> prés l'<objectName
+              ref="#FlaminioPonzioBasiliqueSaintSebastienHorsLesMursRome">eglise de Sainct
+              Sebastien</objectName>. A ce que je puis conjecturer il estoit tout fait de brique,
+            une partie des loges qui environnoient la cour est encore en pied: cette cour ou
+            peristyle avoit double rang de loges à son entrée, avec quelques chambres de part et
+            d'autre pour l'usage des ministres qui servoient au temple, lequel estoit situé dans le
+            milieu de la cour; et ce qui s'en void maintenant élevé du rez de chaussée, où devoit
+            estre l'aire du temple, est un ouvrage tres-sode et ne prend son jour que par les portes
+            et six petites fenestres qui sont dans les niches, si bien qu'il est un peu sombre,
+            comme la pluspart des temples antiques. Sur le devant de ce temple, au droit de l'entrée
+            du peristyle, on trouve les fondemens du portique, mais les colonnes en ont esté
+            emportées: je n'ay pas neantmoins laissé de representer en mon dessein et leur hauteur
+            et leur distance, comme il m'a esté facile de le remarquer dans les fondemens. Et parce
+            qu'on ne void plus aucune partie des ornemens de ce temple, je n'en ay fait qu'un
+            dessein où j'ay mis son plan. </p>
+          <p xml:id="PAL_ATF_L4_L4C22_P2"><list rend="numbered">
+              <item>A. <hi rend="it">Est le plan ou l'aire du temple et de son portique, où les
+                  colonnes devoient estre assises.</hi></item>
+              <item>D. <hi rend="it">Le plan du temple et du portique en la partie qui est sous ce
+                  plan.</hi></item>
+              <item>B. <hi rend="it">Sont les pilastres angulaires du peristyle. </hi></item>
+              <item>C. <hi rend="it">Les autres pilastres qui forment les loges tout autour.
+                </hi></item>
+            </list></p>
           <pb n="283"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f295/full/full/0/native.jpg"/>
           <figure type="plan"/>
@@ -7233,34 +7320,46 @@
         <div2 xml:id="L4C23" type="chapitre" n="23">
           <pb n="284"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f296/full/full/0/native.jpg"/>
-          <head> Du Temple de la Deesse <persName ref="#Vesta">Vesta</persName>. CHAPITRE XXIII. </head>
-          <p xml:id="PAL_ATF_L4_L4C23_P1"> Tivoly, cinq ou six lieuës loin de <placeName ref="#Rome"
-              >Rome</placeName>, sur la cascade du fleuve Aniene, aviourd'huy Anomme le Teueron, on
-            void le temple suivant, dont la forme est ronde ; les habitans de là croyent que
-            c'estoit anciennement la demeure de la Sibylle Tiburtine : mais cette opinion est sans
-            aucun fondement, si bien que j'estime plustost, selon ce qui en a esté dit cy-devant,
-            que ce fust un temple dedié à la Deesse <persName ref="#Vesta">Vesta</persName>. Cet
-            edifice est de j'ordre Corinthien : les entre-colonnes ont deux diametres : son pavement
-            s'éleue de terre à la hauteur d'un tiers des colonnes: lesbases n'ont point de zocle,
-            afin que le lieu pour se promener sous le portique fust plus libre et plus spacieux :
-            les colonnes ont precisement autant de longveur que le diametre de la nef est large, et
-            se panchent en dedans, vers le mur du temple, de manière que le vif du haut des colonnes
-            tombe à plomb sur le vif du pied de leur mesme tige vers la partie du dedans. Les
-            chapiteaux sont taillez à fcuilles d'olive, et tres-bien executez ; d'où je juge que
-            cette fabrique a esté bastie dans le bon temps. L'ouverture de la porte et des fenestres
-            est plus étroite par le haut que par le bas, ainsi que <persName ref="#Vitruve"
-              >Vitruve</persName> enseigne qu on les doit faire, au chapitre sixiéme de son
-            quatriéme livre. Toute la maconnerie de ce temple est de pierre Tiburtine, encroustée de
-            stuc si proprement qu'il semble estre tout de marbre. j'en ay fait quatre desseins. </p>
-          <p xml:id="PAL_ATF_L4_L4C23_P2"> Le premier, est de son plan. Le second, de j'élevation.
-            Le troisième, des membres particuliers du portique. A. L'embasement en forme de
-            piédestail qui va regnant tout autour du temple. B. La base des colonnes. C. Le
-            chapiteau. D. L'architrave, frize, et corniche. Le quatrième, des ornemens de la porte
-            et des fenestres. A. Sont les ornemens de la porte. B. Les ornemens des fenestres par le
-            dehers. C. Les ornemens des fenestres par le dedans. </p>
+          <head><hi rend="it">Du <objectName ref="#TempleVestaTivoli">Temple de la Deesse
+                Vesta</objectName>.</hi>
+            <hi rend="capitals">CHAPITRE XXIII.</hi>
+          </head>
+          <p xml:id="PAL_ATF_L4_L4C23_P1"><hi rend="capitals">A</hi>
+            <placeName ref="#Tivoli">Tivoly</placeName>, cinq ou six lieuës loin de <placeName
+              ref="#Rome">Rome</placeName>, sur la cascade du fleuve Aniene, aujourd'huy Anomme le
+            Teveron, on void le <objectName ref="#TempleVestaTivoli">temple suivant</objectName>,
+            dont la forme est ronde; les habitans de là croyent que c'estoit anciennement la demeure
+            de la <objectName ref="#Albunea">Sibylle Tiburtine</objectName>: mais cette opinion est
+            sans aucun fondement, si bien que j'estime plustost, selon ce qui en a esté dit
+            cy-devant, que ce fust un temple dedié à la Deesse <persName ref="#Vesta"
+              >Vesta</persName>. Cet edifice est de l'ordre corinthien: les entre-colonnes ont deux
+            diametres, son pavement s'éleve de terre à la hauteur d'un tiers des colonnes, les bases
+            n'ont point de zocle, afin que le lieu pour se promener sous le portique fust plus libre
+            et plus spacieux. Les colonnes ont precisement autant de longueur que le diametre de la
+            nef est large et se panchent en dedans, vers le mur du temple, de maniere que le vif du
+            haut des colonnes tombe à plomb sur le vif du pied de leur mesme tige vers la partie du
+            dedans. Les chapiteaux sont taillez à feüilles d'olive et tres-bien executez, d'où je
+            juge que cette fabrique a esté bastie dans le bon temps. L'ouverture de la porte et des
+            fenestres est plus étroite par le haut que par le bas, ainsi que <persName
+              ref="#Vitruve">Vitruve</persName> enseigne qu on les doit faire, au <bibl
+              key="vitruveArchitectura" ref="Livre IV">chapitre sixiéme de son quatriéme
+              livre</bibl>. Toute la maconnerie de ce temple est de pierre tiburtine, encroustée de
+            stuc si proprement qu'il semble estre tout de marbre. J'en ay fait quatre desseins. </p>
+          <p xml:id="PAL_ATF_L4_L4C23_P2"> Le premier, est de son plan.</p>
+          <p>Le second, de l'élevation. </p>
+          <p>Le troisiéme, des membres particuliers du portique. </p>
+          <p><list rend="numbered">
+              <item>A. <hi rend="it">L'embasement en forme de piédestail qui va regnant tout autour
+                  du temple. </hi></item>
+              <item>B. <hi rend="it">La base des colonnes. </hi></item>
+              <item>C. <hi rend="it">Le chapiteau.</hi></item>
+              <item>D. <hi rend="it">L'architrave, frize et corniche.</hi></item>
+            </list> Le quatrième, des ornemens de la porte et des fenestres. A. Sont les ornemens de
+            la porte. B. Les ornemens des fenestres par le dehers. C. Les ornemens des fenestres par
+            le dedans. </p>
           <p xml:id="PAL_ATF_L4_L4C23_P3"> Les faces ou bandes des ornemens de la porte et des
             fenestres sont differentes de celles de la pratique ordinaire. Les astragales sous les
-            cymaises ont plus de saillie que leur cymaise : ce que je n'ay jamais veu ailleurs. </p>
+            cymaises ont plus de saillie que leur cymaise: ce que je n'ay jamais veu ailleurs. </p>
           <pb n="285"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f297/full/full/0/native.jpg"/>
           <figure type="plan"/>
