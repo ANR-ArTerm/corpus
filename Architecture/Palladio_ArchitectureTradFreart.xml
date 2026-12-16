@@ -7987,11 +7987,11 @@
             se passa cette memorable action, d'une icune femme qui voyant son pere condamne par la
             justice à mourir de faim dans la prison, luy alloit donner secreitement la mammelle tous
             les jours. Cette histoire est fort commune: <persName ref="#Pline">Pline</persName> et
-              <persName>Valere Maxime</persName> la rapportent et disent qu'elle arriva,
-              <persName>Lucius Quinctius</persName> et <persName>Marcus Acilius</persName> estans
-            Consuls, l'an 603 de la fondation de <placeName ref="#Rome">Rome</placeName>, qui est
-            environ <date when="-148">148 années</date> avant la naissance de <persName ref="#Jesus"
-              >nostre Seigneur</persName>. </hi></p>
+              <persName ref="#ValeriusMaximus">Valere Maxime</persName> la rapportent et disent
+            qu'elle arriva, <persName>Lucius Quinctius</persName> et <persName>Marcus
+              Acilius</persName> estans Consuls, l'an 603 de la fondation de <placeName ref="#Rome"
+              >Rome</placeName>, qui est environ <date when="-148">148 années</date> avant la
+            naissance de <persName ref="#Jesus">nostre Seigneur</persName>. </hi></p>
         <figure type="élévation"/>
         <pb n="329"
           facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f341/full/full/0/native.jpg"/>
@@ -8001,45 +8001,51 @@
       <div type="privilege">
         <pb n="335"
           facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8712725f/f347/full/full/0/native.jpg"/>
-        <head> PRIVILEGE DV ROY. </head>
-        <p xml:id="PAL_ATF_privilege_P1"> OVIs par la grace de <persName ref="#Dieu">Dieu</persName>
-          Roy de <placeName ref="#France">France</placeName> et de <placeName ref="#Navarre"
-            >Navarre</placeName> : A nos amez et feaux Conseillers tenans nos Cours de Parlement,
-          Maistres des Requestes ordinaires de nostre Hostel, Baillifs, Seneschaux, Prevosts, leurs
-          Lieutenans, et tous autres nos Justiciers et Officiers quil appartiendra, Salut. Nostre
-          cher et bien amé ROLAND FREART SIEVR <persName ref="#RolandFreartDeChambray">DE
-            CHAMBRAY</persName>, nous a fait remonstrer qu'il desiroit faire imprimer un livre
-          intitulé j'Architecture d'ANDRE PALLADIO, traduit en François parledit sieur de <persName
-            ref="#RolandFreartDeChambray">Chambray</persName>, s'il avoit sur ce nos Lettres
-          necessaires, qu'il nous a supplié humblement luy vouloir accorder. ACEs CAVSES, le
-          desirant favorablement traitter, nous luy avons permis et octroyé, et de nos
-          gracesspeciales, pleine puissance et authorité Royale, permettons et accordons d'imprimer
-          ou faire imprimer ledit Livre en tel volume et charactere qu'il voudra, pour le mettre en
-          vente etdistribuer, et ce durant le temps de dix ans, à commeneer du iour qu'il sera
-          achevé d'imprimer, avec defenses à tous Imprimeurs, Libraires, tant de nos Suiets,
-          qu'estrangers, et toutes autres personnes de quelque qualitè qu'ils soient, d'imprimer, ou
-          faire imprimer, vendre, ou faire vendre et distribuer ledit Livre durant ledit temps, sous
-          couleur d'autre marque, noms supposez, titre, epitome, extrait ou abregé, augmentation,
-          correction, ou autre déguisement que ce soi:, sans le consentement et permission dudit
-          sieur de <persName ref="#RolandFreartDeChambray">Chambray</persName>, où de ceux qui
-          auront charge er pouvoir de luy ; à peine de trois mil livres d'amende, moitie a ceux qui
-          auront droict de luy, j'eutre aux Pauvres de j'Hostel-<persName ref="#Dieu"
-            >Dieu</persName> de cette Ville, confiscation des exemplaires, et de tous despeis,
-          dommages et interests ; à la charge d'en mettre deux exemplaires en nostre Bibliotheque
-          putlique, et un autre en celle de nostre tres-cher et fealtle sieur Marquis de
-          Chasteau-neuf, Chevalier, Garde des Seaux de <placeName ref="#France">France</placeName>,
-          avant que de les exposer en vente, à peine de nullité cu present Privilege. Si vous
-          mandons que du contenu en ces presentes, vous fassiez, souffricz, et laissiez iouir ledit
-          sieur de <persName ref="#RolandFreartDeChambray">Chambray</persName>, et ceux qui auront
-          droict et pouvoir de luy, pleirement ett paisiblement ; à ce faire souffrir et obeir tous
-          ceux qu'il appartiendra, nonobstant opositions ou appellations quelconques. Voulons quen
-          mettant au commencement ou à la finludit Livre j'extraict de ces presentes, elles soient
-          tenuës pour devement signifiées, et qu'aux opies d'icelles collationnées par j'un de nos
-          amez etfeaux Conseillers Secretaires foy soit adiustée comme au present original :
-          nonobstant ausssi clameur de Haro, Chartre Normande, prse à partie, Pautres choses a ce
-          contraires : Car tel est nostre plaisir. Donnéà <placeName ref="#Paris">Paris</placeName>
-          le trentiéne iour du mois d'Auril, j'an de grace mil six cens cinquante ; et de nostre
-          CRAMOISY. Regne le septiéme. Signé, Par le Roy en son Conseil, </p>
+        <head><hi rend="capitals">PRIVILEGE DU ROY.</hi></head>
+        <p xml:id="PAL_ATF_privilege_P1"><hi rend="capitals">Lovis</hi>
+          <hi rend="it">par la grace de <persName ref="#Dieu">Dieu</persName> Roy de <placeName
+              ref="#France">France</placeName> et de <placeName ref="#Navarre">Navarre</placeName> :
+            A nos amez et feaux Conseillers tenans nos Cours de Parlement, Maistres des Requestes
+            ordinaires de nostre Hostel, Baillifs, Seneschaux, Prevosts, leurs Lieutenans, et tous
+            autres nos Justiciers et Officiers quil appartiendra, Salut. Nostre cher et bien amé
+            </hi><hi rend="capitals">ROLAND FREART SIEVR <persName ref="#RolandFreartDeChambray">DE
+              CHAMBRAY</persName></hi>,<hi rend="it"> nous a fait remonstrer qu'il desiroit faire
+            imprimer un livre intitulé</hi> j'Architectured'<hi rend="capitals">ANDRE PALLADIO</hi>,
+            <hi rend="it">traduit en François parledit sieur de <persName
+              ref="#RolandFreartDeChambray">Chambray</persName>, s'il avoit sur ce nos Lettres
+            necessaires, qu'il nous a supplié humblement luy vouloir accorder.</hi>
+          <hi rend="capitals">A CES CAVSES</hi>,<hi rend="it"> le desirant favorablement traitter,
+            nous luy avons permis et octroyé, et de nos gracesspeciales, pleine puissance et
+            authorité Royale, permettons et accordons d'imprimer ou faire imprimer ledit Livre en
+            tel volume et charactere qu'il voudra, pour le mettre en vente etdistribuer, et ce
+            durant le temps de dix ans, à commeneer du iour qu'il sera achevé d'imprimer, avec
+            defenses à tous Imprimeurs, Libraires, tant de nos Suiets, qu'estrangers, et toutes
+            autres personnes de quelque qualitè qu'ils soient, d'imprimer, ou faire imprimer,
+            vendre, ou faire vendre et distribuer ledit Livre durant ledit temps, sous couleur
+            d'autre marque, noms supposez, titre, epitome, extrait ou abregé, augmentation,
+            correction, ou autre déguisement que ce soi:, sans le consentement et permission dudit
+            sieur de <persName ref="#RolandFreartDeChambray">Chambray</persName>, où de ceux qui
+            auront charge er pouvoir de luy ; à peine de trois mil livres d'amende, moitie a ceux
+            qui auront droict de luy, j'eutre aux Pauvres de j'Hostel-<persName ref="#Dieu"
+              >Dieu</persName> de cette Ville, confiscation des exemplaires, et de tous despeis,
+            dommages et interests ; à la charge d'en mettre deux exemplaires en nostre Bibliotheque
+            putlique, et un autre en celle de nostre tres-cher et fealtle sieur Marquis de
+            Chasteau-neuf, Chevalier, Garde des Seaux de <placeName ref="#France"
+            >France</placeName>, avant que de les exposer en vente, à peine de nullité cu present
+            Privilege. Si vous mandons que du contenu en ces presentes, vous fassiez, souffricz, et
+            laissiez iouir ledit sieur de <persName ref="#RolandFreartDeChambray"
+              >Chambray</persName>, et ceux qui auront droict et pouvoir de luy, pleirement ett
+            paisiblement ; à ce faire souffrir et obeir tous ceux qu'il appartiendra, nonobstant
+            opositions ou appellations quelconques. Voulons quen mettant au commencement ou à la
+            finludit Livre j'extraict de ces presentes, elles soient tenuës pour devement
+            signifiées, et qu'aux opies d'icelles collationnées par j'un de nos amez etfeaux
+            Conseillers Secretaires foy soit adiustée comme au present original : nonobstant ausssi
+            clameur de Haro, Chartre Normande, prse à partie, Pautres choses a ce contraires : Car
+            tel est nostre plaisir. Donnéà <placeName ref="#Paris">Paris</placeName> le trentiéne
+            iour du mois d'Auril, j'an de grace mil six cens cinquante ; et de nostre CRAMOISY.
+            Regne le septiéme. Signé, Par le Roy en son Conseil,</hi>
+          <hi rend="capitals">CRAMOISY</hi>
+        </p>
       </div>
     </back>
   </text>
