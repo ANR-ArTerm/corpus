@@ -267,10 +267,10 @@
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f54/full/full/0/native.jpg"/>
           <persName ref="#Damon">Damon</persName> qui sont de mes intimes amis, et qui aiment fort
           la Peinture. Nous y fûmes prés de deux heures, et nos yeux trouverent dequoy s'y repaistre
-          agreablement. Nous allâmes en suite dans le <objectName>Jardin des Tuilleries</objectName>,
-          où apres avoir fait quelques tours d'allée, nous nous retirâmes à l'écart, et nous nous
-          assismes sur ces sortes de gazons, qui invitent les gens à se reposer, et à s'entretenir
-          de ce qu'ils aiment.</p>
+          agreablement. Nous allâmes en suite dans le <objectName ref="#JardinDesTuileriesParis"
+            >Jardin des Tuilleries</objectName>, où apres avoir fait quelques tours d'allée, nous
+          nous retirâmes à l'écart, et nous nous assismes sur ces sortes de gazons, qui invitent les
+          gens à se reposer, et à s'entretenir de ce qu'ils aiment.</p>
         <p xml:id="PIL_CCP_L1_P3"> Ce fut là que <persName ref="#Damon">Damon</persName> demanda à
             <persName ref="#Pamphile">Pamphile</persName> ce qu'il avoit trouvé de plus beau dans le
           Cabinet du Roy.</p>
@@ -668,7 +668,7 @@
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f83/full/full/0/native.jpg"/>
           avec les plus habiles, afin que vous accoûtumant peu à peu à ces veritez à force de les
           considerer, elles jettent de plus profondes racines dans vostre esprit et dans vostre
-          memoire. Vous pouvez lire encore les <bibl key="felibienEntretiensViesOuvrages1685"
+          memoire. Vous pouvez lire encore les <bibl key="YT2HGQ2Z"
             >Entretiens sur les vies des Peintres</bibl> de Monsieur <persName ref="#AndreFelibien"
             >Felibien</persName> : non seulement vous trouverez du plaisir dans la lecture de cet
           Ouvrage ; mais vous vous instruirez de quantité de belles choses qui y sont semées
@@ -986,9 +986,9 @@
             <objectName ref="#RaphaelSibyllesProphetesChigiSantaMariaDellaPaceRome">Sibiles et les
             Prophetes</objectName> qu'il a peints dans <objectName
             ref="#BramantePierreDeCortoneEgliseSainteMariePaixRome">l'Eglise de la Paix</objectName>
-          qui sont ses plus belles choses, et entr'autres le <objectName ref="#RaphaelIsaieBasiliqueSaintAugustinRome"
-            >Prophete</objectName> qui est à <objectName
-            ref="#BaccioPontelliBasiliqueSaintAugustinRome">Saint <pb n="55"
+          qui sont ses plus belles choses, et entr'autres le <objectName
+            ref="#RaphaelIsaieBasiliqueSaintAugustinRome">Prophete</objectName> qui est à
+            <objectName ref="#BaccioPontelliBasiliqueSaintAugustinRome">Saint <pb n="55"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f107/full/full/0/native.jpg"
             /> Augustin</objectName>, où l'on reconnoist facilement la maniere de <persName
             ref="#MichelAnge">Michelange</persName> qui jugea par ce Tableau de l'infidelité de
@@ -1388,10 +1388,10 @@
           et de ses Principes <hi rend="capitals">DANS LA PEINTURE</hi>. </head>
         <p xml:id="PIL_CCP_L2_P2"><figure type="lettrine"/><hi rend="capitals">À</hi> Peine quinze
           jours s'étoient écoulez depuis l'agreable entretien qu'eurent <persName ref="#Pamphile"
-            >Pamphile</persName> et <persName ref="#Damon">Damon</persName> dans les
-            <placeName>Jardin des Tuilleries</placeName> que ce dernier, brûlant d'impatience de
-          revoir son ami, luy manda par un billet que puisque le mauvais temps continuoit à
-          s'opposer aux promenades qu'ils <pb n="84"
+            >Pamphile</persName> et <persName ref="#Damon">Damon</persName> dans les <objectName
+            ref="#JardinDesTuileriesParis">Jardin des Tuilleries</objectName> que ce dernier,
+          brûlant d'impatience de revoir son ami, luy manda par un billet que puisque le mauvais
+          temps continuoit à s'opposer aux promenades qu'ils <pb n="84"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f136/full/full/0/native.jpg"
           /> avoient premeditées, il le prioit d'avoir agreable qu'ils passassent l'aspres dinée
           ensemble , qu'il l'iroit trouver sur les deux heures, et que pour estre mieux receu il luy
@@ -1574,10 +1574,11 @@
           veue. Je ne vous citeray sur cela, parmi les Ouvrages de l'Antiquité, que le <objectName
             ref="#DanseusesBorgheseLouvre">Bas-relief assez connu sous le nom des
             Danseuses</objectName> qui est à <placeName ref="#Rome">Rome</placeName> dans la
-            <placeName>Vigne Borghese</placeName>, et que l'on voit moulé en plastre dans plusieurs
-          maisons de <placeName ref="#Paris">Paris</placeName> ; si vous l'examinez vous pourrez
-          connoistre avec quelle adresse leur Auteur a disposé les plis d'une estoffe delicate pour
-          faire paroistre le nud distinctement et dans toute sa beauté.</p>
+            <objectName ref="#VillaBorgheseRome">Vigne Borghese</objectName>, et que l'on voit moulé
+          en plastre dans plusieurs maisons de <placeName ref="#Paris">Paris</placeName> ; si vous
+          l'examinez vous pourrez connoistre avec quelle adresse leur Auteur a disposé les plis
+          d'une estoffe delicate pour faire paroistre le nud distinctement et dans toute sa
+          beauté.</p>
         <p xml:id="PIL_CCP_L2_P21"> Il y a neantmoins beaucoup de repetition dans les plis,
           interrompit <persName ref="#Damon">Damon</persName>.</p>
         <p xml:id="PIL_CCP_L2_P22"> Cette repetition, reprit <persName ref="#Pamphile"
@@ -1758,7 +1759,8 @@
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f163/full/full/0/native.jpg"
           /> suivi d'autre ordre que celuy du hazard, ce sont tous sujets disferens qui n'ont aucun
           rapport l'un avec l'autre ; ainsi c'est sans distinction que je commence par le
-          <objectName ref="#PeterPaulRubensMassacreDesInnocentsAltePinakothekMunich">Massacre des Innocens</objectName>.</p>
+            <objectName ref="#PeterPaulRubensMassacreDesInnocentsAltePinakothekMunich">Massacre des
+            Innocens</objectName>.</p>
         <div2 xml:id="C1" type="chapitre" n="1">
           <div3 xml:id="SC1" type="sous-chapitre">
             <figure type="ornement">
@@ -1877,7 +1879,8 @@
             </figure>
             <head>
               <hi rend="it">
-                <objectName ref="#PeterPaulRubensEnlevementDesSabinesNGLondres">L'ENLÈVEMENT DES SABINES.</objectName>
+                <objectName ref="#PeterPaulRubensEnlevementDesSabinesNGLondres">L'ENLÈVEMENT DES
+                  SABINES.</objectName>
               </hi>
             </head>
             <p xml:id="PIL_CCP_L2_C1_SC2_P2"><hi rend="capitals">Les</hi> Romains ayant jugé à
@@ -1955,7 +1958,8 @@
             </figure>
             <head>
               <hi rend="it">
-                <objectName ref="#PeterPaulRubensCombatDesAmazonesAltePinakothekMunich">LE COMBAT DES AMAZONES.</objectName>
+                <objectName ref="#PeterPaulRubensCombatDesAmazonesAltePinakothekMunich">LE COMBAT
+                  DES AMAZONES.</objectName>
               </hi>
             </head>
             <p xml:id="PIL_CCP_L2_C1_SC3_P2"><hi rend="capitals">CE</hi>combat est apparemment celuy
@@ -1964,7 +1968,7 @@
                 d'<placeName ref="#Athenes">Athenes</placeName>, qui y paroist avec les étendards.
               La disposition de ce Tableau est une des plus belles et des plus ingenieuses que l'on
               puisse imaginer. Le Peintre a choisi pour le champ de bataille les bords du
-                <placeName ref="#FleuveThermodon">Fleuve Thermodon</placeName>, d'où íl prend occasion de faire paroistrc
+                <placeName>Fleuve Thermodon</placeName>, d'où íl prend occasion de faire paroistrc
               tout ce qui se passe de plus terrible dans un combat. Il a fait voir en celuy-cy la
               déroute et le courage tout ensemble des Amazones, et l'on ne peut voir cet Ouvrage que
               l'imagination ne soit frappée <pb n="126"
@@ -2032,7 +2036,8 @@
             </figure>
             <head>
               <hi rend="it">
-                <objectName ref="#PeterPaulRubensChasseAuLionAltePinakothekMunich">LA CHASSE AUX LIONS.</objectName>
+                <objectName ref="#PeterPaulRubensChasseAuLionAltePinakothekMunich">LA CHASSE AUX
+                  LIONS.</objectName>
               </hi>
             </head>
             <p xml:id="PIL_CCP_L2_C1_SC4_P2"><hi rend="capitals">Quatre</hi> Chasseurs à cheval et
@@ -2086,15 +2091,15 @@
               servi à le soûtenir. Voicy de quelle maniere les figures sont disposées.</p>
             <p xml:id="PIL_CCP_L2_C1_SC5_P3"> Deux personnes sont au haut de la Croix, dont l'une
               soustient encore le Corps du <persName ref="#Jesus">Christ</persName> d'une main,
-              pendant que <persName ref="#SaintJean">Saint Jean</persName> qui est au bas le reçoit, et en <pb
-                n="134"
+              pendant que <persName ref="#SaintJean">Saint Jean</persName> qui est au bas le reçoit,
+              et en <pb n="134"
                 facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f186/full/full/0/native.jpg"
               /> porte presque toute la pesanteur. Les <persName>Maries</persName> sont à genoux
-              pour aider <persName ref="#SaintJean">Saint Jean</persName> dans cette action ; et la <persName
-                ref="#Marie">Vierge</persName>, qui est à costé des <persName>Maries</persName> dans
-              le tournant du groupe, s'avance pour recevoir le corps de son fils, qu'elle regarde
-              avec une douleur dont on est soy-mesme penetré, quand on voit cette figure avec
-              quelque attention.</p>
+              pour aider <persName ref="#SaintJean">Saint Jean</persName> dans cette action ; et la
+                <persName ref="#Marie">Vierge</persName>, qui est à costé des
+                <persName>Maries</persName> dans le tournant du groupe, s'avance pour recevoir le
+              corps de son fils, qu'elle regarde avec une douleur dont on est soy-mesme penetré,
+              quand on voit cette figure avec quelque attention.</p>
             <p xml:id="PIL_CCP_L2_C1_SC5_P4"><persName ref="#JosephDArimathie"> Joseph
                 d'Arimathée</persName> est d'un costé sur le milieu d'une échelle, et soustient le
               corps par dessous le bras. Vis-à-vis de luy et du costé opposé est un autre vieillard
@@ -2125,7 +2130,8 @@
             </figure>
             <head>
               <hi rend="it">
-                <objectName ref="#PeterPaulRubensSuzanneLesVieillardsAltePinakothekMunich"><persName>SUSANNE</persName> AVEC LES DEUX VIELLARDS.</objectName>
+                <objectName ref="#PeterPaulRubensSuzanneLesVieillardsAltePinakothekMunich"
+                    ><persName>SUSANNE</persName> AVEC LES DEUX VIELLARDS.</objectName>
               </hi>
             </head>
             <p xml:id="PIL_CCP_L2_C1_SC6_P2"><persName>Susanne</persName>, qui est la figure
@@ -2149,7 +2155,8 @@
               <p>Ornement</p>
             </figure>
             <head>
-              <hi rend="it"><objectName ref="#PeterPaulRubensAndromedeGemaldegalerieBerlin">L'ANDROMEDE</objectName>.</hi>
+              <hi rend="it"><objectName ref="#PeterPaulRubensAndromedeGemaldegalerieBerlin"
+                  >L'ANDROMEDE</objectName>.</hi>
             </head>
             <p xml:id="PIL_CCP_L2_C1_SC7_P2"><hi rend="capitals">Cette</hi> figure est veue de
               front, le corps un peu plié, les mains attachées par dessus la teste qu'elle leve en
@@ -2169,12 +2176,13 @@
               distinguer, le Peintre a mis avec beaucoup d'adresse une draperie <pb n="139"
                 facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f191/full/full/0/native.jpg"
               /> de linge d'un blanc fort vif qui les détache l'un de l'autre. Ce Tableau avec le
-              <objectName ref="#PeterPaulRubensBacchusHermitageSaintPetersbourg"><persName ref="#Bacchus">Baccus</persName></objectName> sont les
-              derniers Ouvrages de <persName ref="#PeterPaulRubens">Rubens</persName>, et sans
-              mentir il est estonnant de voir deux Tableaux faits en mesme temps, si opposez de
-              maniere : car celuy-cy est extrémement fini, et le le <persName ref="#Bacchus"
-                >Baccus</persName> est touché d'un merveilleux artifice, et ces deux differentes
-              manieres font dans ces Tableaux leur effet admirablement.</p>
+                <objectName ref="#PeterPaulRubensBacchusHermitageSaintPetersbourg"><persName
+                  ref="#Bacchus">Baccus</persName></objectName> sont les derniers Ouvrages de
+                <persName ref="#PeterPaulRubens">Rubens</persName>, et sans mentir il est estonnant
+              de voir deux Tableaux faits en mesme temps, si opposez de maniere : car celuy-cy est
+              extrémement fini, et le le <persName ref="#Bacchus">Baccus</persName> est touché d'un
+              merveilleux artifice, et ces deux differentes manieres font dans ces Tableaux leur
+              effet admirablement.</p>
           </div3>
           <div3 xml:id="SC8" type="sous-chapitre">
             <figure type="ornement">
@@ -2189,7 +2197,9 @@
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f192/full/full/0/native.jpg"/>
             <div4 xml:id="SC8a">
               <head>
-                <hi rend="capitals"><objectName ref="#PeterPaulRubensBacchusHermitageSaintPetersbourg">LA PREMIERE</objectName></hi>
+                <hi rend="capitals"><objectName
+                    ref="#PeterPaulRubensBacchusHermitageSaintPetersbourg">LA
+                  PREMIERE</objectName></hi>
               </head>
               <p xml:id="PIL_CCP_L2_C1_SC8_SC8a_P1">Represente <persName ref="#Bacchus"
                   >Baccus</persName> assis sur un tonneau, et qui sous la figure d'un homme
@@ -2213,7 +2223,9 @@
             </div4>
             <div4 xml:id="SC8b">
               <head>
-                <hi rend="capitals"><objectName>LA SECONDE</objectName></hi>
+                <hi rend="capitals"><objectName
+                    ref="#PeterPaulRubensLaMarcheDeSileneNGArmeniaYerevan">LA
+                  SECONDE</objectName></hi>
               </head>
               <p xml:id="PIL_CCP_L2_C1_SC8_SC8b_P1">Fait voir le <persName ref="#Silene">Pere
                   Silene</persName> dans une yvresse gaye : il ne sçauroit porter le poids de sa
@@ -2249,7 +2261,8 @@
             </div4>
             <div4 xml:id="SC8c">
               <head>
-                <hi rend="capitals">LA TROISIEME</hi>
+                <hi rend="capitals"><objectName ref="#PeterPaulRubensSileneIvreAltePinakothekMunich"
+                    >LA TROISIEME</objectName></hi>
               </head>
               <p xml:id="PIL_CCP_L2_C1_SC8_SC8c_P1">Est l'expression d'un effet tout contraire à
                 celuy que je viens de vous <reg>décrire</reg>. C'est une yvresse mélancolique,
@@ -2304,15 +2317,16 @@
             <p xml:id="PIL_CCP_L2_C1_SC9_P3"> De ces cinq tableaux, trois representent la nature du
               païs de <placeName ref="#Flandres">Flandre</placeName>, et les sujets en sont tout à
               fait champestres.</p>
-            <p xml:id="PIL_CCP_L2_C1_SC9_P4"> Le <objectName>premier est un païs plat, et la veue de la ville de
-                <placeName ref="#Malines">Malines</placeName></objectName> où le Peintre, n'ayant trouvé dans la
-              forme rien d'avantageux, a fait naistre des accidens de lumiere qu'il a traittez avec
-              tant de delicatesse que cet Ouvrage estonne les Connoisseurs, et plaist infiniment à
-              tous ceux qui le regardent. Les figures de ce païsage sont des païsans et des païsanes
-              qui font les foins : Et l'on voit dans les prez quelques chevaux qui paissent.</p>
-            <p xml:id="PIL_CCP_L2_C1_SC9_P5"> <objectName>Le second represente quelques païsanes qui sont
-              occupées à traire les vaches</objectName> qui arrivent des champs. On y voit neuf de ces <pb
-                n="148"
+            <p xml:id="PIL_CCP_L2_C1_SC9_P4"> Le <objectName ref="#PeterPaulRubensPaysageVueDeMalines">premier est un païs plat, et la veue de
+                la ville de <placeName ref="#Malines">Malines</placeName></objectName> où le
+              Peintre, n'ayant trouvé dans la forme rien d'avantageux, a fait naistre des accidens
+              de lumiere qu'il a traittez avec tant de delicatesse que cet Ouvrage estonne les
+              Connoisseurs, et plaist infiniment à tous ceux qui le regardent. Les figures de ce
+              païsage sont des païsans et des païsanes qui font les foins : Et l'on voit dans les
+              prez quelques chevaux qui paissent.</p>
+            <p xml:id="PIL_CCP_L2_C1_SC9_P5">
+              <objectName>Le second represente quelques païsanes qui sont occupées à traire les
+                vaches</objectName> qui arrivent des champs. On y voit neuf de ces <pb n="148"
                 facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f200/full/full/0/native.jpg"
               /> animaux tous differens, et la beauté dont ils sont persuadé assez qu'ils ont esté
               faits d'aprés nature avec beaucoup de soin. Le païsage est composé de grands arbres
@@ -2320,11 +2334,11 @@
               brille encore dans l'eau vive et courante qui baigne les terrasses. Ces terrasses sont
               éclairées avec les arbres d'une lumiere rougeastre du costé du soleil ; et de l'autre,
               d'un reflet bleuâtre causé par un reste de pluye qui paroist dans le lointain.</p>
-            <p xml:id="PIL_CCP_L2_C1_SC9_P6">Et <objectName>le troisiéme est un arc-en-ciel, et un païs de
-              montagnes</objectName> le plus agreable du monde. Les figures en sont tres-belles, et de toutes
-              celles qui sont dans le cabinet que je vous décris, il n'y en a point qui soient
-              faites avec plus de soin ; ce sont des bergers et des bergeres qui gardent leurs
-              moutons. Il y en a un entr'autres au <pb n="149"
+            <p xml:id="PIL_CCP_L2_C1_SC9_P6">Et <objectName>le troisiéme est un arc-en-ciel, et un
+                païs de montagnes</objectName> le plus agreable du monde. Les figures en sont
+              tres-belles, et de toutes celles qui sont dans le cabinet que je vous décris, il n'y
+              en a point qui soient faites avec plus de soin ; ce sont des bergers et des bergeres
+              qui gardent leurs moutons. Il y en a un entr'autres au <pb n="149"
                 facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f201/full/full/0/native.jpg"
               /> milieu du tableau, qui appuyé sur le coude s'entretient avec sa bergere, laquelle
               estant assise à terre et appuyée negligemment contre les genoux de son berger, penche
@@ -2335,12 +2349,13 @@
               l'accompagnent n'inspirent que la joye, et font sentir tout ensemble cette mesme
               passion à tous ceux qui le voyent.</p>
             <p xml:id="PIL_CCP_L2_C1_SC9_P7"> Les deux autres sont d'un goust singulier ; ils ont
-              esté faits l'un en <placeName ref="#Italie">Italie</placeName>, et represente <objectName>la veue
-              d'un fanal situé sur une montagne auprés de <placeName ref="#Portovenere"
-                >Porto-Venere</placeName></objectName> ; et l'autre <pb n="150"
+              esté faits l'un en <placeName ref="#Italie">Italie</placeName>, et represente
+                <objectName ref="#PeterPaulRubensPaysageNaufrageSaintPaulPortovenereGemaldegalerieBerlin">la
+                veue d'un fanal situé sur une montagne auprés de <placeName ref="#Portovenere"
+                  >Porto-Venere</placeName></objectName> ; et l'autre <pb n="150"
                 facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f202/full/full/0/native.jpg"
-              /> en <placeName ref="#Espagne">Espagne</placeName>, et <objectName>represente le port de
-                <placeName ref="#Cadix">Cadis</placeName></objectName>.</p>
+              /> en <placeName ref="#Espagne">Espagne</placeName>, et <objectName>represente le port
+                de <placeName ref="#Cadix">Cadis</placeName></objectName>.</p>
             <p xml:id="PIL_CCP_L2_C1_SC9_P8">Ce dernier fait voir pour objet principal une grande
               montagne ornée à mi-coste d'une maison de plaisance avec ses jardins, et dont le
               sommet va se rendre à l'un des coins du tableau et se confondre avec quelques restes
@@ -2496,9 +2511,9 @@
             <figure type="ornement">
               <p>Ornement</p>
             </figure>
-            <head><hi rend="it"><objectName><hi rend="capitals"><persName ref="#Erichthonios">ERICTON</persName></hi>, ou <hi rend="capitals"
-                    >LA CURIOSITÉ DES FILLES DE <persName ref="#Cecrops"
-                  >CECROPS</persName></hi></objectName></hi>.</head>
+            <head><hi rend="it"><objectName><hi rend="capitals"><persName ref="#Erichthonios"
+                      >ERICTON</persName></hi>, ou <hi rend="capitals">LA CURIOSITÉ DES FILLES DE
+                      <persName ref="#Cecrops">CECROPS</persName></hi></objectName></hi>.</head>
             <p xml:id="PIL_CCP_L2_C1_SC12_P2"><hi rend="capitals">VOUS</hi> sçavez comme <persName
                 ref="#Pallas">Pallas</persName> avoit donné en garde aux trois filles de <persName
                 ref="#Cecrops">Cecrops</persName>, <persName ref="#Pandrose">Pandrose</persName>,
@@ -2593,7 +2608,7 @@
               <p>Ornement</p>
               <head>
                 <hi rend="it"><hi rend="capitals"><objectName>LE <persName ref="#SaintGeorges">SAINT
-                      GEORGE</persName></objectName></hi>.</hi>
+                        GEORGE</persName></objectName></hi>.</hi>
               </head>
             </figure>
             <p xml:id="PIL_CCP_L2_C1_SC14_P2"><hi rend="capitals"><persName ref="#PeterPaulRubens"
@@ -2670,8 +2685,8 @@
               estoit plustost un conte de vieille qu'une histoire veritable ; et qu'ayant esté
               declarée apocriphe par un Concile, on avoit negligé de la faire imprimer ; qu'il
               estoit bon cependant, pour l'intelligence de ce Tableau et pour tous ceux qui ont esté
-              faits jusques icy de <persName ref="#SaintGeorges">S.Georges</persName>, de sçavoir cette histoire qui
-              leur sert de fondement, et qui toute <pb n="170"
+              faits jusques icy de <persName ref="#SaintGeorges">S.Georges</persName>, de sçavoir
+              cette histoire qui leur sert de fondement, et qui toute <pb n="170"
                 facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f222/full/full/0/native.jpg"
               /> apocriphe qu'elle est a esté rapportée comme veritable par un certain <hi rend="it"
                   ><persName ref="#JacobusDeVoragine">Jacobus de Voragine</persName></hi>, à peu
@@ -2940,8 +2955,9 @@
                 >Autriche</placeName></persName>, qui avoit esté autrefois Cardinal du titre de
             cette Eglise et qui y avoit fait restaurer la <placeName>chapelle de <persName
                 ref="#SainteHelene">Sainte Heleine</persName></placeName>, où sont ces trois
-            Tableaux, dont <objectName>celuy de l' Autel qui est au milieu represente la Sainte qui tient la
-            Croix</objectName>, et les autres des deux costez un <objectName>couronnement d'épines</objectName> et un <objectName>Crucifix</objectName>.</p>
+            Tableaux, dont <objectName>celuy de l' Autel qui est au milieu represente la Sainte qui
+              tient la Croix</objectName>, et les autres des deux costez un <objectName>couronnement
+              d'épines</objectName> et un <objectName>Crucifix</objectName>.</p>
           <p xml:id="PIL_CCP_L2_C2_P9"> Il fut envoyé peu de temps apres en <placeName
               ref="#Espagne">Espagne</placeName> par le <persName ref="#VincentIdeMantoue ">Duc de
                 <placeName ref="#Mantoue">Mantoue</placeName></persName> pour presenter au Roy un
@@ -2962,17 +2978,20 @@
             les copiant, il retourna à <placeName ref="#Rome">Rome</placeName>, où il fut choisi
             pour faire <pb n="189"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f241/full/full/0/native.jpg"
-            /> les principaux Tableaux de <objectName ref="#DomenicoFontanaEgliseSantaMariaVallicelliRome">l'Eglise neuve des Peres de
+            /> les principaux Tableaux de <objectName
+              ref="#DomenicoFontanaEgliseSantaMariaVallicelliRome">l'Eglise neuve des Peres de
               l'Oratoire</objectName>, qui venoit d'estre achevée ; l'un est au grand Autel et les
-            deux autres aux costez. Il a peint dans <objectName ref="#PeterPaulRubensMadonnaDellaVallicellaChiesaNuovaRome">celuy du milieu la <persName ref="#Marie"
-              >Vierge</persName> qui tient l'Enfant <persName ref="#Jesus">Jesus</persName></objectName>, des
-            Anges tout autour en differentes actions d'adorer. Les Tableaux qui sont aux costez
-            <objectName>representent plusieurs Saints debout</objectName>, et entr'autres <objectName><persName ref="#GregoireLeGrand"
-              >saint Gregoire Pape</persName>, et <persName ref="#SaintMaurice">saint
-              Maurice</persName> en habit de soldat</objectName> : ces Figures sont d'une grande noblesse et
-            peintes dans le goust de <persName ref="#PaoloVeronese">Paul Veronése</persName> ; les
-            esquisses de ces trois Tableaux sont aujourd'huy dans l'<objectName>Abbaye de Saint
-              Michel d'<placeName ref="#Anvers">Anvers</placeName></objectName>, où <persName
+            deux autres aux costez. Il a peint dans <objectName
+              ref="#PeterPaulRubensMadonnaDellaVallicellaChiesaNuovaRome">celuy du milieu la
+                <persName ref="#Marie">Vierge</persName> qui tient l'Enfant <persName ref="#Jesus"
+                >Jesus</persName></objectName>, des Anges tout autour en differentes actions
+            d'adorer. Les Tableaux qui sont aux costez <objectName>representent plusieurs Saints
+              debout</objectName>, et entr'autres <objectName><persName ref="#GregoireLeGrand">saint
+                Gregoire Pape</persName>, et <persName ref="#SaintMaurice">saint Maurice</persName>
+              en habit de soldat</objectName> : ces Figures sont d'une grande noblesse et peintes
+            dans le goust de <persName ref="#PaoloVeronese">Paul Veronése</persName> ; les esquisses
+            de ces trois Tableaux sont aujourd'huy dans l'<objectName>Abbaye de Saint Michel
+                d'<placeName ref="#Anvers">Anvers</placeName></objectName>, où <persName
               ref="#PeterPaulRubens">Rubens</persName> les porta lors qu'il s'en retourna en
               <placeName ref="#Flandres">Flandre</placeName>.</p>
           <p xml:id="PIL_CCP_L2_C2_P11"> De toutes les villes d'<placeName ref="#Italie"
@@ -2985,8 +3004,9 @@
             receus pour la Peinture : car on y voit beaucoup de ses Ouvrages, et ils y sont estimez
             autant qu'en lieu du monde ; la pluspart des gens de qualité voulurent avoir un morceau
             de se main, et <objectName>l'Eglise du Jesus</objectName> conserve cherement deux de ses
-            Tableaux, dont l'un est une <objectName>Circoncision</objectName> et l'autre un <objectName><persName ref="#IgnaceDeLoyola"
-              >saint Ignace</persName> qui guerit des malades</objectName>.</p>
+            Tableaux, dont l'un est une <objectName>Circoncision</objectName> et l'autre un
+                <objectName><persName ref="#IgnaceDeLoyola">saint Ignace</persName> qui guerit des
+              malades</objectName>.</p>
           <p xml:id="PIL_CCP_L2_C2_P12"> Il y avoit sept ans que <persName ref="#PeterPaulRubens"
               >Rubens</persName> estoit en <placeName ref="#Italie">Italie</placeName>, lors que la
             nouvelle d'une perilleuse maladie, dont, sa mere estoit atteinte, le fit retourner en
@@ -2995,19 +3015,20 @@
           <p xml:id="PIL_CCP_L2_C2_P13"> Estant donc arrivé en son païs l'an <date when="1609"
               >1609</date>, et le bruit de son sçavoir <pb n="191"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f243/full/full/0/native.jpg"
-            /> et de son merite s'y estant répandu, <objectName><persName ref="#AlbertVII">l'Archiduc
-              Albert</persName></objectName> et <objectName><persName ref="#IsabelleClaireEugenieDAutriche">l'lnfante
-              Isabelle</persName> sa femme voulurent avoir leurs Portraits de sa main</objectName> ; et de
-            crainte qu'ils avoient qu'il ne s'en retournast en <placeName ref="#Italie"
-              >Italie</placeName>, ils luy firent des presens considerables et l'engagerent par une
-            pension et par toutes sortes de maniere honnestes à demeurer auprés de leurs personnes.
-            Se voyant ainsi arresté par des liens si puissans, il crut qu'il estoit à propos de
-            s'engager dans ceux du mariage : Il épousa <persName ref="#IsabellaBrandt">la fille de
-                <persName ref="#JanBrandt">Jean de Brantes</persName></persName>, Conseiller du
-            Senat d'<placeName ref="#Anvers">Anvers</placeName>, et de <persName ref="#ClaraDeMoy"
-              >Claire de Moï</persName>, dont <persName ref="#MariaDeMoy">la sœur</persName> avoit
-            épousé <persName ref="#PhilipRubens">Philippes Rubens</persName> son frere aîné,
-            Secretaire du Senat et de la ville d'<placeName ref="#Anvers">Anvers</placeName>.</p>
+            /> et de son merite s'y estant répandu, <objectName><persName ref="#AlbertVII"
+                >l'Archiduc Albert</persName></objectName> et <objectName><persName
+                ref="#IsabelleClaireEugenieDAutriche">l'lnfante Isabelle</persName> sa femme
+              voulurent avoir leurs Portraits de sa main</objectName> ; et de crainte qu'ils avoient
+            qu'il ne s'en retournast en <placeName ref="#Italie">Italie</placeName>, ils luy firent
+            des presens considerables et l'engagerent par une pension et par toutes sortes de
+            maniere honnestes à demeurer auprés de leurs personnes. Se voyant ainsi arresté par des
+            liens si puissans, il crut qu'il estoit à propos de s'engager dans ceux du mariage : Il
+            épousa <persName ref="#IsabellaBrandt">la fille de <persName ref="#JanBrandt">Jean de
+                Brantes</persName></persName>, Conseiller du Senat d'<placeName ref="#Anvers"
+              >Anvers</placeName>, et de <persName ref="#ClaraDeMoy">Claire de Moï</persName>, dont
+              <persName ref="#MariaDeMoy">la sœur</persName> avoit épousé <persName
+              ref="#PhilipRubens">Philippes Rubens</persName> son frere aîné, Secretaire du Senat et
+            de la ville d'<placeName ref="#Anvers">Anvers</placeName>.</p>
           <p xml:id="PIL_CCP_L2_C2_P14"> Les Princes qui composoient pour lors la Cour de Bruxelles
             firent tout ce qu'ils purent pour obliger <persName ref="#PeterPaulRubens"
               >Rubens</persName> à y demeurer, à cause du plaisir qu'ils trouvoient <pb n="192"
@@ -3025,17 +3046,17 @@
             curiosité des arbres de toutes les especes qu'il put recouvrer. Entre sa court et son
             jardin, il a fait bastir une sale de forme ronde <pb n="193"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f245/full/full/0/native.jpg"
-            />comme <objectName ref="#PantheonRome">le Temple du Panteon</objectName> qui est à <placeName ref="#Rome"
-              >Rome</placeName>, dont le jour n'entre que par le haut et par une seule ouverture qui
-            est le centre du Dôme. Cette sale estoit pleine de Bustes, de Statues Antiques, de
-            Tableaux precieux qu'il avoit apportés d'<placeName ref="#Italie">Italie</placeName> et
-            d'autres choses fort rares et fort curieuses. Tout y estoit par ordre et en simetrie ;
-            et c'est pour cela que tout ce qui meritoit d'y estre, n'y pouvant trouver place,
-            servoit à orner d'autres chambres dans les appartemens de sa maison. Il avoit un si
-            grand amour pour tout ce qui avoit le caractere de l'antiquité qu'il envoya acheter par
-            toute l'<placeName ref="#Italie">Italie</placeName> une quantité prodigieuse de Statues,
-            de Médailles et de pierres precieuses gravées. Et c'estoit à considérer ces belles
-            choses qu'il passoit le temps qu'il avoit de repos.</p>
+            />comme <objectName ref="#PantheonRome">le Temple du Panteon</objectName> qui est à
+              <placeName ref="#Rome">Rome</placeName>, dont le jour n'entre que par le haut et par
+            une seule ouverture qui est le centre du Dôme. Cette sale estoit pleine de Bustes, de
+            Statues Antiques, de Tableaux precieux qu'il avoit apportés d'<placeName ref="#Italie"
+              >Italie</placeName> et d'autres choses fort rares et fort curieuses. Tout y estoit par
+            ordre et en simetrie ; et c'est pour cela que tout ce qui meritoit d'y estre, n'y
+            pouvant trouver place, servoit à orner d'autres chambres dans les appartemens de sa
+            maison. Il avoit un si grand amour pour tout ce qui avoit le caractere de l'antiquité
+            qu'il envoya acheter par toute l'<placeName ref="#Italie">Italie</placeName> une
+            quantité prodigieuse de Statues, de Médailles et de pierres precieuses gravées. Et
+            c'estoit à considérer ces belles choses qu'il passoit le temps qu'il avoit de repos.</p>
           <p xml:id="PIL_CCP_L2_C2_P16"> Le <persName ref="#AlbertVII">Prince Albert</persName>
             avoit pour <pb n="194"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f246/full/full/0/native.jpg"
@@ -3053,14 +3074,15 @@
               ref="#MarieDeMedicis">Reyne Marie de Medicis</persName> faisoit bastir son
               <objectName>Palais de Luxembourg</objectName>,et que, pour le rendre parfait de tout
             point, elle en voulut orner les deux Galeries des Ouvrages de <persName
-              ref="#PeterPaulRubens">Rubens</persName> et luy faire peindre <objectName>dans <pb n="195"
-              facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f247/full/full/0/native.jpg"
-            /> l'une sa vie</objectName>, et dans <objectName>l'autre les actions d'<persName ref="#HenriIV">Henry
-              IV</persName></objectName>. Mais elle n'accomplit que la moitié de son dessein, car son exil arriva
-            dans le temps que <persName ref="#PeterPaulRubens">Rubens</persName> travailloit à
-            éterniser les grandes actions du Roy son mary, ayant commencé par l'histoire de la vie
-            de cette grande Reyne, et ayant laissé cet ouvrage dans sa perfection comme un monument
-            éternel de sa science.</p>
+              ref="#PeterPaulRubens">Rubens</persName> et luy faire peindre <objectName>dans <pb
+                n="195"
+                facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f247/full/full/0/native.jpg"
+              /> l'une sa vie</objectName>, et dans <objectName>l'autre les actions d'<persName
+                ref="#HenriIV">Henry IV</persName></objectName>. Mais elle n'accomplit que la moitié
+            de son dessein, car son exil arriva dans le temps que <persName ref="#PeterPaulRubens"
+              >Rubens</persName> travailloit à éterniser les grandes actions du Roy son mary, ayant
+            commencé par l'histoire de la vie de cette grande Reyne, et ayant laissé cet ouvrage
+            dans sa perfection comme un monument éternel de sa science.</p>
           <p xml:id="PIL_CCP_L2_C2_P19"> Pendant le sejour que <persName ref="#PeterPaulRubens"
               >Rubens</persName> fit à <placeName ref="#Paris">Paris</placeName> où il estoit venu
             pour mettre ses tableaux en place et leur donner la derniere main (ce qui arriva en
@@ -3071,13 +3093,13 @@
               ref="#France">France</placeName>. Ce <persName ref="#GeorgeVilliers">Duc</persName>
             estoit informé du merite de <persName ref="#PeterPaulRubens">Rubens</persName> ; et
             comme il avoit à l'entretenir de choses d'importance, il le pria de faire <pb n="196"
-              facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f248/full/full/0/native.jpg"
-            /> <objectName>son portrait</objectName>. Ce Peintre s'en acquita parfaitement et passa l'attente du <persName
-              ref="#GeorgeVilliers">Duc</persName> de toutes les manieres. Aprés s'estre entretenus
-            quelque temps et qu'ils eurent lié ensemble une estroite amitié, le <persName
-              ref="#GeorgeVilliers">Duc</persName> luy fit confidence du chagrin que luy donnoient
-            la mesintelligence et les guerres qui estoient entre les Couronnes d'<placeName
-              ref="#Espagne">Espagne</placeName> et d'<placeName ref="#Angleterre"
+              facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f248/full/full/0/native.jpg"/>
+            <objectName>son portrait</objectName>. Ce Peintre s'en acquita parfaitement et passa
+            l'attente du <persName ref="#GeorgeVilliers">Duc</persName> de toutes les manieres.
+            Aprés s'estre entretenus quelque temps et qu'ils eurent lié ensemble une estroite
+            amitié, le <persName ref="#GeorgeVilliers">Duc</persName> luy fit confidence du chagrin
+            que luy donnoient la mesintelligence et les guerres qui estoient entre les Couronnes
+              d'<placeName ref="#Espagne">Espagne</placeName> et d'<placeName ref="#Angleterre"
               >Angleterre</placeName>, et du dessein qu'il avoit de les assoupir.</p>
           <p xml:id="PIL_CCP_L2_C2_P20"><persName ref="#PeterPaulRubens">Rubens</persName>, estant
             de retour à <placeName ref="#Bruxelles">Bruxelles</placeName>, en communiqua à <persName
@@ -3158,17 +3180,17 @@
             témoignages possibles d'estime, de confiance et d'amitié.<persName ref="#PhilippeIV"> Le
               Roy </persName>le fit un des Gentils-hommes de sa Chambre, <pb n="201"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f253/full/full/0/native.jpg"
-            /> et l'honnora de la Clef d'or : et aprés avoir fait <objectName>les portraits de la famille
-            Royale</objectName>, leurs Majestez joignirent aux honneurs qu'elles luy avoient faits des biens
-            considerables.</p>
+            /> et l'honnora de la Clef d'or : et aprés avoir fait <objectName>les portraits de la
+              famille Royale</objectName>, leurs Majestez joignirent aux honneurs qu'elles luy
+            avoient faits des biens considerables.</p>
           <p xml:id="PIL_CCP_L2_C2_P25"><persName ref="#PeterPaulRubens">Rubens</persName> ayant
             glorieusement achevé ce grand ouvrage de la Paix, et estant de retour à <placeName
               ref="#Anvers">Anvers</placeName> chargé d'honneurs de biens, se maria en secondes
             nopces en <date when="1630">1630</date>. aprés quatre années de viduité, et épousa
               <persName ref="#HeleneFourment">Heleine Forment</persName>, âgée seulement de seize
-            ans et dont la beauté estoit extraordinaire. Il eut de <persName>cette femme</persName> cinq enfans, dont
-            l'aisné est aujourd'huy Conseiller au Parlement de <placeName ref="#Brabant"
-              >Brabant</placeName>. </p>
+            ans et dont la beauté estoit extraordinaire. Il eut de <persName>cette femme</persName>
+            cinq enfans, dont l'aisné est aujourd'huy Conseiller au Parlement de <placeName
+              ref="#Brabant">Brabant</placeName>. </p>
           <p xml:id="PIL_CCP_L2_C2_P26">Je ne m'arresteray point à vous faire le détail de ses
             Ouvrages, le nombre en est presqu'infiny et demanderoit une autre memoire que celle que
             l'on doit attendre d'un homme de mon âge. Je vous <pb n="202"
@@ -3186,22 +3208,24 @@
               <objectName>Nostre Dame d'<placeName ref="#Anvers">Anvers</placeName></objectName>,
             les <objectName>Eglises des Premonstrez</objectName>, <objectName>des
               Cordeliers</objectName>, <objectName>des Jacobins</objectName>, <objectName>des
-              Augustins</objectName> et entr'autres <objectName>celle des Jésuites</objectName> dont il
-            a <objectName>peint mesme les platfonds</objectName>. La <objectName>Salle où le <persName ref="#CharlesI">Roy d'Angleterre</persName> donne
-            audience aux Ambassadeurs est ornée de neuf grands tableaux de sa main</objectName> : Ils
-            representent les belles actions du <persName ref="#JacquesIer">Roy Jacques</persName>, et comme il entra
-            en <placeName ref="#Angleterre">Angleterre</placeName> aprés s'estre assûré du Royaume
-              d'<placeName ref="#Ecosse">Escosse</placeName> ; et en <placeName ref="#Espagne"
-                >Espagne</placeName>, dans le <objectName>Palais de la tour della Parada</objectName> à
-              <pb n="203"
+              Augustins</objectName> et entr'autres <objectName>celle des Jésuites</objectName> dont
+            il a <objectName>peint mesme les platfonds</objectName>. La <objectName>Salle où le
+                <persName ref="#CharlesI">Roy d'Angleterre</persName> donne audience aux
+              Ambassadeurs est ornée de neuf grands tableaux de sa main</objectName> : Ils
+            representent les belles actions du <persName ref="#JacquesIer">Roy Jacques</persName>,
+            et comme il entra en <placeName ref="#Angleterre">Angleterre</placeName> aprés s'estre
+            assûré du Royaume d'<placeName ref="#Ecosse">Escosse</placeName> ; et en <placeName
+              ref="#Espagne">Espagne</placeName>, dans le <objectName>Palais de la tour della
+              Parada</objectName> à <pb n="203"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f255/full/full/0/native.jpg"
             /> trois lieues de <placeName ref="#Madrid">Madrid</placeName>, l'on void quantité de
-            <objectName>tableaux tirez des <bibl>Metamorphoses</bibl> d'<persName ref="#Ovide"
-              >Ovide</persName></objectName>, dont le Roy avoit fait prendre les mesures à <persName
-              ref="#PeterPaulRubens">Rubens</persName> dans le temps qu'il estoit à la Cour, pour y
-            travailler à sa commodité et lors qu'il seroit arrivé dans sa maison. Et comme ces
-            tableaux sont disposez de maniere qu'il y a beaucoup de vuide entre deux, <persName
-              ref="#FransSnyders">Sneïdre</persName> a peint dans ces espaces des <objectName>jeux d'animaux</objectName>. </p>
+              <objectName>tableaux tirez des <bibl>Metamorphoses</bibl> d'<persName ref="#Ovide"
+                >Ovide</persName></objectName>, dont le Roy avoit fait prendre les mesures à
+              <persName ref="#PeterPaulRubens">Rubens</persName> dans le temps qu'il estoit à la
+            Cour, pour y travailler à sa commodité et lors qu'il seroit arrivé dans sa maison. Et
+            comme ces tableaux sont disposez de maniere qu'il y a beaucoup de vuide entre deux,
+              <persName ref="#FransSnyders">Sneïdre</persName> a peint dans ces espaces des
+              <objectName>jeux d'animaux</objectName>. </p>
           <p xml:id="PIL_CCP_L2_C2_P27">Si c'est vivre tranquillement que de s'employer aux choses
             pour lesquelles la nature a donné des talens particuliers comme des assurances d'un bon
             succés dans nos entreprises, l'on peut dire que <persName ref="#PeterPaulRubens"
@@ -3247,7 +3271,8 @@
           <p xml:id="PIL_CCP_L2_C2_P31"> Il mourut en <date when="1640">1640</date>. âgé de 64 ans,
             et fut enterré à l'<objectName>Eglise saint Jacques d'<placeName ref="#Anvers"
                 >Anvers</placeName></objectName>, dans laquelle sa veuve et ses enfans ont fait
-            bastir en sa memoire une <objectName>Chapelle où ils ont fait mettre cette Epitaphe</objectName>.</p>
+            bastir en sa memoire une <objectName>Chapelle où ils ont fait mettre cette
+              Epitaphe</objectName>.</p>
           <figure type="ornement">
             <p>Ornement</p>
           </figure>
@@ -3342,10 +3367,10 @@
             fut surpris de la rage, dont l'accés fut si violent qu'il l'emporta en une nuit aux yeux
             de ses parens. Monsieur <persName ref="#DanielHeinsius">Heinsius</persName> a fait en
             vers la description de ces deux morts funestes, qui se voit imprimée au commencement
-            d'un <bibl>traité des Vestemens antiques</bibl> que ce pere infortuné avoit
-            composé peu de temps avant sa mort ; ces vers meritent asseurément d'estre leus. Voicy
-            son Epitaphe qui est dans la mesme Chapelle que celle de son pere. Vous y verrez que sa
-            femme, s'estant laissée <pb n="210"
+            d'un <bibl>traité des Vestemens antiques</bibl> que ce pere infortuné avoit composé peu
+            de temps avant sa mort ; ces vers meritent asseurément d'estre leus. Voicy son Epitaphe
+            qui est dans la mesme Chapelle que celle de son pere. Vous y verrez que sa femme,
+            s'estant laissée <pb n="210"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k65173190/f262/full/full/0/native.jpg"
             /> accabler à la mesme douleur, ne le survesquit que d'un mois.</p>
           <p xml:id="PIL_CCP_L2_C2_P37">D. O. M. S.</p>
