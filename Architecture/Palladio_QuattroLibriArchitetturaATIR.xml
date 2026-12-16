@@ -535,23 +535,22 @@
               ref="#BasiliqueSainteAgnesHorsLesMursRome">Santa Agnese</objectName> fuori della
               <objectName ref="#PorteViminaleRome">porta Viminale</objectName>, hoggi detta di Santa
             Agneta, su la <objectName ref="#ViaNomentanaRome">via Numentana</objectName>. Ma la più
-            bella di tutte queste è <objectName>quella</objectName>
+            bella di tutte queste è <objectName ref="PortePantheonRome">quella</objectName>
             <pb n="10"
               facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f14/full/full/0/native.jpg"
-            /> di <objectName ref="#SantuarioMariaDellaRotondaAlbanoLaziale">Santa Maria
-              Ritonda</objectName>, nella quale volsero quegli antichi imitare con l'arte quella
-            specie di metallo corinthio, in cui prevalse più la natura gialla dell'oro: perciò che
-            noi leggiamo che quando fu destrutto, et arso <placeName ref="#Corinthe"
-              >Corintho</placeName>, che hora si chiama Coranto, si liquefecero, et unirono in una
-            massa l'oro, l'argento, et il rame, e la fortuna temprò, e fè la mistura di tre specie
-            di rame, che fu poi detto corinthio: in una delle quali prevalse l'argento, onde restò
-            bianca, e si accostò molto col suo splendore a quello; in una altra prevalse l'oro, e
-            però restò gialla, e di color d'oro; e la terza fu quella, dove fu uguale il
-            temperamento di tutti questi tre metalli; e queste specie sono state poi diversamente
-            imitate da gli huomini. Io ho sin qui esposto quanto mi è parso necessario di quelle
-            cose, che si deono considerare, et apprestare, avanti che a fabricar si incominci: resta
-            hora che alcuna cosa diciamo dei fondamenti, dai quali la preparata materia si comincia
-            a mettere in opera. </p>
+            /> di <objectName ref="#PantheonRome">Santa Maria Ritonda</objectName>, nella quale
+            volsero quegli antichi imitare con l'arte quella specie di metallo corinthio, in cui
+            prevalse più la natura gialla dell'oro: perciò che noi leggiamo che quando fu destrutto,
+            et arso <placeName ref="#Corinthe">Corintho</placeName>, che hora si chiama Coranto, si
+            liquefecero, et unirono in una massa l'oro, l'argento, et il rame, e la fortuna temprò,
+            e fè la mistura di tre specie di rame, che fu poi detto corinthio: in una delle quali
+            prevalse l'argento, onde restò bianca, e si accostò molto col suo splendore a quello; in
+            una altra prevalse l'oro, e però restò gialla, e di color d'oro; e la terza fu quella,
+            dove fu uguale il temperamento di tutti questi tre metalli; e queste specie sono state
+            poi diversamente imitate da gli huomini. Io ho sin qui esposto quanto mi è parso
+            necessario di quelle cose, che si deono considerare, et apprestare, avanti che a
+            fabricar si incominci: resta hora che alcuna cosa diciamo dei fondamenti, dai quali la
+            preparata materia si comincia a mettere in opera. </p>
         </div2>
         <div2 xml:id="L1C8" type="chapitre" n="8">
           <head><hi rend="capitals">DELLE QUALITÀ DEL TERRENO, OVE SI HANNO DA</hi> poner le
@@ -1366,12 +1365,11 @@
             loro larghezza. I pianuzzi, overo spati tra l'un canale e l'altro, saranno per il terzo
             della larghezza di detti canali. L'architrave, il fregio, e la cornice sono per il
             quinto dell'altezza delle colonne. Nel disegno del colonnato semplice gli intercolunni
-            sono di due diametri, come è il portico di <objectName
-              ref="#SantuarioMariaDellaRotondaAlbanoLaziale">Santa Maria Ritonda</objectName> in
-              <placeName ref="#Rome">Roma</placeName>: e questa maniera di colonnati da <persName
-              ref="#Vitruve">Vitruvio</persName> è detta sistilos. Et in quello degli archi, i
-            pilastri sono per le due parti delle cinque della luce dell'arco, e l'arco è in luce per
-            altezza due quadri e mezo, compresa la grossezza di esso arco.</p>
+            sono di due diametri, come è il portico di <objectName ref="#PantheonRome">Santa Maria
+              Ritonda</objectName> in <placeName ref="#Rome">Roma</placeName>: e questa maniera di
+            colonnati da <persName ref="#Vitruve">Vitruvio</persName> è detta sistilos. Et in quello
+            degli archi, i pilastri sono per le due parti delle cinque della luce dell'arco, e
+            l'arco è in luce per altezza due quadri e mezo, compresa la grossezza di esso arco.</p>
           <pb n="38"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f42/full/full/0/native.jpg"/>
           <figure type="planche"/>
@@ -2088,10 +2086,9 @@
             due si danno al vacuo di mezo, et una per banda ai gradi, et colonne. Molte altre
             maniere di scale si veggono ne gli antichi edifici, come dei triangolari, et di questa
             sorte sono in <placeName ref="#Rome">Roma</placeName> le scale che portano sopra la
-            cupola di <objectName ref="#SantuarioMariaDellaRotondaAlbanoLaziale">Santa Maria
-              Rotonda</objectName>, e sono vacue nel mezo, e ricevono il lume di sopra. Erano ancho
-            molto magnifiche quelle che sono a <objectName
-              ref="#CarloFontanaFrancescoFontanaBasiliqueSaintsApotresRome">Santo
+            cupola di <objectName ref="#PantheonRome">Santa Maria Rotonda</objectName>, e sono vacue
+            nel mezo, e ricevono il lume di sopra. Erano ancho molto magnifiche quelle che sono a
+              <objectName ref="#CarloFontanaFrancescoFontanaBasiliqueSaintsApotresRome">Santo
               Apostolo</objectName> nella detta <placeName ref="#Rome">Città</placeName>, e sagliono
             su <placeName ref="#Quirinal">Monte Cavallo</placeName>. Erano queste scale doppie: onde
             molti hanno preso poi l'esempio, et conducevano ad un <objectName>Tempio posto in cima
@@ -5545,7 +5542,8 @@
           <pb n="11"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f207/full/full/0/native.jpg"/>
           <head><hi rend="capitals">DEI DISEGNI DI ALCUNI TEMPI ANTICHI CHE SONO </hi>in <placeName
-              ref="#Rome">Roma</placeName>, e prima di quello della Pace. Cap. VI. </head>
+              ref="#Rome">Roma</placeName>, e prima di <objectName>quello della Pace</objectName>.
+            Cap. VI. </head>
           <p xml:id="PAL_QLA_L4_L4C7_P1"><figure type="lettrine"/><hi rend="capitals"
               >Comincieremo</hi> adunque con buono augurio dai disegni del tempio già dedicato alla
               <objectName cert="low" xml:id="TempleDeLaPaix">Pace</objectName>, del quale si veggono
@@ -5623,41 +5621,42 @@
         <div2 xml:id="L4C8" type="chapitre" n="8">
           <pb n="15"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f211/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL TEMPIO DI MARTE VENDICATORE</hi>. Cap. VII. </head>
+          <head><hi rend="capitals">DEL <objectName ref="#TempleMarsVengeur">TEMPIO DI MARTE
+                VENDICATORE</objectName></hi>. Cap. VII. </head>
           <p xml:id="PAL_QLA_L4_L4C8_P1"><figure type="lettrine"/><hi rend="capitals">Appresso</hi>
             la <objectName ref="#ToursDesContiRome">Torre dei Conti</objectName> si veggono le ruine
-            del tempio edificato già da <persName ref="#Auguste">Augusto</persName>
-            <objectName ref="#TempleMarsVengeur">a Marte Vendicatore</objectName>, pel voto che egli
-            fece quando insieme con <persName ref="#MarcAntoine">Marco Antonio</persName> essendo in
-              <placeName ref="#Pharsale">Farsaglia</placeName> contra di <persName
-              ref="#MarcusJuniusBrutus">Bruto</persName> e <persName ref="#CaiusCassiusLonginus"
-              >Cassio</persName> per far vendetta della morte di <persName ref="#JulesCesar"
-              >Cesare</persName> fece fatto d'arme et vinse. Per quelle parti che ne sono rimase si
-            comprende che questo era un ornatissimo et meraviglioso edificio e molto più mirabile lo
-            dovea rendere il <objectName ref="#ForumAugusteRome">foro</objectName> che gli era
-            davanti, nel quale si legge, che portavano le insegne della vittoria et trionfo quelli
-            che vincitori e trionfanti tornavano nella città; et che <persName ref="#Auguste"
-              >Augusto</persName> nella sua più bella parte pose <objectName>due
-            tavole</objectName>, nelle quali era dipinto il modo di far battaglia et di trionfare,
-            et <objectName>due altre tavole</objectName> di mano di <persName ref="#Apelle"
-              >Apelle</persName>, in una delle quali vi era <persName ref="#Castor"
-              >Castore</persName>, e <persName ref="#Pollux">Polluce</persName>, la dea della
-              <persName ref="#Victoire">Vittoria</persName>, et <persName ref="#AlexandreLeGrand"
-              >Alessandro Magno</persName>; nell'altra una rappresentatione di battaglia, et
-              un'<persName ref="#AlexandreLeGrand">Alessandro</persName>. Vi erano due portici, nei
-            quali esso <persName ref="#Auguste">Augusto</persName> dedicò le statue di tutti coloro
-            che trionfanti erano tornati in <placeName ref="#Rome">Roma</placeName>. Hora di questo
-            foro non se ne vede vestigio alcuno, se forse quelle ale di muro, che sono dai lati del
-              <objectName ref="#TempleMarsVengeur">Tempio</objectName> non fossero parte di esso, il
-            che è molto verisimile per li molti luoghi da statue che vi sono. L'aspetto del tempio è
-            lo alato a torno, il quale di sopra habbiamo chiamato con il nome di <persName
-              ref="#Vitruve">Vitruvio</persName> peripteros, e perché la larghezza della cella
-            eccede venti piedi, vi sono poste le colonne tra le due anti o pilastri dell'antitempio
-            rincontro a quelle del portico come è stato detto di sopra che si deve fare in simil
-            caso: il portico non continoua intorno tutto il tempio, et ancho nelle ale dei muri
-            aggiunti dall'uno e dall'altro lato, non è osservato nella parte di fuori lo istesso
-            ordine, benché di dentro tutte le parti corrispondano. Onde si comprende che di dietro
-            et a canto vi dovea essere la strada publica, et che <persName ref="#Auguste"
+            del <objectName ref="#TempleMarsVengeur">tempio</objectName> edificato già da <persName
+              ref="#Auguste">Augusto</persName>
+            <persName ref="#Mars">a Marte Vendicatore</persName>, pel voto che egli fece quando
+            insieme con <persName ref="#MarcAntoine">Marco Antonio</persName> essendo in <placeName
+              ref="#Pharsale">Farsaglia</placeName> contra di <persName ref="#MarcusJuniusBrutus"
+              >Bruto</persName> e <persName ref="#CaiusCassiusLonginus">Cassio</persName> per far
+            vendetta della morte di <persName ref="#JulesCesar">Cesare</persName> fece fatto d'arme
+            et vinse. Per quelle parti che ne sono rimase si comprende che questo era un ornatissimo
+            et meraviglioso edificio e molto più mirabile lo dovea rendere il <objectName
+              ref="#ForumAugusteRome">foro</objectName> che gli era davanti, nel quale si legge, che
+            portavano le insegne della vittoria et trionfo quelli che vincitori e trionfanti
+            tornavano nella città; et che <persName ref="#Auguste">Augusto</persName> nella sua più
+            bella parte pose <objectName>due tavole</objectName>, nelle quali era dipinto il modo di
+            far battaglia et di trionfare, et <objectName>due altre tavole</objectName> di mano di
+              <persName ref="#Apelle">Apelle</persName>, in una delle quali vi era <persName
+              ref="#Castor">Castore</persName>, e <persName ref="#Pollux">Polluce</persName>, la dea
+            della <persName ref="#Victoire">Vittoria</persName>, et <persName
+              ref="#AlexandreLeGrand">Alessandro Magno</persName>; nell'altra una rappresentatione
+            di battaglia, et un'<persName ref="#AlexandreLeGrand">Alessandro</persName>. Vi erano
+            due portici, nei quali esso <persName ref="#Auguste">Augusto</persName> dedicò le statue
+            di tutti coloro che trionfanti erano tornati in <placeName ref="#Rome">Roma</placeName>.
+            Hora di questo foro non se ne vede vestigio alcuno, se forse quelle ale di muro, che
+            sono dai lati del <objectName ref="#TempleMarsVengeur">Tempio</objectName> non fossero
+            parte di esso, il che è molto verisimile per li molti luoghi da statue che vi sono.
+            L'aspetto del tempio è lo alato a torno, il quale di sopra habbiamo chiamato con il nome
+            di <persName ref="#Vitruve">Vitruvio</persName> peripteros, e perché la larghezza della
+            cella eccede venti piedi, vi sono poste le colonne tra le due anti o pilastri
+            dell'antitempio rincontro a quelle del portico come è stato detto di sopra che si deve
+            fare in simil caso: il portico non continoua intorno tutto il tempio, et ancho nelle ale
+            dei muri aggiunti dall'uno e dall'altro lato, non è osservato nella parte di fuori lo
+            istesso ordine, benché di dentro tutte le parti corrispondano. Onde si comprende che di
+            dietro et a canto vi dovea essere la strada publica, et che <persName ref="#Auguste"
               >Augusto</persName> si volse accommodare al sito per non disagiare, ne tuorre le case
             vicine ai padroni. La maniera di questo tempio è la picnostilos, i portici sono larghi
             quanto gli intercolunni: nella parte di dentro, cioè nella cella non si vede indicio né
@@ -5745,7 +5744,8 @@
         <div2 xml:id="L4C9" type="chapitre" n="9">
           <pb n="23"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f219/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL TEMPIO DI NERVA TRAIANO</hi>. Cap. VIII. </head>
+          <head><hi rend="capitals">DEL <objectName ref="#TempleMinerveRome">TEMPIO DI NERVA
+                TRAIANO</objectName></hi>. Cap. VIII. </head>
           <p xml:id="PAL_QLA_L4_L4C9_P1"><figure type="lettrine"/><hi rend="capitals">Appresso</hi>
             il detto <objectName ref="#TempleMarsVengeur">Tempio</objectName> edificato da <persName
               ref="#Auguste">Augusto</persName> si veggono i vestigi del <objectName
@@ -5756,20 +5756,20 @@
             sale al portico; nelle estreme parti di queste sponde vi erano <objectName>due
               statue</objectName>, cioè una per testa del basamento. La basa delle colonne è attica,
             diversa in questo da quella che ci insegna <persName ref="#Vitruve">Vitruvio</persName>,
-            et che io ho posta nel <bibl key="vitruveArchitectura" ref="Livre I">primo libro</bibl>,
-            che in lei vi sono due tondini di più, uno sotto il cavetto et l'altro sotto la cimbia.
-            Le lingue del capitello sono intagliate a foglie di olivo e sono queste foglie ordinate
-            a cinque a cinque, come sono le dita nelle mani degli huomini: et così ho osservato che
-            sono fatti tutti i capitelli antichi di questa sorte, e riescono meglio et con più
-            gratia di quelli, nei quali si fanno le dette foglie a quattro a quattro.
-            Nell'architrave sono bellissimi intagli che dividono una fascia dall'altra et questi
-            intagli, e queste divisioni sono dai lati del tempio solamente: perché nella facciata
-            l'architrave, et il fregio furno fatti tutti a un piano per potervi porre commodamente
-            la inscrittione, della quale si veggono ancora queste poche lettere, benché tronche
-            ancor esse, et guaste dal tempo.</p>
+            et che io ho posta nel <ptr target="L1" type="renvoi">primo libro</ptr>, che in lei vi
+            sono due tondini di più, uno sotto il cavetto et l'altro sotto la cimbia. Le lingue del
+            capitello sono intagliate a foglie di olivo e sono queste foglie ordinate a cinque a
+            cinque, come sono le dita nelle mani degli huomini: et così ho osservato che sono fatti
+            tutti i capitelli antichi di questa sorte, e riescono meglio et con più gratia di
+            quelli, nei quali si fanno le dette foglie a quattro a quattro. Nell'architrave sono
+            bellissimi intagli che dividono una fascia dall'altra et questi intagli, e queste
+            divisioni sono dai lati del tempio solamente: perché nella facciata l'architrave, et il
+            fregio furno fatti tutti a un piano per potervi porre commodamente la inscrittione,
+            della quale si veggono ancora queste poche lettere, benché tronche ancor esse, et guaste
+            dal tempo.</p>
           <p xml:id="PAL_QLA_L4_L4C9_P2">
-            <hi rend="capitals"> IMPERATOR NERVA CAESAR AVG. PONT. MAX. TRIB. POT. II. IMPERATOR II.
-              PROCOS. </hi>
+            <foreign xml:lang="lat"><hi rend="capitals"> IMPERATOR NERVA CAESAR AVG. PONT. MAX.
+                TRIB. POT. II. IMPERATOR II. PROCOS. </hi></foreign>
           </p>
           <p xml:id="PAL_QLA_L4_L4C9_P3">La cornice è molto bene intagliata, et ha bellissimi e
             molto convenienti sporti. Sono l'architrave, il fregio et la cornice tutti insieme per
@@ -5782,16 +5782,16 @@
             Onde essendo venuto <persName ref="#ConstanceII">Costanzo Imperatore</persName> a
               <placeName ref="#Rome">Roma</placeName> prima si meravigliò della rara struttura di
             questo edificio, poi rivolto ad un suo architetto disse che voleva fare in <placeName
-              ref="#Constantinople">Costantinopoli</placeName> un cavallo simile a quello di
-              <objectName ref="#TempleMinerveRome">Nerva</objectName> in memoria sua, a cui rispose
-              <persName>Ormisida</persName> (cosi havea nome quell'architetto) che era prima bisogno
-            farli una stalla simile mostrandoli questa piazza. Le colonne che le sono intorno non
-            hanno piedestilo, ma nascono da terra; e fu molto ragionevole che il tempio fusse più
-            eminente dell'altre parti; sono ancor queste di opera corinthia et al diritto loro sopra
-            la cornice vi erano pilastrelli, sopra i quali doveano esser poste delle statue; né si
-            meraviglierà alcuno che io ponga tanta copia di statue in questi edifici, perché si
-            legge che tante ne erano in <placeName ref="#Rome">Roma</placeName>, che parevano un
-            altro popolo. Di questo edificio ho fatto sei tavole.</p>
+              ref="#Constantinople">Costantinopoli</placeName> un <objectName>cavallo</objectName>
+            simile a quello di <objectName ref="#TempleMinerveRome">Nerva</objectName> in memoria
+            sua, a cui rispose <persName>Ormisida</persName> (cosi havea nome quell'architetto) che
+            era prima bisogno farli una stalla simile mostrandoli questa piazza. Le colonne che le
+            sono intorno non hanno piedestilo, ma nascono da terra; e fu molto ragionevole che il
+            tempio fusse più eminente dell'altre parti; sono ancor queste di opera corinthia et al
+            diritto loro sopra la cornice vi erano pilastrelli, sopra i quali doveano esser poste
+            delle statue; né si meraviglierà alcuno che io ponga tanta copia di statue in questi
+            edifici, perché si legge che tante ne erano in <placeName ref="#Rome">Roma</placeName>,
+            che parevano un altro popolo. Di questo edificio ho fatto sei tavole.</p>
           <p xml:id="PAL_QLA_L4_L4C9_P4"><hi rend="capitals">NELLA</hi> Prima vi è la metà della
             facciata del tempio. <hi rend="capitals">T, E</hi> la entrata che gli è per fianco.</p>
           <p xml:id="PAL_QLA_L4_L4C9_P5"><hi rend="capitals">Nella</hi> Seconda vi è l'alzato nella
@@ -5817,15 +5817,12 @@
             rincontro al portico del tempio. </p>
           <pb n="24"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f220/full/full/0/native.jpg"/>
-          <figure type="planche">
-            <figure type="élévation"/>
-            <figure type="plan"/>
-          </figure>
+          <figure type="élévation"/>
+          <figure type="plan"/>
           <pb n="25"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f221/full/full/0/native.jpg"/>
-          <figure type="coupe"/>
-          <figure type="plan"/>
-          <figure type="plan"/>
+          <figure type="coupe" place="left"/>
+          <figure type="plan" place="right"/>
           <pb n="26"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f222/full/full/0/native.jpg"/>
           <figure type="coupe"/>
@@ -5847,22 +5844,24 @@
           <head><hi rend="capitals">DEL TEMPIO D'ANTONINO E DI FAUSTINA</hi>. Cap. IX. </head>
           <p xml:id="PAL_QLA_L4_L4C10_P1"><figure type="lettrine"/><hi rend="capitals">Vicino</hi>
             al <objectName ref="#ForumDeLaPaixRome">Tempio della Pace</objectName> posto di sopra si
-            vede il <objectName ref="#TempleAntoninFaustineRome">Tempio di Antonino e di
-              Faustina</objectName>; onde è opinione di alcuni che <persName ref="#AntoninLePieux"
-              >Antonino</persName> fusse posto dagli antichi nel numero dei loro dei, però che hebbe
-            il tempio, hebbe i sacerdoti sali et i sacerdoti antoniani. La facciata di questo tempio
-            è fatta a colonne, la maniera sua è la picnostilos: il piano, o suolo del tempio, si
-            alza da terra per la terza parte dell'altezza delle colonne del portico et a quello si
-            ascende per gradi, a i quali fanno sponda due basamenti, che continuano con il loro
-            ordine intorno tutto il tempio. La basa di questi basamenti è grossa più della metà
-            della cimacia et è fatta più schietta, et così ho osservato che gli antichi fecero in
-            tutti i basamenti simili, et anco nei piedestili che si pongono sotto le colonne, con
-            molta ragione, con ciò sia che tutte la parti delle fabriche quanto sono più appresso
-            terra, tanto debbano esser più sode. Nell'estrema parte di essi al diritto delle colonne
-            angulari del portico, vi erano due statue, cioè una per testa di basamento. La basa
-            delle colonne è attica. Il capitello è intagliato a foglie di olivo. L'architrave, il
-            fregio et la cornice sono per il quarto, et un terzo di detta quarta parte dell'altezza
-            delle colonne. Nell'architrave si leggono ancora queste parole.</p>
+            vede il <objectName ref="#TempleAntoninFaustineRome">Tempio di <persName
+                ref="#AntoninLePieux">Antonino</persName> e di <persName ref="#FaustineAncienne"
+                >Faustina</persName></objectName>; onde è opinione di alcuni che <persName
+              ref="#AntoninLePieux">Antonino</persName> fusse posto dagli antichi nel numero dei
+            loro dei, però che hebbe il tempio, hebbe i sacerdoti sali et i sacerdoti antoniani. La
+            facciata di questo tempio è fatta a colonne, la maniera sua è la picnostilos: il piano,
+            o suolo del tempio, si alza da terra per la terza parte dell'altezza delle colonne del
+            portico et a quello si ascende per gradi, a i quali fanno sponda due basamenti, che
+            continuano con il loro ordine intorno tutto il tempio. La basa di questi basamenti è
+            grossa più della metà della cimacia et è fatta più schietta, et così ho osservato che
+            gli antichi fecero in tutti i basamenti simili, et anco nei piedestili che si pongono
+            sotto le colonne, con molta ragione, con ciò sia che tutte la parti delle fabriche
+            quanto sono più appresso terra, tanto debbano esser più sode. Nell'estrema parte di essi
+            al diritto delle colonne angulari del portico, vi erano due statue, cioè una per testa
+            di basamento. La basa delle colonne è attica. Il capitello è intagliato a foglie di
+            olivo. L'architrave, il fregio et la cornice sono per il quarto, et un terzo di detta
+            quarta parte dell'altezza delle colonne. Nell'architrave si leggono ancora queste
+            parole.</p>
           <p xml:id="PAL_QLA_L4_L4C10_P2">
             <hi rend="capitals"> DIVO ANTONINO ET DIVAE FAVSTINAE EX S. C. </hi>
           </p>
@@ -5985,18 +5984,18 @@
         <div2 xml:id="L4C12" type="chapitre" n="12">
           <pb n="39"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f235/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL TEMPIO VULGARMENTE DETTO LE GALLUCE</hi>. Capitolo
-            XI.</head>
+          <head><hi rend="capitals">DEL <objectName ref="#TempleMinerveMedicaRome">TEMPIO
+                VULGARMENTE DETTO LE GALLUCE</objectName></hi>. Capitolo XI.</head>
           <p xml:id="PAL_QLA_L4_L4C12_P1"><figure type="lettrine"/><hi rend="capitals">Appresso</hi>
             i <objectName ref="#NympheeAlexandreRome">Trofei di Mario</objectName> si vede il
               <objectName ref="#TempleMinerveMedicaRome">seguente edificio</objectName> di figura
             ritonda, il quale dopo la machina del <objectName ref="#PantheonRome"
               >Pantheon</objectName>, è la maggior fabrica di <placeName ref="#Rome"
               >Roma</placeName> di ritondità. Questo luogo volgarmente chiamano le Galluce, onde
-            alcuni hanno detto, che quivi era la <objectName ref="#TempleMinerveMedicaRome">Basilica
-              di Caio et di Lucio</objectName>, la quale insieme con un bel
-              <objectName>portico</objectName> fece fare <persName ref="#Auguste">Augusto</persName>
-            a nome di <persName ref="#CaiusJuliusCaesarVipsanianus">Caio</persName> et di <persName
+            alcuni hanno detto, che quivi era la <objectName>Basilica di Caio et di
+              Lucio</objectName>, la quale insieme con un bel <objectName>portico</objectName> fece
+            fare <persName ref="#Auguste">Augusto</persName> a nome di <persName
+              ref="#CaiusJuliusCaesarVipsanianus">Caio</persName> et di <persName
               ref="#LuciusJuliusCaesarVipsanianus">Lucio</persName> suoi nepoti; il che non credo
             esser vero perché questo edificio non ha alcuna di quelle parti che si ricercano nelle
             basiliche, le quali come si facessero ho detto di sopra nel <ptr target="L3"
@@ -6027,36 +6026,37 @@
           <head><hi rend="capitals">DEL TEMPIO DI GIOVE.</hi> Cap. XII. </head>
           <p xml:id="PAL_QLA_L4_L4C13_P1"><figure type="lettrine"/><hi rend="capitals"
               >Nel</hi><placeName ref="#Quirinal">Monte Quirinale</placeName>, hoggi detto Monte
-            Cavallo, dietro le case dei signori colonna si veggono i vestigi dell'edificio che
-            segue, il quale si dimanda il frontespicio di <persName ref="#Neron">Nerone</persName>.
-            Vogliono alcuni che quivi fusse la <objectName>Torre di Mecenate</objectName> e che da
-            questo luogo <persName ref="#Neron">Nerone</persName> con tanto suo diletto vedesse
-            abbrugiare la città di <placeName ref="#Rome">Roma</placeName>; sopra di che si
-            ingannano molto, percioché la torre di mecenate era nel <placeName ref="#Esquilin">Monte
-              Esquilino</placeName> non molto lontano dalle <objectName ref="#ThermesDiocletienRome"
-              >Terme di Dioclitiano</objectName>. Sono stati alcuni altri che hanno detto che quivi
-            furono le case dei corneli. Io per me credo che questo fusse un <objectName cert="low"
-              xml:id="TempleJupiterQuirinal">Tempio</objectName> dedicato a <persName ref="#Jupiter"
-              >Giove</persName>: percioché ritrovandomi in <placeName ref="#Rome">Roma</placeName>
-            vidi cavare dove era il corpo del tempio et furno trovati alcuni capitelli ionichi, i
-            quali servivano alla parte di dentro del tempio et erano quelli degli anguli delle
-            loggie, perché la parte di mezo per mia opinione era scoperta. Lo aspetto di questo
-            tempio era il falso alato detto da <persName ref="#Vitruve">Vitruvio</persName>
-            pseudodipteros. La maniera sua era di spesse colonne. Le colonne dei portici di fuori
-            erano di ordine corinthio. L'architrave, il fregio e la cornice erano per la quarta
-            parte dell'altezza delle colonne. L'architrave haveva il suo cimacio di molto bella
-            inventione. Il fregio nei lati era intagliato a fogliami, ma nella fronte, la quale è
-            ruinata, vi dovevano esser le lettere della inscrittione. La cornice ha i modiglioni
-            riquadrati et uno di essi viene al diritto del mezo della colonna. I modiglioni, che
-            sono nella cornice del frontespicio sono diritti a piombo, e così si deono fare. Nella
-            parte di dentro del tempio vi dovevano essere i portici, come io ho disegnato. Intorno a
-            questo tempio vi era un cortile ornato con colonne e statue, et davanti vi erano i
-              <objectName ref="#FontaineDesDioscuresRome">due cavalli</objectName>, che si veggono
-            nella via publica, da quali esso monte ha preso il nome di Monte Cavallo; furno fatti
-            l'uno da <persName ref="#Praxitele">Prasitele</persName> e l'altro da <persName
-              ref="#Phidias">Fidia</persName>. Vi erano scale commodissime, che ascendevano al
-            tempio e per mia opinione questo doveva essere il maggiore et più ornato tempio che
-            fusse in <placeName ref="#Rome">Roma</placeName>. Io ne ho fatto sei tavole. </p>
+            Cavallo, dietro le <objectName>case dei signori Colonna</objectName> si veggono i
+            vestigi dell'edificio che segue, il quale si dimanda il frontespicio di <persName
+              ref="#Neron">Nerone</persName>. Vogliono alcuni che quivi fusse la <objectName>Torre
+              di Mecenate</objectName> e che da questo luogo <persName ref="#Neron"
+              >Nerone</persName> con tanto suo diletto vedesse abbrugiare la città di <placeName
+              ref="#Rome">Roma</placeName>; sopra di che si ingannano molto, percioché la torre di
+            Mecenate era nel <placeName ref="#Esquilin">Monte Esquilino</placeName> non molto
+            lontano dalle <objectName ref="#ThermesDiocletienRome">Terme di
+            Dioclitiano</objectName>. Sono stati alcuni altri che hanno detto che quivi furono le
+              <objectName>case dei Corneli</objectName>. Io per me credo che questo fusse un
+              <objectName cert="low" xml:id="TempleJupiterQuirinal">Tempio</objectName> dedicato a
+              <persName ref="#Jupiter">Giove</persName>: percioché ritrovandomi in <placeName
+              ref="#Rome">Roma</placeName> vidi cavare dove era il corpo del tempio et furno trovati
+            alcuni capitelli ionichi, i quali servivano alla parte di dentro del tempio et erano
+            quelli degli anguli delle loggie, perché la parte di mezo per mia opinione era scoperta.
+            Lo aspetto di questo tempio era il falso alato detto da <persName ref="#Vitruve"
+              >Vitruvio</persName> pseudodipteros. La maniera sua era di spesse colonne. Le colonne
+            dei portici di fuori erano di ordine corinthio. L'architrave, il fregio e la cornice
+            erano per la quarta parte dell'altezza delle colonne. L'architrave haveva il suo cimacio
+            di molto bella inventione. Il fregio nei lati era intagliato a fogliami, ma nella
+            fronte, la quale è ruinata, vi dovevano esser le lettere della inscrittione. La cornice
+            ha i modiglioni riquadrati et uno di essi viene al diritto del mezo della colonna. I
+            modiglioni, che sono nella cornice del frontespicio sono diritti a piombo, e così si
+            deono fare. Nella parte di dentro del tempio vi dovevano essere i portici, come io ho
+            disegnato. Intorno a questo tempio vi era un cortile ornato con colonne e statue, et
+            davanti vi erano i <objectName ref="#FontaineDesDioscuresRome">due cavalli</objectName>,
+            che si veggono nella via publica, da quali esso monte ha preso il nome di Monte Cavallo;
+            furno fatti l'uno da <persName ref="#Praxitele">Prasitele</persName> e l'altro da
+              <persName ref="#Phidias">Fidia</persName>. Vi erano scale commodissime, che
+            ascendevano al tempio e per mia opinione questo doveva essere il maggiore et più ornato
+            tempio che fusse in <placeName ref="#Rome">Roma</placeName>. Io ne ho fatto sei tavole. </p>
           <p xml:id="PAL_QLA_L4_L4C13_P2"><hi rend="capitals">NELLA</hi> Prima vi è la pianta di
             tutto l'edificio con la parte di dietro ove erano le scale, che salendo una sopra
             l'altra portavano nei cortili, che erano dai lati del tempio. L'alzato di questa maniera
@@ -6106,10 +6106,11 @@
         <div2 xml:id="L4C14" type="chapitre" n="14">
           <pb n="48"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f244/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL TEMPIO DELLA FORTUNA VIRILE</hi>. Cap. XIII.</head>
+          <head><hi rend="capitals">DEL <objectName ref="TemplePortunusRome">TEMPIO DELLA FORTUNA
+                VIRILE</objectName></hi>. Cap. XIII.</head>
           <p xml:id="PAL_QLA_L4_L4C14_P1"><figure type="lettrine"/><hi rend="capitals">Appresso</hi>
             il <objectName ref="#PontAemiliusRome">Ponte Senatorio</objectName>, hoggi detto di
-            santa maria, si vede quasi integro il <objectName ref="#TemplePortunusRome">Tempio che
+            Santa Maria, si vede quasi integro il <objectName ref="#TemplePortunusRome">Tempio che
               segue</objectName>, et è la <objectName ref="#EgliseSantaMariaEgiziacaRome">Chiesa di
               Santa Maria Egittiaca</objectName>. Non si sa certo come anticamente si dimandasse:
             alcuni dicono che egli era il tempio della fortuna virile, del quale si legge per cosa
@@ -6117,7 +6118,7 @@
               <objectName>statua</objectName> di legno indorata che vi era di <persName
               ref="#ServiusTullius">Servio Tullo</persName> fu trovata salva, e da nessuna parte
             guasta dal fuoco. Ma perché regolarmente i tempi alla fortuna si facevano ritondi,
-            alcuni altri hanno detto, che egli non era tenpio, ma la <objectName>Basilica di C.
+            alcuni altri hanno detto, che egli non era tenpio, ma la <objectName>Basilica di Caio
               Lucio</objectName>, fondando questa loro opinione in alcune lettere che vi sono state
             ritrovate; il che per mio giudicio non può essere, si perché questo edificio è piccolo
             et le basiliche erano edifici grandi necessariamente per la quantità delle persone, che
@@ -6379,7 +6380,9 @@
         <div2 xml:id="L4C18" type="chapitre" n="18">
           <pb n="64"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f260/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL TEMPIO DI BRAMANTE</hi>. Cap. XVII. </head>
+          <head><hi rend="capitals">DEL <objectName ref="#BramanteTempiettoSanPietroMontorioRome"
+                >TEMPIO</objectName> DI <persName ref="#Bramante">BRAMANTE</persName></hi>. Cap.
+            XVII. </head>
           <p xml:id="PAL_QLA_L4_L4C18_P1"><figure type="lettrine"/><hi rend="capitals">Poiché</hi>
             la grandezza dell'imperio romano cominciò a declinare per le continue inondationi de
             barbari, l'architettura, sì come all'hora avenne ancho di tutte l'altre arti, e scienze,
@@ -6395,28 +6398,29 @@
             et osservatore degli edifici antichi fece bellissime fabriche in <placeName ref="#Rome"
               >Roma</placeName>; e dietro a lui seguirono <persName ref="#MichelAnge">Michelangelo
               Buonarruoti</persName>, <persName ref="#JacopoSansovino">Iacopo Sansovino</persName>,
-            baldassar da <placeName ref="#Sienne">Siena</placeName>, <persName
-              ref="#AntonioDaSangalloIlGiovane">Antonio da San Gallo</persName>, <persName>Michel da
-              San Michele</persName>, <persName ref="#SebastianoSerlio">Sebastiano
-            Serlio</persName>, <persName ref="#GiorgioVasari">Georgio Vasari</persName>, <persName
-              ref="#JacopoBarozziDaVignola">Iacopo Barozzio da Vignola</persName>, et il <persName
-              ref="#LeoneLeoni">Cavalier Lione</persName>; dei quali si vedono fabriche maravigliose
-            in <placeName ref="#Rome">Roma</placeName>, in <placeName ref="#Florence"
-              >Fiorenza</placeName>, in <placeName ref="#Venise">Venetia</placeName>, in <placeName
-              ref="#Milan">Milano</placeName>, et in altre città d'<placeName ref="#Italie"
-              >Italia</placeName>; oltra che il più di loro sono stati eccellentissimi pittori,
-            scultori e scrittori insieme; e di questi ne vive hoggi parte ancora, insieme con alcuni
-            altri, i quali per non esser più lungo hora non nomino. Con ciò sia adunque (per tornare
-            al proposito nostro) che <persName ref="#Bramante">Bramante</persName> sia stato il
-            primo a metter in luce la buona e bella architettura, che da gli antichi fino a quel
-            tempo era stata nascosa, mi è paruto con ragione doversi dar luogo fra le antiche alle
-            opere sue; e però ho posto in questo libro il seguente <objectName
-              ref="#BramanteTempiettoSanPietroMontorioRome">Tempio</objectName>, ordinato da lui
-            sopra il <placeName ref="#Janicule">Monte Ianiculo</placeName>: e perché fu fatto in
-            commemoratione di <persName ref="#SaintPierre">San Pietro Apostolo</persName>, il quale
-            si dice che quivi fu crocifisso, si nomina san Pietro Montorio. Questo tempio è di opera
-            dorica così di dentro, come di fuori. Le colonne sono di granito, le base, et i
-            capitelli di marmo, il rimanente tutto è di pietra tiburtina. Io ne ho fatto due tavole. </p>
+              <persName>Baldassar</persName> da <placeName ref="#Sienne">Siena</placeName>,
+              <persName ref="#AntonioDaSangalloIlGiovane">Antonio da San Gallo</persName>,
+              <persName>Michel da San Michele</persName>, <persName ref="#SebastianoSerlio"
+              >Sebastiano Serlio</persName>, <persName ref="#GiorgioVasari">Georgio
+              Vasari</persName>, <persName ref="#JacopoBarozziDaVignola">Iacopo Barozzio da
+              Vignola</persName>, et il <persName ref="#LeoneLeoni">Cavalier Lione</persName>; dei
+            quali si vedono fabriche maravigliose in <placeName ref="#Rome">Roma</placeName>, in
+              <placeName ref="#Florence">Fiorenza</placeName>, in <placeName ref="#Venise"
+              >Venetia</placeName>, in <placeName ref="#Milan">Milano</placeName>, et in altre città
+              d'<placeName ref="#Italie">Italia</placeName>; oltra che il più di loro sono stati
+            eccellentissimi pittori, scultori e scrittori insieme; e di questi ne vive hoggi parte
+            ancora, insieme con alcuni altri, i quali per non esser più lungo hora non nomino. Con
+            ciò sia adunque (per tornare al proposito nostro) che <persName ref="#Bramante"
+              >Bramante</persName> sia stato il primo a metter in luce la buona e bella
+            architettura, che da gli antichi fino a quel tempo era stata nascosa, mi è paruto con
+            ragione doversi dar luogo fra le antiche alle opere sue; e però ho posto in questo libro
+            il seguente <objectName ref="#BramanteTempiettoSanPietroMontorioRome"
+              >Tempio</objectName>, ordinato da lui sopra il <placeName ref="#Janicule">Monte
+              Ianiculo</placeName>: e perché fu fatto in commemoratione di <persName
+              ref="#SaintPierre">San Pietro Apostolo</persName>, il quale si dice che quivi fu
+            crocifisso, si nomina san Pietro Montorio. Questo tempio è di opera dorica così di
+            dentro, come di fuori. Le colonne sono di granito, le base, et i capitelli di marmo, il
+            rimanente tutto è di pietra tiburtina. Io ne ho fatto due tavole. </p>
           <p xml:id="PAL_QLA_L4_L4C18_P2"><hi rend="capitals">NELLA</hi> Prima vi è la pianta.</p>
           <p xml:id="PAL_QLA_L4_L4C18_P3">Nella seconda vi è l'alzato della parte di fuori, et di
             quella di dentro. </p>
@@ -6442,22 +6446,22 @@
             havendo per tradimento preso il <placeName ref="#Capitole">Campidoglio</placeName> et la
             rocca, quasi vittoriosi si erano inviati verso il palazzo. Altri sono stati, che hanno
             detto che queste colonne insieme con quelle, che sono sotto il <placeName
-              ref="#Capitole">Campidoglio</placeName>, erano di un ponte, che fece far <persName
-              ref="#Caligula">Caligula</persName> per passare dal <placeName ref="#MontPalatin"
-              >Palatino</placeName> al <placeName ref="#Capitole">Campidoglio</placeName>: la quale
-            opinione si conosce essere in tutto lontana dalla verità, perché per gli ornamenti si
-            vede che queste colonne erano di due diversi edifici et perché il ponte che fece far
-              <persName ref="#Caligula">Caligula</persName> era di legno, et passava a traverso il
-            foro romano. Ma per tornare al proposito nostro, fussero queste colonne di qual tempio
-            si voglia, io non ho veduto opera alcuna meglio e più delicatamente lavorata; tutti i
-            membri hanno bellissima forma et sono benissimo intesi. Io credo che l'aspetto di questo
-            tempio fusse il peripteros, cioè alato a torno, et la maniera la picnostilos. Haveva
-            otto colonne nelle fronti et quindeci nei lati, annoverandoui quelle degli angoli. Le
-            base sono composte dell'attica et della ionica. I capitelli sono degni di consideratione
-            per la bella inventione degli intagli fatti nell'abaco. L'architrave, il fregio e la
-            cornice sono per la quarta parte della lunghezza delle colonne. La cornice sola è alta
-            poco manco dell'architrave et fregio insieme, cosa che in altri tempi non ho veduto. Di
-            questo tempio ho fatto tre tavole. </p>
+              ref="#Capitole">Campidoglio</placeName>, erano di un <objectName>ponte</objectName>,
+            che fece far <persName ref="#Caligula">Caligula</persName> per passare dal <placeName
+              ref="#MontPalatin">Palatino</placeName> al <placeName ref="#Capitole"
+              >Campidoglio</placeName>: la quale opinione si conosce essere in tutto lontana dalla
+            verità, perché per gli ornamenti si vede che queste colonne erano di due diversi edifici
+            et perché il ponte che fece far <persName ref="#Caligula">Caligula</persName> era di
+            legno, et passava a traverso il foro romano. Ma per tornare al proposito nostro, fussero
+            queste colonne di qual tempio si voglia, io non ho veduto opera alcuna meglio e più
+            delicatamente lavorata; tutti i membri hanno bellissima forma et sono benissimo intesi.
+            Io credo che l'aspetto di questo tempio fusse il peripteros, cioè alato a torno, et la
+            maniera la picnostilos. Haveva otto colonne nelle fronti et quindeci nei lati,
+            annoverandoui quelle degli angoli. Le base sono composte dell'attica et della ionica. I
+            capitelli sono degni di consideratione per la bella inventione degli intagli fatti
+            nell'abaco. L'architrave, il fregio e la cornice sono per la quarta parte della
+            lunghezza delle colonne. La cornice sola è alta poco manco dell'architrave et fregio
+            insieme, cosa che in altri tempi non ho veduto. Di questo tempio ho fatto tre tavole. </p>
           <p xml:id="PAL_QLA_L4_L4C19_P2"><hi rend="capitals">NELLA</hi> Prima vi è l'alzato della
             facciata.</p>
           <p xml:id="PAL_QLA_L4_L4C19_P3">Nella seconda vi è disegnata la pianta.</p>
@@ -6486,7 +6490,7 @@
               veggono</hi> alle radici del <placeName ref="#Capitole">Campidoglio</placeName> alcuni
             vestigi del seguente <objectName cert="low" xml:id="TempleJupiterTonnant"
               >Tempio</objectName>, il quale dicono alcuni che era di <persName ref="#Jupiter"
-              >Giove</persName> tonante, et che fu edificato da <persName ref="#Auguste"
+              >Giove</persName> Tonante, et che fu edificato da <persName ref="#Auguste"
               >Augusto</persName> per il pericolo che egli passò quando nella guerra cantabrica in
             un viaggio che egli faceva di notte, fu la lettiga dove egli era dentro, percossa da una
             saetta, dalla quale fu morto un servo che vi era avanti, senza far punto di offesa alla
@@ -6496,29 +6500,29 @@
             le opere si facevano più sode, come si vede nel portico di <objectName
               ref="#PantheonRome">Santa Maria Ritonda</objectName> edificato da <persName
               ref="#MarcusVipsaniusAgrippa">Marco Agrippa</persName>, che è molto semplice, et in
-            altri edifici ancora. Vogliono alcuni che le colonne che sono quivi, fossero del ponte,
-            che fece fare <persName ref="#Caligula">Caligula</persName>, la quale opinione ho
-            mostrato qui appresso come è del tutto falsa. Lo aspetto di questo tempio era quello che
-            si dice dipteros, cioè alato doppio, è ben vero che nella parte verso il <placeName
-              ref="#Capitole">Campidoglio</placeName> non vi era portico. Ma per quello, che ho
-            osseruato in altri edifici fabricati vicino ai monti, mi do a credere che in questa
-            parte egli fusse fatto come dimostra la pianta; cioè che egli havesse un muro
-            grossissimo, il quale chiudesse la cella et i portici, et lasciatovi alquanto di spacio
-            un altro muro con contraforti, che entrassero nel monte. Percioché in tai casi facevano
-            gli antichi il primo muro molto grosso, accioché l'humidità non penetrasse nella parte
-            di dentro dell'edificio et facevano l'altro muro con contraforti, accioché fusse atto a
-            reggere il continuo carico del monte; e lasciavano il detto spacio tra l'uno e l'altro
-            dei detti muri; perché le acque, che dal monte scendessero ivi raunate havessero libero
-            il corso loro et in tal modo non facessero alcun danno alla fabrica. La maniera di
-            questo tempio era la picnostilos. Lo architrave et il fregio nella fronte erano ad un
-            piano, acciò potesse capire l'intaglio dell'inscrittione et ancora vi si ueggono alcune
-            lettere. L'ovolo della cornice sopra il fregio è diverso da quanti io ne habbia ancora
-            veduti, et questa varietà, essendovi in questa cornice due mani di ovoli, è fatta molto
-            giudiciosamente. I modiglioni di questa cornice sono così disposti che al diritto delle
-            colonne viene un campo et non un modiglione, come ancho in alcune altre cornici: tutto
-            che regolarmente si debba fare, che al diritto del mezo delle colonne venga un
-            modiglione. e perché per li disegni dei passati tempi si comprendono i diritti ancho di
-            questo; io ne ho fatto solo due tavole. </p>
+            altri edifici ancora. Vogliono alcuni che le colonne che sono quivi, fossero del
+              <objectName>ponte</objectName>, che fece fare <persName ref="#Caligula"
+              >Caligula</persName>, la quale opinione ho mostrato qui appresso come è del tutto
+            falsa. Lo aspetto di questo tempio era quello che si dice dipteros, cioè alato doppio, è
+            ben vero che nella parte verso il <placeName ref="#Capitole">Campidoglio</placeName> non
+            vi era portico. Ma per quello, che ho osseruato in altri edifici fabricati vicino ai
+            monti, mi do a credere che in questa parte egli fusse fatto come dimostra la pianta;
+            cioè che egli havesse un muro grossissimo, il quale chiudesse la cella et i portici, et
+            lasciatovi alquanto di spacio un altro muro con contraforti, che entrassero nel monte.
+            Percioché in tai casi facevano gli antichi il primo muro molto grosso, accioché
+            l'humidità non penetrasse nella parte di dentro dell'edificio et facevano l'altro muro
+            con contraforti, accioché fusse atto a reggere il continuo carico del monte; e
+            lasciavano il detto spacio tra l'uno e l'altro dei detti muri; perché le acque, che dal
+            monte scendessero ivi raunate havessero libero il corso loro et in tal modo non
+            facessero alcun danno alla fabrica. La maniera di questo tempio era la picnostilos. Lo
+            architrave et il fregio nella fronte erano ad un piano, acciò potesse capire l'intaglio
+            dell'inscrittione et ancora vi si ueggono alcune lettere. L'ovolo della cornice sopra il
+            fregio è diverso da quanti io ne habbia ancora veduti, et questa varietà, essendovi in
+            questa cornice due mani di ovoli, è fatta molto giudiciosamente. I modiglioni di questa
+            cornice sono così disposti che al diritto delle colonne viene un campo et non un
+            modiglione, come ancho in alcune altre cornici: tutto che regolarmente si debba fare,
+            che al diritto del mezo delle colonne venga un modiglione. e perché per li disegni dei
+            passati tempi si comprendono i diritti ancho di questo; io ne ho fatto solo due tavole. </p>
           <p xml:id="PAL_QLA_L4_L4C20_P2"><hi rend="capitals">NELLA</hi> Prima vi è la pianta.</p>
           <p>
             <list rend="numbered">
@@ -6546,7 +6550,8 @@
         <div2 xml:id="L4C21" type="chapitre" n="21">
           <pb n="73"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f269/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL PANTHEON HOGGI DETTO LA RITONDA</hi>. Cap. XX. </head>
+          <head><hi rend="capitals">DEL <objectName ref="#PantheonRome">PANTHEON</objectName> HOGGI
+              DETTO LA RITONDA</hi>. Cap. XX. </head>
           <p xml:id="PAL_QLA_L4_L4C21_P1"><figure type="lettrine"/>Tra tutti i tempi, che si veggono
             in <placeName ref="#Rome">Roma</placeName> niuno è più celebre del <objectName
               ref="#PantheonRome">Pantheon</objectName> hoggi detto la ritonda, ne che sia rimaso
@@ -6554,7 +6559,8 @@
             spogliato di statue et d'altri ornamenti. Egli fu edificato secondo la opinione di
             alcuni da <persName ref="#MarcusVipsaniusAgrippa">Marco Agrippa</persName> circa
               all'<date when="14">anno di Christo <choice>
-                <sic>XIIII</sic><corr>XIV</corr>
+                <sic>XIIII</sic>
+                <corr>XIV</corr>
               </choice></date>. ma io credo che il corpo del tempio fusse fatto al tempo della
             republica, e che <persName ref="#MarcusVipsaniusAgrippa">Marco Agrippa</persName> vi
             aggiungesse solo il portico, il che si comprende dalli due frontespici che sono nella
@@ -6711,8 +6717,7 @@
           <pb n="85"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f281/full/full/0/native.jpg"/>
           <head><hi rend="capitals">DEI DISEGNI DI ALCUNI TEMPI, CHE SONO FUORI DI ROMA</hi>, e per
-              <placeName ref="#Italie">Italia</placeName> e prima del Tempio di <persName
-              ref="#Bacchus">Bacco</persName>. Cap. XXI. </head>
+              <placeName ref="#Italie">Italia</placeName> e prima del Tempio di Bacco. Cap. XXI. </head>
           <p xml:id="PAL_QLA_L4_L4C22_P1"><figure type="lettrine"/><hi rend="capitals">Fuori</hi>
             della <objectName ref="#PorteViminaleRome">Porta hoggi detta di Santa
               Agnesa</objectName>, e dagli antichi chiamata viminale dal nome del <placeName
@@ -6720,11 +6725,11 @@
               cert="low" xml:id="TempleDeBacchusRome">tempio</objectName> che segue, il quale è
             dedicato a santa agnesa. Io credo che egli fusse una sepultura, percioché vi si è
             trovato un cassone grandissimo di porfido intagliato molto bene di viti e di fanciulli
-            che togliono dell'uva, il che ha fatto creder ad alcuni che ei fusse il tempio di bacco;
-            e perché questa è la commune opinione, et hora serve per chiesa, io l'ho posto infra i
-            tempi. Avanti il suo portico si veggono i vestigi di un cortile, in forma ovata, il qual
-            credo che fusse ornato di colonne, et negli intercolunni fussero nicchi, nei quali
-            doveano essere le sue statue.</p>
+            che togliono dell'uva, il che ha fatto creder ad alcuni che ei fusse il tempio di
+              <persName ref="#Bacchus">Bacco</persName>; e perché questa è la commune opinione, et
+            hora serve per chiesa, io l'ho posto infra i tempi. Avanti il suo portico si veggono i
+            vestigi di un cortile, in forma ovata, il qual credo che fusse ornato di colonne, et
+            negli intercolunni fussero nicchi, nei quali doveano essere le sue statue.</p>
           <figure type="plan"/>
           <pb n="86"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f282/full/full/0/native.jpg"/>
@@ -6764,11 +6769,12 @@
               Sebastiano</objectName> sopra la <objectName ref="#ViaAppiaRome">via
               Appia</objectName>. Cap. XXII. </head>
           <p xml:id="PAL_QLA_L4_L4C23_P1"><figure type="lettrine"/><hi rend="capitals">Fuori</hi>
-            della <objectName ref="#PortaSanSebastianoRome">Porta a Santo Sebastiano</objectName>,
-            la quale anticamente fu detta appia dalla famosissima <objectName ref="#ViaAppiaRome"
-              >via</objectName> con mirabile arte, e spesa fatta da <persName
-              ref="#AppiusClaudiusCaecus">Appio Claudio</persName>, si veggono i vestigi del
-              <objectName ref="#MausoleeMaxenceRome">seguente edificio</objectName> vicino a detta
+            della <objectName ref="#PortaSanSebastianoRome">Porta</objectName> a <objectName
+              ref="#FlaminioPonzioBasiliqueSaintSebastienHorsLesMursRome">Santo
+              Sebastiano</objectName>, la quale anticamente fu detta Appia dalla famosissima
+              <objectName ref="#ViaAppiaRome">via</objectName> con mirabile arte, e spesa fatta da
+              <persName ref="#AppiusClaudiusCaecus">Appio Claudio</persName>, si veggono i vestigi
+            del <objectName ref="#MausoleeMaxenceRome">seguente edificio</objectName> vicino a detta
               <objectName ref="#FlaminioPonzioBasiliqueSaintSebastienHorsLesMursRome">Chiesa di San
               Sebastiano</objectName>. Per quello che si può comprendere egli era tutto di pietra
             cotta. Delle loggie che sono intorno il cortile è una parte in piedi. La entrata in
@@ -6798,7 +6804,8 @@
         <div2 xml:id="L4C24" type="chapitre" n="24">
           <pb n="90"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f286/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DEL TEMPIO DI VESTA</hi>. Cap. XXIII.</head>
+          <head><hi rend="capitals">DEL <objectName ref="#TempleVestaTivoli">TEMPIO DI
+                VESTA</objectName></hi>. Cap. XXIII.</head>
           <p xml:id="PAL_QLA_L4_L4C24_P1"><figure type="lettrine"/><hi rend="capitals">A Tivoli</hi>
             lunge da <placeName ref="#Rome">Roma</placeName> sedici miglia sopra la caduta del fiume
             Aniene, hoggi detto Teverone, si vede il seguente <objectName ref="#TempleVestaTivoli"
@@ -6866,28 +6873,28 @@
               <corr>XXIV</corr>
             </choice>. </head>
           <p xml:id="PAL_QLA_L4_L4C25_P1"><figure type="lettrine"/><hi rend="capitals">In
-              Napoli</hi> in una bellissima parte della città infra la piazza del castello et la
-            vicaria si vede il portico di un <objectName ref="#TempleDesDioscuresNaples"
-              >Tempio</objectName> edificato e consecrato a <persName ref="#Castor"
-              >Castore</persName> e <persName ref="#Pollux">Polluce</persName> da <persName>Tiberio
-              Giulio Tarso</persName> et da <persName>Pelagon</persName> liberto di <persName
-              ref="#Auguste">Augusto</persName>, come pare nella sua inscrittione fatta con queste
-            lettere greche.</p>
+              Napoli</hi> in una bellissima parte della città infra la <objectName>Piazza del
+              Castello</objectName> et la <objectName>Vicaria</objectName> si vede il portico di un
+              <objectName ref="#TempleDesDioscuresNaples">Tempio</objectName> edificato e consecrato
+            a <persName ref="#Castor">Castore</persName> e <persName ref="#Pollux"
+              >Polluce</persName> da <persName>Tiberio Giulio Tarso</persName> et da
+              <persName>Pelagon</persName> liberto di <persName ref="#Auguste">Augusto</persName>,
+            come pare nella sua inscrittione fatta con queste lettere greche.</p>
           <p xml:id="PAL_QLA_L4_L4C25_P2">
-            <hi rend="capitals"> ΤΙΒΕΡΙΟΣ ΙΟΥΛΙΟΣ ΤΑΡΣΟΣ ΔΙΟΣ ΚΟΥΡΟΙΣ ΚΑΙ ΤΕΙ ΠΟΛΕΙ ΤΟΝ ΝΑΟΝ ΚΑΙ ΤΑ
-              ΕΝ ΤΟΙ ΝΑΟΙ </hi>
+            <foreign xml:lang="gre"><hi rend="capitals"> ΤΙΒΕΡΙΟΣ ΙΟΥΛΙΟΣ ΤΑΡΣΟΣ ΔΙΟΣ ΚΟΥΡΟΙΣ ΚΑΙ
+                ΤΕΙ ΠΟΛΕΙ ΤΟΝ ΝΑΟΝ ΚΑΙ ΤΑ ΕΝ ΤΟΙ ΝΑΟΙ </hi></foreign>
           </p>
           <p xml:id="PAL_QLA_L4_L4C25_P3">
-            <hi rend="capitals">ΠΕΛΑΓΟΝ ΣΕΒΑΣΤΟΥ ΑΠΕΛΕΥΘΕΡΟΣ ΚΑΙ ΕΠΙΤΡΟΠΟΣ ΣΥΝΤΕΛΕΣΑΣ ΕΚ ΤΟΝ ΙΔΙΟΝ
-              ΚΑΘΙΕΡΟΣΕΝ· cioè,</hi>
+            <foreign xml:lang="gre"><hi rend="capitals">ΠΕΛΑΓΟΝ ΣΕΒΑΣΤΟΥ ΑΠΕΛΕΥΘΕΡΟΣ ΚΑΙ ΕΠΙΤΡΟΠΟΣ
+                ΣΥΝΤΕΛΕΣΑΣ ΕΚ ΤΟΝ ΙΔΙΟΝ ΚΑΘΙΕΡΟΣΕΝ· cioè,</hi></foreign>
           </p>
           <p xml:id="PAL_QLA_L4_L4C25_P4">
-            <hi rend="capitals"> TIBERIVS IVLIVS TARSVS IOVIS FILIIS, ET VRBI, TEMPLVM, ET QUAE IN
-              TEMPLO. </hi>
+            <foreign xml:lang="lat"><hi rend="capitals"> TIBERIVS IVLIVS TARSVS IOVIS FILIIS, ET
+                VRBI, TEMPLVM, ET QUAE IN TEMPLO. </hi></foreign>
           </p>
           <p xml:id="PAL_QLA_L4_L4C25_P5">
-            <hi rend="capitals"> PELAGON AVGVSTI LIBERTVS ET PROCVRATOR PERFICIENS EX PROPRIIS
-              CONSECRAVIT. </hi>
+            <foreign xml:lang="lat"><hi rend="capitals"> PELAGON AVGVSTI LIBERTVS ET PROCVRATOR
+                PERFICIENS EX PROPRIIS CONSECRAVIT. </hi></foreign>
           </p>
           <p xml:id="PAL_QLA_L4_L4C25_P6">Le quali significano, che <persName>Tiberio Giulio
               Tarso</persName> cominciò a fabricar questo tempio e quelle cose che vi sono dentro ai
@@ -7061,7 +7068,8 @@
             sporto et così non occupasse le lettere, che sono nel fregio nella fronte, le quali sono
             queste</p>
           <p xml:id="PAL_QLA_L4_L4C28_P2">
-            <hi rend="capitals"> ROMAE ET AVGVSTO CAESARIS INVI. F. PAT. PATRIAE. </hi>
+            <foreign xml:lang="lat"><hi rend="capitals"> ROMAE ET AVGVSTO CAESARIS INVI. F. PAT.
+                PATRIAE. </hi></foreign>
           </p>
           <p xml:id="PAL_QLA_L4_L4C28_P3">Et i fogliami fatti nel detto fregio intorno le altre
             parti del tempio. La cornice ha pochi membri et è lavorata con gli intagli soliti. Gli
@@ -7137,17 +7145,18 @@
             capitelli siano a foglie di olivo, essi non di meno sono intagliati a foglie di rovere.
             Sopra la gola diritta invece di orlo vi è l'ovolo intagliato, il che si vede in rare
             cornici. Il frontespicio è fatto a punto come ne insegna <persName ref="#Vitruve"
-              >Vitruvio</persName> al luogo sopradetto. Perché delle nove parti della lunghezza
-            della cornice una ne è messa in altezza del frontespicio sotto la sua cornice. Le erte o
-            pilastrate della porta sono grosse in fronte per la sesta parte della larghezza della
-            luce. Ha questa porta molto begli ornamenti e molto bene intagliati. Sopra la sua
-            cornice al diritto delle pilastrate vi sono due pezzi di pietra lavorati a guisa di
-            architravi, i quali avanzano fuori di detta cornice et in ciascuno di loro è un buco
-            quadro largo per ogni verso dieci oncie e meza, nei quali credo che ponessero alcune
-            travi, le quali arrivassero fino in terra et vi fusse fatta una porta posticcia da poter
-            levare e porre, la quale dovea esser fatta a gelosia, acciò il popolo stando di fuori
-            potesse vedere quello che si faceva nel tempio senza dare impedimento ai sacerdoti. Sono
-            di questo tempio sei tavole. </p>
+              >Vitruvio</persName> al <bibl key="vitruveArchitectura" ref="Livre III">luogo
+              sopradetto</bibl>. Perché delle nove parti della lunghezza della cornice una ne è
+            messa in altezza del frontespicio sotto la sua cornice. Le erte o pilastrate della porta
+            sono grosse in fronte per la sesta parte della larghezza della luce. Ha questa porta
+            molto begli ornamenti e molto bene intagliati. Sopra la sua cornice al diritto delle
+            pilastrate vi sono due pezzi di pietra lavorati a guisa di architravi, i quali avanzano
+            fuori di detta cornice et in ciascuno di loro è un buco quadro largo per ogni verso
+            dieci oncie e meza, nei quali credo che ponessero alcune travi, le quali arrivassero
+            fino in terra et vi fusse fatta una porta posticcia da poter levare e porre, la quale
+            dovea esser fatta a gelosia, acciò il popolo stando di fuori potesse vedere quello che
+            si faceva nel tempio senza dare impedimento ai sacerdoti. Sono di questo tempio sei
+            tavole. </p>
           <pb n="112"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f308/full/full/0/native.jpg"/>
           <figure type="plan" place="left"/>
@@ -7193,7 +7202,7 @@
         <div2 xml:id="L4C30" type="chapitre" n="30">
           <pb n="118"
             facs="https://gallica.bnf.fr/iiif/ark:/12148/bpt6k322764c/f314/full/full/0/native.jpg"/>
-          <head><hi rend="capitals">DELL'ALTRO TEMPIO DI NIMES</hi>. Cap. <reg>XXIX</reg>. </head>
+          <head><hi rend="capitals">DELL'ALTRO <objectName ref="#TempleDeDianeNimes">TEMPIO DI NIMES</objectName></hi>. Cap. <reg>XXIX</reg>. </head>
           <p xml:id="PAL_QLA_L4_L4C30_P1"><figure type="lettrine"/><hi rend="capitals">I
               disegni</hi>, che seguono sono dell'altro <objectName ref="#TempleDeDianeNimes">tempio
               di Nimes</objectName>, il quale dicono quelli della città che era il tempio di
@@ -7360,7 +7369,7 @@
               xml:id="TempleDeNeptuneRome">Tempio</objectName> che segue: le cui fondamenta furno
             scoperte cavandosi per fabricar una casa et vi fu ritrovato anco una quantità
             grandissima di marmi lavorati tutti eccellentemente. Non si sa da chi egli fosse
-            edificato, né a qual <persName ref="#Dieu">Dio</persName> fosse consegrato: ma perché
+            edificato, né a qual Dio fosse consegrato: ma perché
             nei fragmenti della gola diritta della sua cornice si vedono dei delfini intagliati et
             in alcuni luoghi tra l'un delfino e l'altro vi sono dei tridenti; mi dò a creder che
             egli fosse dedicato a <persName ref="#Neptune">Nettuno</persName>. L'aspetto suo era
