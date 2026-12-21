@@ -4,7 +4,8 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title xml:lang="fra">Règles des cinq ordres d'architecture de Vignolle . Reveuee, augmentées et réduites de grand en petit par Le Muet</title>
+        <title xml:lang="fra">Règles des cinq ordres d'architecture de Vignolle . Reveuee,
+          augmentées et réduites de grand en petit par Le Muet</title>
         <respStmt>
           <name>Emma Bondoerffer</name>
           <resp>Structuration</resp>
@@ -22,14 +23,17 @@
         <pubPlace>Paris</pubPlace>
         <date when="2028">2028</date>
         <availability>
-          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">ArTerm Corpora © 2028 by ArTerm ANR is licensed under CC BY-NC-SA 4.0.</licence>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">ArTerm Corpora © 2028
+            by ArTerm ANR is licensed under CC BY-NC-SA 4.0.</licence>
         </availability>
       </publicationStmt>
       <sourceDesc>
         <bibl source="https://architectura.univ-tours.fr/livres-notice/ensba_les0916/">
-          <author>Jacopo Vignola, Barozzi da<idno type="ISNI">https://isni.org/isni/0000000121341099</idno>
+          <author>Jacopo Vignola, Barozzi da<idno type="ISNI"
+              >https://isni.org/isni/0000000121341099</idno>
           </author>
-          <title xml:lang="fra">Règles des cinq ordres d'architecture de Vignolle . Reveuee, augmentées et réduites de grand en petit par Le Muet</title>
+          <title xml:lang="fra">Règles des cinq ordres d'architecture de Vignolle . Reveuee,
+            augmentées et réduites de grand en petit par Le Muet</title>
           <publisher>Melchior Tavernier</publisher>
           <pubPlace>Paris</pubPlace>
           <date when="1632">1632</date>
@@ -42,17 +46,24 @@
     </fileDesc>
     <encodingDesc>
       <projectDesc>
-        <p>Le projet ArTerm propose l'édition numérique d'un corpus franco-italien de textes de la littérature artistique (XVIe-XVIIe s.), afin d'examiner les phénomènes de traduction des théories des arts d'une langue à l'autre et des transferts linguistiques du lexique esthétique et technique, à l'aide d'un Glossaire franco-italien du patrimoine artistique.</p>
+        <p>Le projet ArTerm propose l'édition numérique d'un corpus franco-italien de textes de la
+          littérature artistique (XVIe-XVIIe s.), afin d'examiner les phénomènes de traduction des
+          théories des arts d'une langue à l'autre et des transferts linguistiques du lexique
+          esthétique et technique, à l'aide d'un Glossaire franco-italien du patrimoine
+          artistique.</p>
       </projectDesc>
       <editorialDecl>
         <correction status="low" method="silent">
           <p>édition synthétique</p>
         </correction>
         <normalization method="silent">
-          <p>Les ambiguïtés entre i, j, u, v ont été corrigées automatiquement ; les espaces autour des ponctuations et accentuations ont été normalisées en suivant les règles de typographies du 20è siècle.</p>
+          <p>Les ambiguïtés entre i, j, u, v ont été corrigées automatiquement ; les espaces autour
+            des ponctuations et accentuations ont été normalisées en suivant les règles de
+            typographies du 20è siècle.</p>
         </normalization>
         <segmentation>
-          <p>Les paragraphes sont indiqués dans des balises p, enfant de balises div/div1/div2/div3/div4.</p>
+          <p>Les paragraphes sont indiqués dans des balises p, enfant de balises
+            div/div1/div2/div3/div4.</p>
         </segmentation>
         <hyphenation eol="none"/>
         <stdVals>
@@ -71,48 +82,103 @@
         <pb n="13"/>
         <figure type="ornement"/>
         <figure type="ornement"/>
-        <titlePart>REGLES DES CINQ ORDRES D'ARCHITECTVRE DE <persName ref="#JacopoBarozziDaVignola">VIGNOLLE</persName> Reveues Augmentees et Reduites de Grand en petit par le <persName>Muet</persName> A PARIS, Chez <persName>Melchior Tavernier</persName>, Graveur et Imprimeur du Roy pour les Tailles douces, demeurant en l'isle du Pallais sur le quay qui regarde la Megisserie REIGLES DES CINQ ORDRES D'ARCHITECTVRE DE <persName ref="#JacopoBarozziDaVignola">VIGNOLLE</persName> Reveues Augmentees et Reduites de Grand en Petit. Avec Privilege du Roy 1632</titlePart>
+        <titlePart>REGLES DES CINQ ORDRES D'ARCHITECTVRE DE <persName ref="#JacopoBarozziDaVignola"
+            >VIGNOLLE</persName> Reveues Augmentees et Reduites de Grand en petit par le
+            <persName>Muet</persName> A PARIS, Chez <persName>Melchior Tavernier</persName>, Graveur
+          et Imprimeur du Roy pour les Tailles douces, demeurant en l'isle du Pallais sur le quay
+          qui regarde la Megisserie REIGLES DES CINQ ORDRES D'ARCHITECTVRE DE <persName
+            ref="#JacopoBarozziDaVignola">VIGNOLLE</persName> Reveues Augmentees et Reduites de
+          Grand en Petit. Avec Privilege du Roy 1632</titlePart>
       </titlePage>
       <pb n="14"/>
       <titlePage>
         <pb n="15"/>
-        <titlePart>Par le <persName>Muet</persName>. Avec Privilege du Roy. 1631. A Paris, Chez <persName>Melchior Tavernier</persName>, Graveur et Imprimeur du Roy, pour les Tailles douces.</titlePart>
+        <titlePart>Par le <persName>Muet</persName>. Avec Privilege du Roy. 1631. A Paris, Chez
+            <persName>Melchior Tavernier</persName>, Graveur et Imprimeur du Roy, pour les Tailles
+          douces.</titlePart>
       </titlePage>
-        <pb n="16"/>
-        <div type="avis">
-          <head>Advis au Lecteur.</head>
-          <p xml:id="VIG_RDCOTLM_L1_P1">Avant que passer oultre, j'ay jugé qu'il estoit a propos pour les moins intelligents en ceste science, donner a entendre que c'est que module, qui n'est autre chose, qu'une mesure de la longueur du semy diamettre de la coulomne que voulez construire. Exemple soit le diamettre de la Coulomne A de 18. 16. ou 12. poulces ou quelques autres nombres, son semy diamettre sera de 9. 8. ou 6. lequel semy diamettre s'appellera module, qui sera party en 12 parties esgalles, desquelles on usera pour proportionner toutes les parties de ladite coulomne. Or il est a notter que ceste particion du module en 12 parties esgalles ne ce pratique qu'ez ordres Toscan, et Dorique, et que pour les autres ordres, il se divise en 18. parties esgalles.</p>
-        </div>
-        <pb n="17"/>
-        <div type="dedicace">
-          <head>A <persName>Monseigneur de la Vrilliere</persName> Secretaire d'Estat.</head>
-          <p xml:id="VIG_RDCOTLM_L1_P2">Monseigneur, Puisque vous appuyastes le desir que j'eus de travailler a cet ouvrage lors que je pris la hardiesse de vous le communiquer, vous luy devez ce me semble l'honneur de vostre protection, a ceste heure que je luy fais voir la lumiere, c'est le seul moyen dont je me suis advisé pour le rendre recommandable; car d'autant qu'on scait bien que vous n'estes le plus curieux de tous les hommes, qu'a cause de la connoissance particuliere que vous avez des belles choses, quand on verra vostre nom au frontispice de ces desseins, on en fera sans doute un jugement favorable. Je n'en oserois dire davantage a celuy qui connoit les defauts et les perfections de toutes choses, et qui pourtant ne concevra jamais combien parfaitement je suis, Monseigneur, Son treshumble et tresobeissant serviteur, <persName>le Muet</persName>.</p>
-        </div>
+      <pb n="16"/>
+      <div type="avis">
+        <head>Advis au Lecteur.</head>
+        <p xml:id="VIG_RDCOTLM_L1_P1">Avant que passer oultre, j'ay jugé qu'il estoit a propos pour
+          les moins intelligents en ceste science, donner a entendre que c'est que module, qui n'est
+          autre chose, qu'une mesure de la longueur du semy diamettre de la coulomne que voulez
+          construire. Exemple soit le diamettre de la Coulomne A de 18. 16. ou 12. poulces ou
+          quelques autres nombres, son semy diamettre sera de 9. 8. ou 6. lequel semy diamettre
+          s'appellera module, qui sera party en 12 parties esgalles, desquelles on usera pour
+          proportionner toutes les parties de ladite coulomne. Or il est a notter que ceste
+          particion du module en 12 parties esgalles ne ce pratique qu'ez ordres Toscan, et Dorique,
+          et que pour les autres ordres, il se divise en 18. parties esgalles.</p>
+      </div>
+      <pb n="17"/>
+      <div type="dedicace">
+        <head>A <persName>Monseigneur de la Vrilliere</persName> Secretaire d'Estat.</head>
+        <p xml:id="VIG_RDCOTLM_L1_P2">Monseigneur, Puisque vous appuyastes le desir que j'eus de
+          travailler a cet ouvrage lors que je pris la hardiesse de vous le communiquer, vous luy
+          devez ce me semble l'honneur de vostre protection, a ceste heure que je luy fais voir la
+          lumiere, c'est le seul moyen dont je me suis advisé pour le rendre recommandable; car
+          d'autant qu'on scait bien que vous n'estes le plus curieux de tous les hommes, qu'a cause
+          de la connoissance particuliere que vous avez des belles choses, quand on verra vostre nom
+          au frontispice de ces desseins, on en fera sans doute un jugement favorable. Je n'en
+          oserois dire davantage a celuy qui connoit les defauts et les perfections de toutes
+          choses, et qui pourtant ne concevra jamais combien parfaitement je suis, Monseigneur, Son
+          treshumble et tresobeissant serviteur, <persName>le Muet</persName>.</p>
+      </div>
     </front>
     <body>
       <div1 xml:id="L2" type="livre" n="2">
         <pb n="18"/>
-        <p xml:id="VIG_RDCOTLM_L2_P1">N'Ayant trouvé entre les Antiquitez de <placeName ref="#Rome">Rome</placeName> aucun ornement Toscane, du quel j'aye peu former une reigle, comme j'ay bien fait des autres quattre Ordres, Dorique, Jonique, Corinthien et Composé, je me suis servi de l'authorité de <persName ref="#Vitruve">Vitruve</persName>
-          <bibl key="EM2HUKAY" ref="Livre IV Chapitre VII">livre 4. chapit. 7.</bibl> ou il dit, que la Colonne Toscane doit avoir la hauteur de sept de ses propres grosseurs avec la base et le chapiteau, au reste de l'ornement asavoir l'architrave la frise et la liste ou Corniche il me semble chose convenable, qu'on y garde la reigle que j'ay trouvé es autres ordres, c'est a savoir, que l'Architrave, la frise et la corniche soyent le quart de la hauteur de la Colonne, laquelle est de 14. Modules, avec la base et le chapiteau, comme l'on voit ici noté par nombres: et ainsi l'Architrave, frise et corniche, tiendront 3 ½ Modules, qui est le quart de 14. ses membres particuliers seront notez a menu chascun en son lieu.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P1">N'Ayant trouvé entre les Antiquitez de <placeName ref="#Rome"
+            >Rome</placeName> aucun ornement Toscane, du quel j'aye peu former une reigle, comme
+          j'ay bien fait des autres quattre Ordres, Dorique, Jonique, Corinthien et Composé, je me
+          suis servi de l'authorité de <persName ref="#Vitruve">Vitruve</persName>
+          <bibl key="EM2HUKAY" ref="Livre IV Chapitre VII">livre 4. chapit. 7.</bibl> ou il dit, que
+          la Colonne Toscane doit avoir la hauteur de sept de ses propres grosseurs avec la base et
+          le chapiteau, au reste de l'ornement asavoir l'architrave la frise et la liste ou Corniche
+          il me semble chose convenable, qu'on y garde la reigle que j'ay trouvé es autres ordres,
+          c'est a savoir, que l'Architrave, la frise et la corniche soyent le quart de la hauteur de
+          la Colonne, laquelle est de 14. Modules, avec la base et le chapiteau, comme l'on voit ici
+          noté par nombres: et ainsi l'Architrave, frise et corniche, tiendront 3 ½ Modules, qui est
+          le quart de 14. ses membres particuliers seront notez a menu chascun en son lieu.</p>
         <pb n="19"/>
         <figure type="planche"/>
         <pb n="20"/>
-        <p xml:id="VIG_RDCOTLM_L2_P2">Quand l'ordre Toscan devra estre fait sans piedestal on divisera sa hauteur entiere en 17 ½ parties, chascune desquelles sera par nous appellee Module, lequel nous divisons en 12 parties egales, et de celles ci est formé l'ordre tout entier, avec ses membres particuliers, comme l'on voit en ce portrait, qui est quoté par nombres tant rompus que entiers.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P2">Quand l'ordre Toscan devra estre fait sans piedestal on
+          divisera sa hauteur entiere en 17 ½ parties, chascune desquelles sera par nous appellee
+          Module, lequel nous divisons en 12 parties egales, et de celles ci est formé l'ordre tout
+          entier, avec ses membres particuliers, comme l'on voit en ce portrait, qui est quoté par
+          nombres tant rompus que entiers.</p>
         <pb n="21"/>
         <figure type="planche"/>
         <pb n="22"/>
-        <p xml:id="VIG_RDCOTLM_L2_P3">Mais ayant a estre fait le dit Ordre avec son piedestal sa hauteur toute entiere sera divisee en 22 parts et 1/6, ce qu'on fait, pource que le piedestal requiert d'avoir en hauteur le tiers de sa colonne, avec la base et le chapiteau, laquelle estant de 14 Modules, le tiers en revient a quatre Modules et 2/3, lesquels adjoustez a 17 1/2 font ensemble 23. 1/6</p>
+        <p xml:id="VIG_RDCOTLM_L2_P3">Mais ayant a estre fait le dit Ordre avec son piedestal sa
+          hauteur toute entiere sera divisee en 22 parts et 1/6, ce qu'on fait, pource que le
+          piedestal requiert d'avoir en hauteur le tiers de sa colonne, avec la base et le
+          chapiteau, laquelle estant de 14 Modules, le tiers en revient a quatre Modules et 2/3,
+          lesquels adjoustez a 17 1/2 font ensemble 23. 1/6</p>
         <pb n="23"/>
         <figure type="planche"/>
         <pb n="24"/>
-        <p xml:id="VIG_RDCOTLM_L2_P4">Encor que en l'ordre Toscan il n'adient que bien rarement qu'on y face piedestal, si est ce que pour suivre l'ordre, je l'ay proposé en ce desseing, vous advertissant en outre, qu'en tous les cinq Ordres j'ay observé pour reigle generale, que les piedestaux avec leurs ornements doivent estre le tiers de leur colonne avec sa base et chapiteau : tout ainsi que l'ornement d'en haut, asavoir l'Architrave frise et corniche, en doit estre la quatrieme partie, et cette Intelligence donne un grand soulagement a ceux qui travaillent. Pource qu'ayant a faire l'un ou l'autre des cinq Ordres, apres avoir determinee la hauteur qu'il doit avoir, icelle est divisee en dix neuf parties, avec ses ornemens. Apres cela on prend de rechef la hauteur de la colonne avec sa base et chapiteau et fait on la division de ses modules, selon qu'elle sera ou Dorique ou de quelque autre Ordre, et puis apres tout le reste est basti par ce module divisé en ses parties comme l'on voit en son lieu.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P4">Encor que en l'ordre Toscan il n'adient que bien rarement
+          qu'on y face piedestal, si est ce que pour suivre l'ordre, je l'ay proposé en ce desseing,
+          vous advertissant en outre, qu'en tous les cinq Ordres j'ay observé pour reigle generale,
+          que les piedestaux avec leurs ornements doivent estre le tiers de leur colonne avec sa
+          base et chapiteau : tout ainsi que l'ornement d'en haut, asavoir l'Architrave frise et
+          corniche, en doit estre la quatrieme partie, et cette Intelligence donne un grand
+          soulagement a ceux qui travaillent. Pource qu'ayant a faire l'un ou l'autre des cinq
+          Ordres, apres avoir determinee la hauteur qu'il doit avoir, icelle est divisee en dix neuf
+          parties, avec ses ornemens. Apres cela on prend de rechef la hauteur de la colonne avec sa
+          base et chapiteau et fait on la division de ses modules, selon qu'elle sera ou Dorique ou
+          de quelque autre Ordre, et puis apres tout le reste est basti par ce module divisé en ses
+          parties comme l'on voit en son lieu.</p>
         <p>
           <list rend="numbered">
             <item>A. Fuste de la Colonne</item>
             <item>B. La ceinture plus basse de la colonne ou reigle du base</item>
             <item>C. le Tore</item>
             <item>D. le Plinthe</item>
-            <item>E. le Listeau, nom general, et usé indifferemment en tous membres semblables, soyent ils plus petits ou plus grands</item>
+            <item>E. le Listeau, nom general, et usé indifferemment en tous membres semblables,
+              soyent ils plus petits ou plus grands</item>
             <item>F. la gueule renversee</item>
             <item>G. le piedestal</item>
             <item>H. le Listeau ceincture ou reigle</item>
@@ -122,7 +188,12 @@
         <pb n="25"/>
         <figure type="planche"/>
         <pb n="26"/>
-        <p xml:id="VIG_RDCOTLM_L2_P5">Ayant descrit generalement ci dessus les mesures principales pour faire l'ordre Toscan, j'ay dessigné ici et en la page precedente ses parties en gros, afin que particulierement on voye la division de chascun des plus petits membres avec les projectures tout ensemble, et afin que la clarté du dessing avec les nombres y adjoustez soit suffisante de par soy a se faire entendre sans beaucoup de paroles, comme tout homme de consideration pourra cognoistre aisement de luy mesme.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P5">Ayant descrit generalement ci dessus les mesures principales
+          pour faire l'ordre Toscan, j'ay dessigné ici et en la page precedente ses parties en gros,
+          afin que particulierement on voye la division de chascun des plus petits membres avec les
+          projectures tout ensemble, et afin que la clarté du dessing avec les nombres y adjoustez
+          soit suffisante de par soy a se faire entendre sans beaucoup de paroles, comme tout homme
+          de consideration pourra cognoistre aisement de luy mesme.</p>
         <p>
           <list rend="numbered">
             <item>A. L'Oeuf</item>
@@ -147,36 +218,68 @@
         <pb n="27"/>
         <figure type="planche"/>
         <pb n="28"/>
-        <p xml:id="VIG_RDCOTLM_L2_P6">La maniere de faire la division de cette ordonnance Dorique sans piedestal, est telle: Toute sa hauteur est divisée en 20 parties, et de l'une d'icelles est fait son Module, lequel est aussi divisé en 12 parties, tout ainsi que celuy de l'ordonnance Toscane. A la Base ou l'anneau ou ceinture plus basse de la colonne, sera donc un Module. Le tronc ou fust de la colonne sans la moulure plus basse sera fait de 14 modules. le chapiteau d'un module et l'ornement, c'est ascavoir l'Architrave, Frise et Corniche, sera de 4 modules, qui est le quart de la colonne, avec sa base et chapiteau, comme desia nous avons dit ci dessus, que l'Architrave doit estre d'un, la frise d'1 ½ et la corniche d'1 ½ qui adjoustez ensemble font 4, et sommez avec les autres reviennent a 20.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P6">La maniere de faire la division de cette ordonnance Dorique
+          sans piedestal, est telle: Toute sa hauteur est divisée en 20 parties, et de l'une
+          d'icelles est fait son Module, lequel est aussi divisé en 12 parties, tout ainsi que celuy
+          de l'ordonnance Toscane. A la Base ou l'anneau ou ceinture plus basse de la colonne, sera
+          donc un Module. Le tronc ou fust de la colonne sans la moulure plus basse sera fait de 14
+          modules. le chapiteau d'un module et l'ornement, c'est ascavoir l'Architrave, Frise et
+          Corniche, sera de 4 modules, qui est le quart de la colonne, avec sa base et chapiteau,
+          comme desia nous avons dit ci dessus, que l'Architrave doit estre d'un, la frise d'1 ½ et
+          la corniche d'1 ½ qui adjoustez ensemble font 4, et sommez avec les autres reviennent a
+          20.</p>
         <pb n="29"/>
         <figure type="planche"/>
         <pb n="30"/>
-        <p xml:id="VIG_RDCOTLM_L2_P7">Quand on voudra faire l'ornement de Galeries ou loges selon l'ordonnance Dorique, il faudra (comme il a este dit) diviser la hauteur en 20 parties, et en former le Module puis apres on partagera en telle maniere les largeurs, que de l'un jusques a l'autre Pilastre, il y aye 7 modules, et que les pilastres en ayent trois. Car ainsi viendront reparties les largeurs avec les hauteurs a leur proportion avec la lumiere des vuides de deux largeurs en hauteur, et viendra juste la distribution des Metopes et Trigliphes, comme l'on voit. Reste seulement a considerer, que la colonne doit sortir hors du Pilastre le tiers d'un module plus que sa moitié. Ce qui se fait, afin que les Projectures Saillies ou larmières des Impostes ne passent la moitié des colonnes. Et sera ceci une reigle universelle en tous cas semblables de toutes les ordonnances.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P7">Quand on voudra faire l'ornement de Galeries ou loges selon
+          l'ordonnance Dorique, il faudra (comme il a este dit) diviser la hauteur en 20 parties, et
+          en former le Module puis apres on partagera en telle maniere les largeurs, que de l'un
+          jusques a l'autre Pilastre, il y aye 7 modules, et que les pilastres en ayent trois. Car
+          ainsi viendront reparties les largeurs avec les hauteurs a leur proportion avec la lumiere
+          des vuides de deux largeurs en hauteur, et viendra juste la distribution des Metopes et
+          Trigliphes, comme l'on voit. Reste seulement a considerer, que la colonne doit sortir hors
+          du Pilastre le tiers d'un module plus que sa moitié. Ce qui se fait, afin que les
+          Projectures Saillies ou larmières des Impostes ne passent la moitié des colonnes. Et sera
+          ceci une reigle universelle en tous cas semblables de toutes les ordonnances.</p>
         <pb n="31"/>
         <figure type="planche"/>
         <pb n="32"/>
-        <p xml:id="VIG_RDCOTLM_L2_P8">Ayant a faire des Galeries ou Loges selon l'ordonnance Dorique avec leurs Piedestaux, la Colonne devra estre divisee en 25 parties et 1/3, et de l'une d'icelles sera fait le module, la largeur de l'un jusques a l'autre Pilastre sera terminee par 10 Modules, et la largeur des pilastres par 5. Car c'est ainsi que viendront a estre justes les distributions des Metopes et Trigliphes, et le vuide des arcs proportionné, requerant que la hauteur soit redoublee avec la largeur, laquelle est de 20 modules, comme l'on peut voir.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P8">Ayant a faire des Galeries ou Loges selon l'ordonnance Dorique
+          avec leurs Piedestaux, la Colonne devra estre divisee en 25 parties et 1/3, et de l'une
+          d'icelles sera fait le module, la largeur de l'un jusques a l'autre Pilastre sera terminee
+          par 10 Modules, et la largeur des pilastres par 5. Car c'est ainsi que viendront a estre
+          justes les distributions des Metopes et Trigliphes, et le vuide des arcs proportionné,
+          requerant que la hauteur soit redoublee avec la largeur, laquelle est de 20 modules, comme
+          l'on peut voir.</p>
         <pb n="33"/>
         <figure type="planche"/>
         <pb n="34"/>
-        <p xml:id="VIG_RDCOTLM_L2_P9">Le Piedestal de l'ordonnance Dorique doibt avoir 5 ½ modules en hauteur, l'imposte de l'Arc ci dessus desseigné 1 module, Or ses membres particuliers seront repartis selon que portent les nombres ici notez.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P9">Le Piedestal de l'ordonnance Dorique doibt avoir 5 ½ modules
+          en hauteur, l'imposte de l'Arc ci dessus desseigné 1 module, Or ses membres particuliers
+          seront repartis selon que portent les nombres ici notez.</p>
         <p>
           <list rend="numbered">
             <item>A. les canaux ou rayons de la Colonne</item>
-            <item>B. la ceinture plus basse de la Colonne, laquelle doit estre entendue ainsi par tout les Ordonnances</item>
+            <item>B. la ceinture plus basse de la Colonne, laquelle doit estre entendue ainsi par
+              tout les Ordonnances</item>
             <item>C. Rondeau, ou petit Baston</item>
           </list>
         </p>
         <pb n="35"/>
         <figure type="planche"/>
         <pb n="36"/>
-        <p xml:id="VIG_RDCOTLM_L2_P10">Ceste partie d'ordonnance Dorique est tiree du <objectName ref="#TheatreMarcellusRome">Theatre de Marcellus</objectName> a <placeName ref="#Rome">Rome</placeName>, comme je l'ay alleguee en l'Avant-propos par maniere d'exemple, et estant desseignee elle retient ceste mesme proportion.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P10">Ceste partie d'ordonnance Dorique est tiree du <objectName
+            ref="#TheatreMarcellusRome">Theatre de Marcellus</objectName> a <placeName ref="#Rome"
+            >Rome</placeName>, comme je l'ay alleguee en l'Avant-propos par maniere d'exemple, et
+          estant desseignee elle retient ceste mesme proportion.</p>
         <p>
           <list rend="numbered">
             <item>A. Tuyau</item>
             <item>B. Dentelets</item>
             <item>C. Chapiteau du Triglife</item>
-            <item>D. Triglife, auquel les parties fondees interieurement sont appellee canaux ou rayons, et l'espace quarre de la frise qui reste entre l'un et l'autre trigliphe, est appellee Metope</item>
+            <item>D. Triglife, auquel les parties fondees interieurement sont appellee canaux ou
+              rayons, et l'espace quarre de la frise qui reste entre l'un et l'autre trigliphe, est
+              appellee Metope</item>
             <item>E. Goutes, ou clochettes</item>
             <item>F. Cymatium</item>
             <item>G. Annelets ceinctures ou listeaux</item>
@@ -185,30 +288,51 @@
         <pb n="37"/>
         <figure type="planche"/>
         <pb n="38"/>
-        <p xml:id="VIG_RDCOTLM_L2_P11">Ceste autre piece d'ordonnance Dorique est tiree de diverses reliques d'entre les Antiquites Romaines et en est fait un tel composé qu'en ouvrant je l'ay trouvé venir bien a propos.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P11">Ceste autre piece d'ordonnance Dorique est tiree de diverses
+          reliques d'entre les Antiquites Romaines et en est fait un tel composé qu'en ouvrant je
+          l'ay trouvé venir bien a propos.</p>
         <p>
           <list rend="numbered">
             <item>A. Gueule droite</item>
-            <item>B. Modillon ou Modelle, nom du quel ils sont appelles tous encor qu'ils ayent la forme differente moyennant qu'ils facent l'office de soustenir la corniche qu'ils ont chargee</item>
+            <item>B. Modillon ou Modelle, nom du quel ils sont appelles tous encor qu'ils ayent la
+              forme differente moyennant qu'ils facent l'office de soustenir la corniche qu'ils ont
+              chargee</item>
             <item>C. Pessons</item>
           </list>
         </p>
         <pb n="39"/>
         <figure type="planche"/>
         <pb n="40"/>
-        <p xml:id="VIG_RDCOTLM_L2_P12">Voulant faire l'ordonnance Jonique sans Piedestal, toute la hauteur doit estre divisee en 22 ½ parties, et de l'une d'icelles est fait le module, lequel est reparti en 18. ce qui se fait, d'autant que ceste ordonnance, pour estre plus gentile que la Toscane et Dorique, a aussi les divisions plus menues. Sa colonne doit avoir 18 modules, y comprise la base et le chapiteau, l'Architrave 1 module et ¼ la Frise 1 ½ module, la Corniche 1 ¾ module. Nombres qui adjoustez ensemble rendent l'Architrave, Frise et Corniche 4 ½ modules, qui est le quart de la hauteur de la Colonne.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P12">Voulant faire l'ordonnance Jonique sans Piedestal, toute la
+          hauteur doit estre divisee en 22 ½ parties, et de l'une d'icelles est fait le module,
+          lequel est reparti en 18. ce qui se fait, d'autant que ceste ordonnance, pour estre plus
+          gentile que la Toscane et Dorique, a aussi les divisions plus menues. Sa colonne doit
+          avoir 18 modules, y comprise la base et le chapiteau, l'Architrave 1 module et ¼ la Frise
+          1 ½ module, la Corniche 1 ¾ module. Nombres qui adjoustez ensemble rendent l'Architrave,
+          Frise et Corniche 4 ½ modules, qui est le quart de la hauteur de la Colonne.</p>
         <pb n="41"/>
         <figure type="planche"/>
         <pb n="42"/>
-        <p xml:id="VIG_RDCOTLM_L2_P13">Quand on voudra faire des Galeries ou Loges selon l'ordonnance Jonique, les Pilastres se feront de la grosseur de 3 modules, et la largeur du vuide sera de 8 ½ modules, la hauteur de 17 qui sera le double de la largeur. Reigle qu'on doibt observer fermement en tous arcs de semblables ornemens, toutes et quantes fois que la grande necessite ne nous contraint de faire autrement.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P13">Quand on voudra faire des Galeries ou Loges selon
+          l'ordonnance Jonique, les Pilastres se feront de la grosseur de 3 modules, et la largeur
+          du vuide sera de 8 ½ modules, la hauteur de 17 qui sera le double de la largeur. Reigle
+          qu'on doibt observer fermement en tous arcs de semblables ornemens, toutes et quantes fois
+          que la grande necessite ne nous contraint de faire autrement.</p>
         <pb n="43"/>
         <figure type="planche"/>
         <pb n="44"/>
-        <p xml:id="VIG_RDCOTLM_L2_P14">Mais quand on voudra faire des Galeries ou Loges selon l'ordonnance Jonique avec les Piedestaux, toute la hauteur est divisee en 28 ½ parties, le Piedestal avec son ornement ayant 6 modules, qui est le tiers de la Colonne avec sa base et chapiteau, comme nous avons dit que cela s'observe en toutes les ordonnances. La largeur du vuide sera de 11 modules, la hauteur de 22. La largeur des Pilastres de 4 modules, comme l'on voit noté par nombres en ce desseing.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P14">Mais quand on voudra faire des Galeries ou Loges selon
+          l'ordonnance Jonique avec les Piedestaux, toute la hauteur est divisee en 28 ½ parties, le
+          Piedestal avec son ornement ayant 6 modules, qui est le tiers de la Colonne avec sa base
+          et chapiteau, comme nous avons dit que cela s'observe en toutes les ordonnances. La
+          largeur du vuide sera de 11 modules, la hauteur de 22. La largeur des Pilastres de 4
+          modules, comme l'on voit noté par nombres en ce desseing.</p>
         <pb n="45"/>
         <figure type="planche"/>
         <pb n="46"/>
-        <p xml:id="VIG_RDCOTLM_L2_P15">La Corniche de l'imposte d'enhaut est d'un module, sa projecture d'un tiers, les membres particuliers on les peut apprendre par les nombres comme aussi ceux du Piedestal et de la base.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P15">La Corniche de l'imposte d'enhaut est d'un module, sa
+          projecture d'un tiers, les membres particuliers on les peut apprendre par les nombres
+          comme aussi ceux du Piedestal et de la base.</p>
         <p>
           <list rend="numbered">
             <item>A. Scotie ou creux d'enhaut</item>
@@ -219,31 +343,80 @@
         <pb n="47"/>
         <figure type="planche"/>
         <pb n="48"/>
-        <p xml:id="VIG_RDCOTLM_L2_P16">La maniere de faire le Chapiteau Jonique, combien qu'elle soit pourtraite en ceste figure avec le plant et profil, si est ce que pour plus claire intelligence il faut tirer deux lignes perpendiculaires, separees deux modules l'une de l'autre, qui passent par le centre des yeux de la volute, et sont appellees Cathetes. Toute la volute doibt avoir la hauteur de 16 parts de module, dont les huit demeurent au dessus de l'œil (lequel tient deux parts) et les autres six restent au dessous. La maniere de faire ces volutes est pourtraite au feuillet suivant, ou aussi sera exposee brievement (tant que l'espace le permettra) la maniere selon laquelle on procede.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P16">La maniere de faire le Chapiteau Jonique, combien qu'elle
+          soit pourtraite en ceste figure avec le plant et profil, si est ce que pour plus claire
+          intelligence il faut tirer deux lignes perpendiculaires, separees deux modules l'une de
+          l'autre, qui passent par le centre des yeux de la volute, et sont appellees Cathetes.
+          Toute la volute doibt avoir la hauteur de 16 parts de module, dont les huit demeurent au
+          dessus de l'œil (lequel tient deux parts) et les autres six restent au dessous. La maniere
+          de faire ces volutes est pourtraite au feuillet suivant, ou aussi sera exposee brievement
+          (tant que l'espace le permettra) la maniere selon laquelle on procede.</p>
         <pb n="49"/>
         <figure type="planche"/>
         <pb n="50"/>
-        <p xml:id="VIG_RDCOTLM_L2_P17">Ayant tiré la cathete O M de cette premiere volute et une autre ligne a l'esquerre par le centre de l'œil, l'œil sera divisé ainsy qu'on le void en la figure A puis on commence au premier point signé 1 avec le compas pour faire le premier quart de cercle et du point 2 on tire le second quart de cercle et poursuivant ainsy les trois tours viennent a estre acomplys. Or pour faire la largeur de la bande R il ne fault apres luy avoir donné au commencement la largeur du filet que tourner sur les mesmes centres ditz cy dessus et par ce moien la bande se restressira a mesure qu'elle aprochera du centre.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P17">Ayant tiré la cathete O M de cette premiere volute et une
+          autre ligne a l'esquerre par le centre de l'œil, l'œil sera divisé ainsy qu'on le void en
+          la figure A puis on commence au premier point signé 1 avec le compas pour faire le premier
+          quart de cercle et du point 2 on tire le second quart de cercle et poursuivant ainsy les
+          trois tours viennent a estre acomplys. Or pour faire la largeur de la bande R il ne fault
+          apres luy avoir donné au commencement la largeur du filet que tourner sur les mesmes
+          centres ditz cy dessus et par ce moien la bande se restressira a mesure qu'elle aprochera
+          du centre.</p>
         <pb n="51"/>
         <figure type="planche"/>
         <pb n="52"/>
-        <p xml:id="VIG_RDCOTLM_L2_P18">Que si vous voulez faire la volute par l'autre maniere cy dessoubz representee, soit tiree la ligne 1.5. apellée cathete, laquelle aura la hauteur de 16 partz d'un module, dont les 9. demeureront au dessus du centre E. et les 7. au dessoubz, puis sur ce centre soit faict une division en 8. parties esgales, ainsy qu'elle vous est representee par les 8. lignes qui partent du centre, puis soit faict a part le triangle B.C.D. de sorte que la ligne B.C. ayt 9. partz d'un module et la ligne C.D. 7. et soit l'arc G.C. divisé en 7. parties esgales, dont l'une demeure pour le demy diametre de l'œil, et le reste G.N. soit divisé en 24. parties esgales continuées jusques en la ligne B.C. qui les rendra inesgales, soit pris en apres la grandeur B.C. et raportée de E.A.1. et marquée, puis de C.A.2. et raportée de E.a.2. et marquée, puis C.3. raportée a E.3. et continuer ainsy sur les 8. divisions, jusques a ce qu'on y ayt marqué tous les 25. pointz de B.C.I. mais pour mener maintenant une circonference qui du point marqué 1. aille au point marqué 2. soit ouvert le compas de 1. a E. et estant posé ferme sur 1 soit meu le compas pour descrire la portion de circonference cy ponctuée, puis soit la mesme ouverture du compas raportée sur 2. jusques a ce qu'estant meu il face une section en p. qui sera le centre pour descrire la circonference de 1. a 2. et soit ainsy continué pour faire 2. a 3. et pour les autres parties de circonference.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P18">Que si vous voulez faire la volute par l'autre maniere cy
+          dessoubz representee, soit tiree la ligne 1.5. apellée cathete, laquelle aura la hauteur
+          de 16 partz d'un module, dont les 9. demeureront au dessus du centre E. et les 7. au
+          dessoubz, puis sur ce centre soit faict une division en 8. parties esgales, ainsy qu'elle
+          vous est representee par les 8. lignes qui partent du centre, puis soit faict a part le
+          triangle B.C.D. de sorte que la ligne B.C. ayt 9. partz d'un module et la ligne C.D. 7. et
+          soit l'arc G.C. divisé en 7. parties esgales, dont l'une demeure pour le demy diametre de
+          l'œil, et le reste G.N. soit divisé en 24. parties esgales continuées jusques en la ligne
+          B.C. qui les rendra inesgales, soit pris en apres la grandeur B.C. et raportée de E.A.1.
+          et marquée, puis de C.A.2. et raportée de E.a.2. et marquée, puis C.3. raportée a E.3. et
+          continuer ainsy sur les 8. divisions, jusques a ce qu'on y ayt marqué tous les 25. pointz
+          de B.C.I. mais pour mener maintenant une circonference qui du point marqué 1. aille au
+          point marqué 2. soit ouvert le compas de 1. a E. et estant posé ferme sur 1 soit meu le
+          compas pour descrire la portion de circonference cy ponctuée, puis soit la mesme ouverture
+          du compas raportée sur 2. jusques a ce qu'estant meu il face une section en p. qui sera le
+          centre pour descrire la circonference de 1. a 2. et soit ainsy continué pour faire 2. a 3.
+          et pour les autres parties de circonference.</p>
         <pb n="53"/>
         <figure type="planche"/>
         <pb n="54"/>
-        <p xml:id="VIG_RDCOTLM_L2_P19">Pour faire ceste ordonnance Corinthienne sans Piedestal, toute la hauteur est divisee en 25 parties, et de l'une d'icelles est fait le module, lequel est divise en 18 parties, tout ainsi que celuy de la Jonique. les autres divisions principales se voyent en la figure et la largeur de l'une a l'autre Colonne doit estre de 4 modules et ⅔ tant afin que les Architraves d'enhaut ne soyent surchargees, que pour accommoder les modelles d'enhaut en la Corniche de telle sorte qu'ils respondent droitement au milieu des Colomnes en leur compartiment egal.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P19">Pour faire ceste ordonnance Corinthienne sans Piedestal,
+          toute la hauteur est divisee en 25 parties, et de l'une d'icelles est fait le module,
+          lequel est divise en 18 parties, tout ainsi que celuy de la Jonique. les autres divisions
+          principales se voyent en la figure et la largeur de l'une a l'autre Colonne doit estre de
+          4 modules et ⅔ tant afin que les Architraves d'enhaut ne soyent surchargees, que pour
+          accommoder les modelles d'enhaut en la Corniche de telle sorte qu'ils respondent
+          droitement au milieu des Colomnes en leur compartiment egal.</p>
         <pb n="55"/>
         <figure type="planche"/>
         <pb n="56"/>
-        <p xml:id="VIG_RDCOTLM_L2_P20">Voulant faire des Arcs de Galeries selon ceste ordonnance Corinthienne on y doit proceder comme il est ici noté par nombres, tellement que les vuides tiennent 9. modules de largeur et 18 de hauteur, les Pilastres seront de 3 modules.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P20">Voulant faire des Arcs de Galeries selon ceste ordonnance
+          Corinthienne on y doit proceder comme il est ici noté par nombres, tellement que les
+          vuides tiennent 9. modules de largeur et 18 de hauteur, les Pilastres seront de 3
+          modules.</p>
         <pb n="57"/>
         <figure type="planche"/>
         <pb n="58"/>
-        <p xml:id="VIG_RDCOTLM_L2_P21">Mais ayant a faire des Loges ou galeries avec piedestaux, toute la hauteur sera partie en 32, de l'une desquelles on fera le module, 12 d'icelles sera la largeur du vuide, et 25 sa hauteur: Et quoy que cela passe les deux carrez, si est il convenable en ceste ordonnance, a cause de la gentilesse. Les Pilastres se feront de quatre modules, comme il est noté.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P21">Mais ayant a faire des Loges ou galeries avec piedestaux,
+          toute la hauteur sera partie en 32, de l'une desquelles on fera le module, 12 d'icelles
+          sera la largeur du vuide, et 25 sa hauteur: Et quoy que cela passe les deux carrez, si est
+          il convenable en ceste ordonnance, a cause de la gentilesse. Les Pilastres se feront de
+          quatre modules, comme il est noté.</p>
         <pb n="59"/>
         <figure type="planche"/>
         <pb n="60"/>
-        <p xml:id="VIG_RDCOTLM_L2_P22">Si le Piedestal de ceste ordonnance Corinthienne est le tiers de la colonne, il tiendra six modules et 3/5, mais on le pourra bien faire de sept modules pour plus grande solidité, fort conforme et convenable a ceste ordonnance: et aussi, afin que le Piedestal, sans la cimace et basement, revienne a deux quarrez, comme l'on pourra voir par les nombres. le reste, c'est asavoir la cimace et le basement, puis qu'ils sont notez par le menu, comme aussi l'impost de l'arc, il n'est ja besoin d'en escrire d'avantage.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P22">Si le Piedestal de ceste ordonnance Corinthienne est le tiers
+          de la colonne, il tiendra six modules et 3/5, mais on le pourra bien faire de sept modules
+          pour plus grande solidité, fort conforme et convenable a ceste ordonnance: et aussi, afin
+          que le Piedestal, sans la cimace et basement, revienne a deux quarrez, comme l'on pourra
+          voir par les nombres. le reste, c'est asavoir la cimace et le basement, puis qu'ils sont
+          notez par le menu, comme aussi l'impost de l'arc, il n'est ja besoin d'en escrire
+          d'avantage.</p>
         <p>
           <list rend="numbered">
             <item>A. le tore ou baston d'enhaut</item>
@@ -253,10 +426,18 @@
         <pb n="61"/>
         <figure type="planche"/>
         <pb n="62"/>
-        <p xml:id="VIG_RDCOTLM_L2_P23">Au plant et profil de ce chapiteau Corinthien on pourra cognoistre toutes ses mesures. Par le plant on mesure les largeurs, y faisant un quarre, duquel la ligne Diagonale sera de 4. Modules et de l'un des costez de ce quarre on fera un triangle, selon qu'on voit en la figure, et la pointe du compas on la ferme au coing signé +, et tire l'on le creux de l'Abaque, au profil est prinse la hauteur de ses feuilles, tigettes et Abaque, et l'estendue des feuilles et tiges est prinse par la ligne qui naist de la pointe de l'Abaque jusques au rond de la colonne, comme l'on voit par le desseing du profil. le reste, avec peu de consideration qu'on y apporte, sera aisement entendu.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P23">Au plant et profil de ce chapiteau Corinthien on pourra
+          cognoistre toutes ses mesures. Par le plant on mesure les largeurs, y faisant un quarre,
+          duquel la ligne Diagonale sera de 4. Modules et de l'un des costez de ce quarre on fera un
+          triangle, selon qu'on voit en la figure, et la pointe du compas on la ferme au coing signé
+          +, et tire l'on le creux de l'Abaque, au profil est prinse la hauteur de ses feuilles,
+          tigettes et Abaque, et l'estendue des feuilles et tiges est prinse par la ligne qui naist
+          de la pointe de l'Abaque jusques au rond de la colonne, comme l'on voit par le desseing du
+          profil. le reste, avec peu de consideration qu'on y apporte, sera aisement entendu.</p>
         <p>
           <list rend="numbered">
-            <item>A. et B. sont appellez ensemble l'Abaque du chapiteau, mais pour plus claire intelligence A est pris pour le cimace de l'Abaque</item>
+            <item>A. et B. sont appellez ensemble l'Abaque du chapiteau, mais pour plus claire
+              intelligence A est pris pour le cimace de l'Abaque</item>
             <item>C. Tijet</item>
             <item>D. feuilles moindres</item>
             <item>E. Feuilles du millieu</item>
@@ -266,46 +447,120 @@
         <pb n="63"/>
         <figure type="planche"/>
         <pb n="64"/>
-        <p xml:id="VIG_RDCOTLM_L2_P24">Ceste Corniche Corinthienne est tiree de divers endroits a <placeName ref="#Rome">Rome</placeName> et principalement du <objectName ref="#PantheonRome">Pantheon ou temple de la Rotonde</objectName>, et de trois colonnes qui sont au marché Romain, et confrontez les membres principaux d'icelle, j'ay mis en avant sa reigle (ne m'esloignant rien qui soit des anciennes) et icelle reduit a telle proportion, qu'il en vient un Modiglion au millieu de la colonne et que ses œufs, dentades, arequets et spondiles respondent droitement l'un a l'autre, avec un ordre si soigneux que l'on pourra voir pour donner a cognoistre ses mesures suppleront les nombres faicts par modules et parts de modules, le module parti en 18, comme dit a este.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P24">Ceste Corniche Corinthienne est tiree de divers endroits a
+            <placeName ref="#Rome">Rome</placeName> et principalement du <objectName
+            ref="#PantheonRome">Pantheon ou temple de la Rotonde</objectName>, et de trois colonnes
+          qui sont au marché Romain, et confrontez les membres principaux d'icelle, j'ay mis en
+          avant sa reigle (ne m'esloignant rien qui soit des anciennes) et icelle reduit a telle
+          proportion, qu'il en vient un Modiglion au millieu de la colonne et que ses œufs,
+          dentades, arequets et spondiles respondent droitement l'un a l'autre, avec un ordre si
+          soigneux que l'on pourra voir pour donner a cognoistre ses mesures suppleront les nombres
+          faicts par modules et parts de modules, le module parti en 18, comme dit a este.</p>
         <pb n="65"/>
         <figure type="planche"/>
         <pb n="66"/>
-        <p xml:id="VIG_RDCOTLM_L2_P25">Ce Piedestal composé garde les proportions du Corinthien, et n'y a autre différence de membres qu'en la cimace et basément, comme l'on peut cognoître. et d'autant que l'ornement composé a mesme proportions avec le Corinthien, j'ay jugé n'estre necessaire d'en faire des colonnes et arcs a part, me raportant aux Corinthiens. seulement ay je monstré la diversité de la base et du chapiteau, et autres leurs ornements, comme l'on pourra voir en ses lieux.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P25">Ce Piedestal composé garde les proportions du Corinthien, et
+          n'y a autre différence de membres qu'en la cimace et basément, comme l'on peut cognoître.
+          et d'autant que l'ornement composé a mesme proportions avec le Corinthien, j'ay jugé
+          n'estre necessaire d'en faire des colonnes et arcs a part, me raportant aux Corinthiens.
+          seulement ay je monstré la diversité de la base et du chapiteau, et autres leurs
+          ornements, comme l'on pourra voir en ses lieux.</p>
         <pb n="67"/>
         <figure type="planche"/>
         <pb n="68"/>
-        <p xml:id="VIG_RDCOTLM_L2_P26">Ce plant et profil du Chapiteau composé a mesme procedure avec celuy de l'ordonnance Corinthienne descrite ci dessus. il n'y a que ceci de difference: c'est asavoir: la ou le Corinthien a ses tigettes, ce composé a les volutes faites de mesme maniere avec celles de la Jonique. les anciens Romains empruntans une partie de la Jonique, et une autre du Corinthien, ont fait un tel composé, pour unir ensemble en une seule partie tout ce qu'ils pouvoyent recouvrer de beauté.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P26">Ce plant et profil du Chapiteau composé a mesme procedure
+          avec celuy de l'ordonnance Corinthienne descrite ci dessus. il n'y a que ceci de
+          difference: c'est asavoir: la ou le Corinthien a ses tigettes, ce composé a les volutes
+          faites de mesme maniere avec celles de la Jonique. les anciens Romains empruntans une
+          partie de la Jonique, et une autre du Corinthien, ont fait un tel composé, pour unir
+          ensemble en une seule partie tout ce qu'ils pouvoyent recouvrer de beauté.</p>
         <pb n="69"/>
         <figure type="planche"/>
         <pb n="70"/>
-        <p xml:id="VIG_RDCOTLM_L2_P27">Ceste piece d'ordonnance composée, asavoir le chapiteau, Architrave, Frise et Corniche est aussi tirée de divers lieux d'entre les Antiquités de <placeName ref="#Rome">Rome</placeName>, et réduite à proportion comme il a esté dit de la Corinthienne. Ce qu'estant noté par nombres se monstre assez de soy mesme.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P27">Ceste piece d'ordonnance composée, asavoir le chapiteau,
+          Architrave, Frise et Corniche est aussi tirée de divers lieux d'entre les Antiquités de
+            <placeName ref="#Rome">Rome</placeName>, et réduite à proportion comme il a esté dit de
+          la Corinthienne. Ce qu'estant noté par nombres se monstre assez de soy mesme.</p>
         <pb n="71"/>
         <figure type="planche"/>
         <pb n="72"/>
-        <p xml:id="VIG_RDCOTLM_L2_P28">Entre les Antiquitez de <placeName ref="#Rome">Rome</placeName> se trouvent presque infinies varietez de chapiteaux qui n'ont point de propres noms mais peuvent estre compris tous ensemble sous ce vocable general de Composé, et suivent aussi les mesures principales des autres composez derivez de l'Jonique et Corinthe tant seulement. Il est bien vray qu'en aucuns d'iceux on verra des animaux en lieu de tigettes, en autres des cornes d'abondance, et en autres plusieurs autres choses selon qu'il est venu a propos aux Maistres en leurs desseins. ce que se peut juger par le present que j'ay desseigné, lequel ayant quatre Aigles en lieu de tigettes et en lieu de fruitage quatre faces de <persName ref="#Jupiter">Jupiter</persName> avec la foudre au dessous, donne a cognoistre aisement qu'il est de quelque Temple consacré a iceluy <persName ref="#Jupiter">Jupiter</persName>. Tout ainsi l'on peut dire de cest autre qui a quatre Grifons en lieu de tigettes et quatre Aigles au milieu d'iceux avec un chien en leurs ongles, qu'il ait esté approprié a quelque autre de leurs Idoles. sa proportion horsmis les animaux est semblable aux Corinthiens.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P28">Entre les Antiquitez de <placeName ref="#Rome"
+            >Rome</placeName> se trouvent presque infinies varietez de chapiteaux qui n'ont point de
+          propres noms mais peuvent estre compris tous ensemble sous ce vocable general de Composé,
+          et suivent aussi les mesures principales des autres composez derivez de l'Jonique et
+          Corinthe tant seulement. Il est bien vray qu'en aucuns d'iceux on verra des animaux en
+          lieu de tigettes, en autres des cornes d'abondance, et en autres plusieurs autres choses
+          selon qu'il est venu a propos aux Maistres en leurs desseins. ce que se peut juger par le
+          present que j'ay desseigné, lequel ayant quatre Aigles en lieu de tigettes et en lieu de
+          fruitage quatre faces de <persName ref="#Jupiter">Jupiter</persName> avec la foudre au
+          dessous, donne a cognoistre aisement qu'il est de quelque Temple consacré a iceluy
+            <persName ref="#Jupiter">Jupiter</persName>. Tout ainsi l'on peut dire de cest autre qui
+          a quatre Grifons en lieu de tigettes et quatre Aigles au milieu d'iceux avec un chien en
+          leurs ongles, qu'il ait esté approprié a quelque autre de leurs Idoles. sa proportion
+          horsmis les animaux est semblable aux Corinthiens.</p>
         <p xml:id="VIG_RDCOTLM_L2_P29">Cette base, <persName ref="#Vitruve">Vitruve</persName>
-          <bibl key="EM2HUKAY" ref="Livre III Chapitre III">lib. 3. chap. 3.</bibl> la nomme Atticurga, comme estant trouvée originairement et mise en œuvre par les Atheniens. De nostre temps on use de la mettre en œuvre indifféremment sous le Corinthien, Composé, Jonique et Dorique, toutefois elle a plus d'alliance avec le composé qu'avec nul autre, et est aussi tolerable en l'Jonique quand on ne se sert de la propre base d'icelle. mais sous les autres ordonnances je la jugerois du tout impertinente et en produirois beaucoup de raisons, mais je ne veux m'amuser a parler avec une si grande licence de chose passée. il suffira en mesme ordre que ci dessus d'en monstrer la partition, qui naist du module, lequel est divisé en 18 parties, tout ainsi que ceux de l'Jonique et Corinthe.</p>
+          <bibl key="EM2HUKAY" ref="Livre III Chapitre III">lib. 3. chap. 3.</bibl> la nomme
+          Atticurga, comme estant trouvée originairement et mise en œuvre par les Atheniens. De
+          nostre temps on use de la mettre en œuvre indifféremment sous le Corinthien, Composé,
+          Jonique et Dorique, toutefois elle a plus d'alliance avec le composé qu'avec nul autre, et
+          est aussi tolerable en l'Jonique quand on ne se sert de la propre base d'icelle. mais sous
+          les autres ordonnances je la jugerois du tout impertinente et en produirois beaucoup de
+          raisons, mais je ne veux m'amuser a parler avec une si grande licence de chose passée. il
+          suffira en mesme ordre que ci dessus d'en monstrer la partition, qui naist du module,
+          lequel est divisé en 18 parties, tout ainsi que ceux de l'Jonique et Corinthe.</p>
         <pb n="73"/>
         <figure type="ornement"/>
         <pb n="74"/>
-        <p xml:id="VIG_RDCOTLM_L2_P30">La diminution des Colomnes ce faict en plusieurs façons, dont voicy les deux meilleures. Pour la premiere soit la Colomne A.B. a diminuer du tiers en hault, soit au point E. faict le demy cercle E.D.C. et du point de la diminution A. soit abaissee perpendiculairement la ligne A.G. soit puis apres l'arc G.E. divisé en tant de parties esgales qu'on voudra, comme en six, et soit E.A. divisé aussy en autant d'autres parties esgales, et ou les lignes perpendiculaires et horizontales se couperont soit menee la ligne L.H.I.K.L.M.A. qui donnera la diminution comme on la desire, et de cette façon on s'en peult servir au Toscan et au Dorique.</p>
-        <p xml:id="VIG_RDCOTLM_L2_P31">Quand a cette autre façon je l'ay trouvée de moy mesme, et quoy qu'elle soit moins connue elle est neantmoins facile a concevoir par les lignes. Je diray donc qu'ayant resolu les mesures de la colonne on doibt tirer une ligne a l'infiny en commençant par C. et continuant par D. puis reportant la mesure C. D. au point A. jusques a ce qu'elle coupe la perpendiculaire au point B. et que A.B. soit continuee jusques en E. de la on pourra tirer tant de lignes qu'on voudra qui partiront de la perpendiculaire et iront a la circonference de la colonne, sur lesquelles appliquant la mesure C. D. on trouvera tant en hault qu'en bas l'enfleure de la colonne, et cette maniere peult estre appliquee a l'Jonique, Corinthien et composee.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P30">La diminution des Colomnes ce faict en plusieurs façons, dont
+          voicy les deux meilleures. Pour la premiere soit la Colomne A.B. a diminuer du tiers en
+          hault, soit au point E. faict le demy cercle E.D.C. et du point de la diminution A. soit
+          abaissee perpendiculairement la ligne A.G. soit puis apres l'arc G.E. divisé en tant de
+          parties esgales qu'on voudra, comme en six, et soit E.A. divisé aussy en autant d'autres
+          parties esgales, et ou les lignes perpendiculaires et horizontales se couperont soit menee
+          la ligne L.H.I.K.L.M.A. qui donnera la diminution comme on la desire, et de cette façon on
+          s'en peult servir au Toscan et au Dorique.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P31">Quand a cette autre façon je l'ay trouvée de moy mesme, et
+          quoy qu'elle soit moins connue elle est neantmoins facile a concevoir par les lignes. Je
+          diray donc qu'ayant resolu les mesures de la colonne on doibt tirer une ligne a l'infiny
+          en commençant par C. et continuant par D. puis reportant la mesure C. D. au point A.
+          jusques a ce qu'elle coupe la perpendiculaire au point B. et que A.B. soit continuee
+          jusques en E. de la on pourra tirer tant de lignes qu'on voudra qui partiront de la
+          perpendiculaire et iront a la circonference de la colonne, sur lesquelles appliquant la
+          mesure C. D. on trouvera tant en hault qu'en bas l'enfleure de la colonne, et cette
+          maniere peult estre appliquee a l'Jonique, Corinthien et composee.</p>
         <pb n="75"/>
         <figure type="planche">
           <figDesc>XXIX</figDesc>
         </figure>
         <pb n="76"/>
-        <p xml:id="VIG_RDCOTLM_L2_P32">Que si l'on veult faire ces colonnes tortes a la maniere de celles qui sont a <objectName>S. Pierre de Rome</objectName>, on en doibt faire le plan comme il est ici marqué, et ce petit cercle du milieu monstre de combien elle est torte, lequel estant divisé en 8 parties et ayant tiré ces 4 lignes paralelles a la perpendiculaire, on divisera toute la colonne en 48 parties, et l'on formera cette ligne spirale par le milieu qui sert de centre a la colonne, sur laquelle on raportera la grosseur de la colonne droite ligne par ligne, comme il pareist ici. Mais il fault prendre garde que les 4 nombres 1 2 3 4 marqués sur le plan sont pour servir seulement jusques a la premiere demy montee, pour ce que le commancement part du centre, et qu'il fault de la en haut le suivre par le tour du petit cercle jusques a la derniere demy montee d'en haut, ou il se fault encore servir des quatre premiers pointz d'en bas.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P32">Que si l'on veult faire ces colonnes tortes a la maniere de
+          celles qui sont a <objectName>S. Pierre de Rome</objectName>, on en doibt faire le plan
+          comme il est ici marqué, et ce petit cercle du milieu monstre de combien elle est torte,
+          lequel estant divisé en 8 parties et ayant tiré ces 4 lignes paralelles a la
+          perpendiculaire, on divisera toute la colonne en 48 parties, et l'on formera cette ligne
+          spirale par le milieu qui sert de centre a la colonne, sur laquelle on raportera la
+          grosseur de la colonne droite ligne par ligne, comme il pareist ici. Mais il fault prendre
+          garde que les 4 nombres 1 2 3 4 marqués sur le plan sont pour servir seulement jusques a
+          la premiere demy montee, pour ce que le commancement part du centre, et qu'il fault de la
+          en haut le suivre par le tour du petit cercle jusques a la derniere demy montee d'en haut,
+          ou il se fault encore servir des quatre premiers pointz d'en bas.</p>
         <pb n="77"/>
         <figure type="planche"/>
         <pb n="78"/>
-        <p xml:id="VIG_RDCOTLM_L2_P33">Ceste Corniche, que j'ay mis en œuvre par plusieurs fois pour l'accomplissement de frontispices, et trouvé estre fort aggreable, quoy qu'elle soit de mon invention, ne m'a pourtant semblé impertinente pour satisfaction de ceux qui s'en voudront servir, d'estre mise ici sur la fin de ce petit œuvre. Sa proportion avec le frontispice est telle, que toute la hauteur estant divisée en onze parties, il en demeure une pour la Corniche et dix pour le frontispice. le reste se voit assez clairement.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P33">Ceste Corniche, que j'ay mis en œuvre par plusieurs fois pour
+          l'accomplissement de frontispices, et trouvé estre fort aggreable, quoy qu'elle soit de
+          mon invention, ne m'a pourtant semblé impertinente pour satisfaction de ceux qui s'en
+          voudront servir, d'estre mise ici sur la fin de ce petit œuvre. Sa proportion avec le
+          frontispice est telle, que toute la hauteur estant divisée en onze parties, il en demeure
+          une pour la Corniche et dix pour le frontispice. le reste se voit assez clairement.</p>
         <figure type="ornement"/>
         <pb n="79"/>
         <figure type="planche"/>
         <pb n="80"/>
-        <p>Plan et ornement du desoubs de la corniche de l'ordre Dorique comme elle est cy devant a la figure 30.</p>
-        <p>Plan et ornement du desoubs de la corniche de l'ordre Dorique comme elle est cy devant a la figure 21.</p>
+        <p>Plan et ornement du desoubs de la corniche de l'ordre Dorique comme elle est cy devant a
+          la figure 30.</p>
+        <p>Plan et ornement du desoubs de la corniche de l'ordre Dorique comme elle est cy devant a
+          la figure 21.</p>
         <figure type="lettrine"/>
         <pb n="81"/>
         <figure type="planche"/>
@@ -340,7 +595,9 @@
             <item>C. Plan et ornement du desoubs de la Corniche de la figure 31me</item>
           </list>
         </p>
-        <p xml:id="VIG_RDCOTLM_L2_P34">Ceste Porte est d'œuvre Rustique, et sont si bien composées ensemble les pierres d'icelle, qu'encor qu'il n'y eut ni chaux ni autre mixtion, si sont elles suffisantes de régir toute edifice pour grand qu'il soit.</p>
+        <p xml:id="VIG_RDCOTLM_L2_P34">Ceste Porte est d'œuvre Rustique, et sont si bien composées
+          ensemble les pierres d'icelle, qu'encor qu'il n'y eut ni chaux ni autre mixtion, si sont
+          elles suffisantes de régir toute edifice pour grand qu'il soit.</p>
         <figure type="lettrine"/>
         <pb n="89"/>
         <figure type="planche"/>
@@ -352,8 +609,15 @@
           <figDesc>1 2 3 4 5 6 XXXVII 12.P.</figDesc>
         </figure>
         <pb n="92"/>
-        <p>Porte de l'<objectName ref="#JacopoBarozziDaVignolaAntonioDaSangalloIlGiovaneBaldassarrePeruzziVillaFarneseCaprarola">edifice</objectName> du Reverendissime et Illustrissime <persName ref="#AlessandroFarneseIlGiovane">Cardinal Farnese</persName> a <placeName ref="#Caprarola">Caprarole</placeName></p>
-        <p>Porte desseignee au service de l'illustrissime et Reverendissime <persName ref="#AlessandroFarneseIlGiovane">Cardinal Farnese</persName> pour l'entree principale du <objectName ref="#BaccioPontelliPalaisChancellerieRome">Palais de la Chancelerie</objectName>.</p>
+        <p>Porte de l'<objectName
+            ref="#JacopoBarozziDaVignolaAntonioDaSangalloIlGiovaneBaldassarrePeruzziVillaFarneseCaprarola"
+            >edifice</objectName> du Reverendissime et Illustrissime <persName
+            ref="#AlessandroFarneseIlGiovane">Cardinal Farnese</persName> a <placeName
+            ref="#Caprarola">Caprarole</placeName></p>
+        <p>Porte desseignee au service de l'illustrissime et Reverendissime <persName
+            ref="#AlessandroFarneseIlGiovane">Cardinal Farnese</persName> pour l'entree principale
+          du <objectName ref="#BaccioPontelliPalaisChancellerieRome">Palais de la
+            Chancelerie</objectName>.</p>
         <figure type="lettrine"/>
         <pb n="93"/>
         <figure type="ornement">
@@ -364,8 +628,10 @@
         <pb n="95"/>
         <figure type="planche"/>
         <pb n="96"/>
-        <p>Porte du Jardin du tres-illustre et tres-excellent Seigneur le <persName>Duc Sforce</persName></p>
-        <p>Porte de la Vigne du Reverendissime <persName>Patriarche Grimani</persName> à la Strade Pie 1.</p>
+        <p>Porte du Jardin du tres-illustre et tres-excellent Seigneur le <persName>Duc
+            Sforce</persName></p>
+        <p>Porte de la Vigne du Reverendissime <persName>Patriarche Grimani</persName> à la Strade
+          Pie 1.</p>
         <pb n="97"/>
         <figure type="ornement"/>
         <pb n="98"/>
